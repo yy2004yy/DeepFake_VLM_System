@@ -1,0 +1,46 @@
+# 多模态大模型配置文件
+# 定义6个模型的路径（支持本地路径或Hugging Face路径）和显存分配
+
+models:
+  # Qwen2-VL-7B-Instruct
+  qwen:
+    path: "/data1/yangye/DeepFake_VLM_System/weight/Qwen2-VL-7B-Instruct"
+    device: "cuda:2"
+    model_type: "qwen2vl"
+  
+  # LLaVA-NeXT-Video-7B-DPO
+  llava:
+    path: "/data1/yangye/DeepFake_VLM_System/weight/LLaVA-NeXT-Video-7B-DPO"
+    device: "cuda:2"
+    model_type: "llava"
+  
+  # InternVL2-8B
+  internvl:
+    path: "/data1/yangye/DeepFake_VLM_System/weight/InternVL2-8B"
+    device: "cuda:2"
+    model_type: "internvl"
+  
+  # VideoLLaMA2.1-7B-AV
+  videollama:
+    path: "/data1/yangye/DeepFake_VLM_System/weight/VideoLLaMA2.1-7B-AV"
+    device: "cuda:2"
+    model_type: "videollama"
+  
+  # cogvlm2-video-llama3-chat
+  cogvlm:
+    path: "/data1/yangye/DeepFake_VLM_System/weight/cogvlm2-video-llama3-chat"
+    device: "cuda:2"
+    model_type: "cogvlm"
+  
+  # MiniCPM-V-2_6
+  minicpm:
+    path: "/data1/yangye/DeepFake_VLM_System/weight/MiniCPM-V-2_6"
+    device: "cuda:2"
+    model_type: "minicpm"
+
+# 全局设置
+use_flash_attention: True
+cache_dir: "./pretrained_weights"  # 权重下载到本地这个目录
+max_new_tokens: 128  # 生成的最大token数
+temperature: 0.7  # 生成温度
+

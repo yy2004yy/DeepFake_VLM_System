@@ -1,0 +1,24 @@
+# DeepFake VLM System 依赖包
+
+# 深度学习框架
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.40.0
+
+# 视频处理
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# 数据处理
+numpy>=1.24.0
+pandas>=2.0.0
+
+# 配置文件处理
+PyYAML>=6.0
+
+# Flash Attention (可选，用于加速)
+# flash-attn>=2.3.0  # 需要根据CUDA版本安装，建议手动安装
+
+# 其他工具
+tqdm>=4.65.0  # 进度条
+

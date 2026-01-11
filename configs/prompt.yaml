@@ -1,0 +1,30 @@
+# Prompt配置文件
+# 定义如何向模型提问
+
+# 默认prompt模板
+default_prompt: "Is this video a DeepFake or fake? Please analyze the video carefully and respond with 'Real' or 'Fake'."
+
+# 详细分析prompt
+detailed_prompt: |
+  Please carefully analyze this video to determine if it is a DeepFake or authentic.
+  Pay attention to:
+  1. Facial inconsistencies or artifacts
+  2. Lip-sync issues
+  3. Unnatural movements
+  4. Lighting inconsistencies
+  5. Any other suspicious signs
+  
+  Respond with only 'Real' or 'Fake'.
+
+# 简单prompt
+simple_prompt: "Is this video fake? Answer: Real or Fake"
+
+# 中文prompt
+chinese_prompt: "请仔细分析这个视频，判断它是否是深度伪造（DeepFake）视频。请回答：真实（Real）或虚假（Fake）。"
+
+# 用于批量测试的prompt列表
+prompt_templates:
+  - "Is this video a DeepFake? Answer: Real or Fake"
+  - "Analyze this video for authenticity. Is it fake? Answer: Real or Fake"
+  - "Detect if this video contains DeepFake technology. Answer: Real or Fake"
+
