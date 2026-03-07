@@ -62,10 +62,12 @@ def test_qwen_model():
         return False
     
     try:
-        from transformers import AutoProcessor, AutoModelForVision2Seq
-        print("✅ Transformers 库已安装")
-    except ImportError:
-        print("❌ Transformers 未安装，请先安装: pip install transformers")
+        # 新版 transformers 使用 Qwen2VLForConditionalGeneration，不再提供 AutoModelForVision2Seq
+        from transformers import AutoProcessor, Qwen2VLForConditionalGeneration
+        print("✅ Transformers 库已安装（Qwen2-VL）")
+    except ImportError as e:
+        print("❌ Transformers 未安装或版本过旧，请安装/升级: pip install --upgrade transformers")
+        print(f"   详情: {e}")
         return False
     
     # 4. 创建处理器
@@ -97,7 +99,8 @@ def test_qwen_model():
     
     # 6. 检查是否有测试视频
     print("\n📋 步骤 5: 检查测试视频...")
-    test_video = "data/test_videos/test.mp4"
+    # test_video = "data/test_videos/test.mp4"
+    test_video = "/data1/yangye/dataset/_My_Test/video/WRA_PaulRyan1_001.mp4"
     test_video_path = Path(test_video)
     
     if test_video_path.exists():

@@ -60,7 +60,7 @@ def load_prompt_config(prompt_path: str = None):
         return yaml.safe_load(f)
 
 
-def quick_demo(video_path: str, model_name: str = "llava"):
+def quick_demo(video_path: str, model_name: str = "internvl"):
     """
     快速演示单个模型
     
@@ -140,7 +140,7 @@ def quick_demo(video_path: str, model_name: str = "llava"):
 if __name__ == "__main__":
     # 示例用法
     test_video = "/data1/yangye/dataset/_My_Test/video/set4_00298--QgedeMGTh5E_12--AniPortraitAudio.mp4"  # 请替换为实际的测试视频路径
-    model_name = "qwen"  # 可以改为其他模型名称
+    model_name = "internvl"  # 可以改为其他模型名称
     
     quick_demo(test_video, model_name)
 
