@@ -5,19 +5,19 @@ models:
   # Qwen2-VL-7B-Instruct
   qwen:
     path: "/data1/yangye/DeepFake_VLM_System/weight/Qwen2-VL-7B-Instruct"
-    device: "cuda:2"
+    device: "cuda:3"
     model_type: "qwen2vl"
-  
+
   # LLaVA-NeXT-Video-7B-DPO
   llava:
     path: "/data1/yangye/DeepFake_VLM_System/weight/LLaVA-NeXT-Video-7B-DPO"
-    device: "cuda:2"
+    device: "cuda:3"
     model_type: "llava"
   
   # InternVL2-8B
   internvl:
     path: "/data1/yangye/DeepFake_VLM_System/weight/InternVL2-8B"
-    device: "cuda:2"
+    device: "cuda:3"
     model_type: "internvl"
   
   # VideoLLaMA2.1-7B-AV
@@ -29,13 +29,13 @@ models:
   # cogvlm2-video-llama3-chat
   cogvlm:
     path: "/data1/yangye/DeepFake_VLM_System/weight/cogvlm2-video-llama3-chat"
-    device: "cuda:2"
+    device: "cuda:3"
     model_type: "cogvlm"
   
   # MiniCPM-V-2_6
   minicpm:
     path: "/data1/yangye/DeepFake_VLM_System/weight/MiniCPM-V-2_6"
-    device: "cuda:2"
+    device: "cuda:3"
     model_type: "minicpm"
 
 # 全局设置

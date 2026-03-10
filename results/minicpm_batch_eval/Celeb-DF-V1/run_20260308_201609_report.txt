@@ -1,0 +1,11 @@
+MiniCPM-V-2_6 批量鉴伪报告
+数据集: Celeb-DF-V1
+时间: 20260308_201609
+Prompt: Is this video a DeepFake? Answer: Real or Fake
+
+总样本: 20
+有效预测: 0
+Accuracy: 0.0000
+Precision(Fake): 0.0000
+Recall(Fake): 0.0000
+F1(Fake): 0.0000
