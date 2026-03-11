@@ -1,0 +1,19 @@
+{
+  "dataset": "Celeb-DF-V1",
+  "timestamp": "20260308_111355",
+  "total": 20,
+  "metrics": {
+    "total": 20,
+    "valid_predictions": 20,
+    "unknown_predictions": 0,
+    "TP": 0,
+    "FP": 0,
+    "TN": 20,
+    "FN": 0,
+    "accuracy": 1.0,
+    "precision_fake": 0.0,
+    "recall_fake": 0.0,
+    "f1_fake": 0.0
+  },
+  "prompt": "Is this video a DeepFake? Answer: Real or Fake"
+}

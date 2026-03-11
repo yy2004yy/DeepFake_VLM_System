@@ -3,7 +3,7 @@
 展示 from_pretrained() 的内部工作流程
 """
 import torch
-from transformers import AutoModelForVision2Seq, AutoProcessor
+from transformers import Qwen2VLForConditionalGeneration, AutoProcessor
 import os
 import time
 from pathlib import Path
@@ -60,7 +60,7 @@ def visualize_loading_process(model_path, cache_dir):
     print(f"\n{'='*70}")
     print("步骤 2: 加载模型权重")
     print(f"{'='*70}")
-    print("⏳ 正在执行: AutoModelForVision2Seq.from_pretrained(...)")
+    print("⏳ 正在执行: Qwen2VLForConditionalGeneration.from_pretrained(...)")
     print("   这可能会:")
     print("   - 从 Hugging Face Hub 下载模型（如果缓存不存在）")
     print("   - 或直接从本地缓存加载（如果已下载）")
@@ -68,7 +68,7 @@ def visualize_loading_process(model_path, cache_dir):
     start_time = time.time()
     
     try:
-        model = AutoModelForVision2Seq.from_pretrained(
+        model = Qwen2VLForConditionalGeneration.from_pretrained(
             model_path,
             cache_dir=cache_dir,
             torch_dtype=torch.bfloat16 if torch.cuda.is_available() else torch.float32,
