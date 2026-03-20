@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Celeb-DF-V1",
+    "total_videos": 1203,
+    "total_size_gb": 3.995623331516981,
+    "test_list_exists": true,
+    "test_videos": 100,
+    "test_real": 38,
+    "test_fake": 62
+  },
+  {
+    "name": "Celeb-DF-V2",
+    "total_videos": 6529,
+    "total_size_gb": 18.728018968366086,
+    "test_list_exists": true,
+    "test_videos": 518,
+    "test_real": 178,
+    "test_fake": 340
+  },
+  {
+    "name": "LAV-DF",
+    "total_videos": 136304,
+    "total_size_gb": 23.76787910424173,
+    "real_videos": 36431,
+    "fake_videos": 136304,
+    "metadata_loaded": true
+  },
+  {
+    "name": "FakeAVCeleb",
+    "total_videos": 21544,
+    "total_size_gb": 12.13235052023083,
+    "total_entries": 21566,
+    "categories": {
+      "A": 500,
+      "B": 500,
+      "C": 9709,
+      "D": 10857
+    }
+  },
+  {
+    "name": "DFDC",
+    "total_videos": 800,
+    "total_size_gb": 11.71951964776963
+  },
+  {
+    "name": "DFDCP",
+    "total_videos": 5250,
+    "total_size_gb": 38.876350157894194,
+    "test_videos": 2
+  },
+  {
+    "name": "FF++",
+    "total_videos": 9431,
+    "total_size_gb": 32.718165719881654,
+    "c0_videos": 0,
+    "c23_videos": 9431
+  }
+]

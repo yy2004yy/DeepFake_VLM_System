@@ -1,0 +1,500 @@
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00076/00109.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00166/00010.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00173/00118.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00366/00118.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00391/00052.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00475/00099.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00476/00109.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00478/00206.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00518/00031.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00701/00092.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00761/00072.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00781/00092.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00830/00143.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00944/00135.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id00987/00160.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01036/00010.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01076/00005.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01170/00021.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01171/00053.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01179/00160.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01207/00320.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01236/00005.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01392/00167.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01452/00001.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01521/00109.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01528/00017.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01530/00002.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01544/00044.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01597/00005.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01598/00044.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01610/00090.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01637/00002.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01691/00045.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01717/00005.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01779/00010.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01835/00130.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01856/00006.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01920/00099.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01933/00028.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01972/00078.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id01995/00071.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id02005/00052.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id02040/00476.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id02051/00015.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id02268/00036.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id02296/00019.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id02316/00094.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id02342/00191.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id02494/00050.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/men/id04727/00007.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id00220/00027.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id00359/00053.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id00371/00099.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id00460/00005.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id00568/00384.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id00577/00010.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id00592/00017.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id00707/00052.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id00829/00271.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id00832/00078.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id01178/00028.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id01532/00065.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id01661/00059.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id01783/00015.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id01838/00126.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id01907/00148.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id02071/00195.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id02301/00092.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id02508/00083.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id02586/00042.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id02617/00028.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id02721/00424.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id02808/00056.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id02824/00130.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id02838/00080.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id02948/00298.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id03103/00130.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id03569/00065.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id03656/00052.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id03658/00077.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id03713/00249.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id03747/00273.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id04055/00001.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id04245/00072.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id04374/00032.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id04376/00181.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id04437/00002.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id04540/00078.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id04547/00052.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id04689/00005.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id04705/00408.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id04736/00083.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id04820/00015.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id04939/00174.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id05106/00078.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id05231/00149.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id05235/00052.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id05251/00033.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id05252/00052.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/African/women/id05980/00143.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id00056/00028.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id00126/00173.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id00560/00041.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id00597/00019.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id00740/00015.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id00863/00069.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id01204/00092.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id01212/00183.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id01215/00001.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id01589/00017.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id01683/00052.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id02332/00055.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id02365/00028.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id02493/00073.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id02553/00043.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id02561/02561.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id03028/00466.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id03168/03168.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id03889/00052.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id03965/00051.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id04111/00015.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id04222/00078.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id04687/00066.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id04691/1.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id04726/00245.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id04774/00032.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id04789/002121.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id04884/00028.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id05268/00010.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id05332/00065.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id05383/00015.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id05479/05479.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id05743/00015.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id06152/06152.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id06269/00005.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id06467/00010.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id06470/00052.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id06535/00183.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id06591/00021.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id06594/00002.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id06776/00021.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id06807/00015.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id06878/00001.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id07102/00052.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id07338/00003.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id08299/00110.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id08613/00074.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id08652/00006.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id09053/00005.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/men/id09143/00056.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id00137/00025.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id00363/00014.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id00430/00209.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id00566/00032.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id00579/00030.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id00582/00006.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id00763/00074.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id00935/00005.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id01281/00040.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id01451/00099.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id02587/00020.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id02807/00032.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id03211/00032.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id03379/00032.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id03940/00025.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id04057/00015.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id04066/00013.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id04144/00028.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id04414/00001.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id04701/00017.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id05576/00368.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id05620/00005.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id05631/00073.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id05844/00072.mp4
+1 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/RealVideo-RealAudio/Asian (East)/women/id06054/00010.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_10_id00476_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_10_id01076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_10_id01179_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_10_id02005_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_10_id02342_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_12_id00518_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_12_id00761_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_12_id00987_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_12_id01856_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_12_id02296_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_2_id00166_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_2_id00701_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_2_id01236_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_2_id01521_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_2_id01598_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_4_id01392_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_4_id01528_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_4_id01691_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_4_id01995_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_4_id02296_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_7_id00166_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_7_id00478_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_7_id01452_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_7_id01717_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_7_id01995_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_8_id00166_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_8_id00701_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_8_id00761_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_8_id01170_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_8_id02005_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_9_id00076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_9_id01036_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_9_id01452_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_9_id01528_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_9_id02005_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id00173_UHoMXLSjlDo_id00475_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id00366_RSOgEoek8WM_id01995_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id00391_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id00475_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id00476_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id00701_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id00830_rfl3Teg9uew_id01544_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id01036_AohKaMtIHxA_id00476_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id01207_mt129WTRSII_id02316_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id01207_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id01544_uBo9585VW2A_id01779_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id01637_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id01691_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id01920_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id01995_YUR9wTypwIo_id01691_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id02005_7_Egh9mW5y4_id01972_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id02005_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id02316_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id02342_RJPBPhJB8TA_id00166_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00076/00109_id04727_AAnyugIAXao_id00391_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id00366_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id00391_TjJgUZaenWI_id00944_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id00476_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id00478_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id00761_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01170_7eoTTk4xyNo_id00518_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01171_XSINMRoTb0E_id01717_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01179_RnqLJMrWELw_id01835_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01179_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01392_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01452_4MqeoSxSy3w_id00366_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01528_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01637_5VjcPZm8knM_faceswap_id00166_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01637_5VjcPZm8knM_faceswap_id00761_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01637_5VjcPZm8knM_faceswap_id01171_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01637_5VjcPZm8knM_faceswap_id01530_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01637_5VjcPZm8knM_faceswap_id01598_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01637_5VjcPZm8knM_id00478_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id01995_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id02005_7_Egh9mW5y4_id01920_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id02040_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id02316_yrrNcmZ-xmI_id00475_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id02342_RJPBPhJB8TA_id01452_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00166/00010_id02494_lObg47hQleE_id00761_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id00076_Isiq7cA-DNE_id00076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id00366_RSOgEoek8WM_id01452_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id00476_UgdYVJ6xPYg_faceswap_id00166_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id00476_UgdYVJ6xPYg_faceswap_id00173_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id00476_UgdYVJ6xPYg_faceswap_id01530_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id00476_UgdYVJ6xPYg_faceswap_id01598_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id00476_UgdYVJ6xPYg_faceswap_id01779_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id00987_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id01170_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id01171_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id01207_mt129WTRSII_id01170_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id01207_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id01528_SBAS9Kcb8QY_id01521_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id01544_uBo9585VW2A_id00701_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id01597_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id01691_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id01717_JDW6p8yU13A_id01779_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id01717_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id01835_UZbWA0QfXXA_id01236_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id01920_w9C_knCPD94_id01392_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id02005_7_Egh9mW5y4_id00173_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id02040_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id02316_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00173/00118_id02494_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id00076_Isiq7cA-DNE_faceswap_id01170_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id00076_Isiq7cA-DNE_faceswap_id01779_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id00076_Isiq7cA-DNE_faceswap_id02316_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id00076_Isiq7cA-DNE_faceswap_id02342_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id00076_Isiq7cA-DNE_faceswap_id02494_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id00076_Isiq7cA-DNE_id00944_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id00476_UgdYVJ6xPYg_id00076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id00781_fvsSae9yc0A_id01597_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id00781_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01170_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01207_mt129WTRSII_id02316_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01236_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01528_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01544_uBo9585VW2A_id02342_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01598_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01637_5VjcPZm8knM_id01835_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01691_IVtS5z8Jrrk_id01597_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01717_JDW6p8yU13A_id01856_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01717_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01835_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01856_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id01920_w9C_knCPD94_id01170_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id02005_7_Egh9mW5y4_id01544_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id02005_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00366/00118_id02268_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id00166_PQV2ZbJBLNk_id00478_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id00166_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id00173_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id00366_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id00476_UgdYVJ6xPYg_faceswap_id00761_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id00476_UgdYVJ6xPYg_faceswap_id01179_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id00476_UgdYVJ6xPYg_faceswap_id01610_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id00476_UgdYVJ6xPYg_faceswap_id02005_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id00476_UgdYVJ6xPYg_faceswap_id02342_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id00476_UgdYVJ6xPYg_id00478_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id01170_7eoTTk4xyNo_id01779_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id01171_XSINMRoTb0E_id01171_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id01179_RnqLJMrWELw_id01856_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id01236_7WdumGR5-JM_id02051_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id01530_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id01597_52WEZxe4_GE_id00518_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id01598_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id01779_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id01995_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id02296_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id02342_RJPBPhJB8TA_id01779_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id02494_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00391/00052_id04727_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_0_id01530_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_0_id01920_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_0_id01972_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_0_id02316_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_0_id04727_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id00076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id00478_UOK9hQZm-6k_id01392_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id00701_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id00830_rfl3Teg9uew_id00944_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id01076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id01170_7eoTTk4xyNo_id02296_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id01170_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id01171_XSINMRoTb0E_id01598_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id01179_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id01521_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id01597_52WEZxe4_GE_id00830_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id01637_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id01779_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id02040_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id02296_IAgOrCuY8vU_id00830_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id02296_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id02316_yrrNcmZ-xmI_id01598_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00475/00099_id02494_lObg47hQleE_id01530_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00173_UHoMXLSjlDo_id00781_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00173_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00366_RSOgEoek8WM_id04727_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00476_UgdYVJ6xPYg_faceswap_id00076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00476_UgdYVJ6xPYg_faceswap_id00761_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00476_UgdYVJ6xPYg_faceswap_id00781_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00476_UgdYVJ6xPYg_faceswap_id00830_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00476_UgdYVJ6xPYg_faceswap_id01207_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00781_fvsSae9yc0A_faceswap_id00476_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00781_fvsSae9yc0A_faceswap_id00944_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00781_fvsSae9yc0A_faceswap_id01597_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00781_fvsSae9yc0A_faceswap_id01691_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00781_fvsSae9yc0A_faceswap_id04727_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00781_fvsSae9yc0A_id01036_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id00944_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id01207_mt129WTRSII_id02494_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id01392_fF-g0KFJ7lg_id00830_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id01521_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id01544_uBo9585VW2A_id02494_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id01835_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id01995_YUR9wTypwIo_id01598_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id02005_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id02296_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id02316_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id02494_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00476/00109_id04727_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00109_11_id00478_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00109_11_id01610_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00109_11_id01856_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00109_11_id02005_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00109_11_id02342_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id00166_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id00475_xQjvXRcnPvw_id01835_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id00478_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id00518_qm7oQcDg4oI_id01597_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id00781_fvsSae9yc0A_id00944_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id00944_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id01171_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id01179_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id01528_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id01544_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id01597_52WEZxe4_GE_id00781_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id01972_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id02051_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id02296_IAgOrCuY8vU_id00366_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00478/00206_id04727_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_0_id00166_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_0_id00391_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_0_id00830_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_0_id01170_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_0_id02268_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_1_id00478_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_1_id00987_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_1_id01076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_1_id01207_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_1_id02494_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_2_id01544_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_2_id01598_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_2_id01717_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_2_id01835_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_2_id02296_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_3_id00475_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_3_id01528_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_3_id01691_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_3_id02040_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_3_id02268_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id00701_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id00781_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id00830_rfl3Teg9uew_id00173_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id01036_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id01179_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id01528_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id01597_52WEZxe4_GE_id02268_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id01972_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id01995_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id02040_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id02268_irA9myDvW-I_id01610_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id02268_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id02316_yrrNcmZ-xmI_id01452_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00518/00031_id02494_lObg47hQleE_id01179_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id00076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id00391_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id00830_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id00987_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id01036_AohKaMtIHxA_faceswap_id00391_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id01036_AohKaMtIHxA_faceswap_id01392_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id01036_AohKaMtIHxA_faceswap_id01528_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id01036_AohKaMtIHxA_faceswap_id01610_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id01036_AohKaMtIHxA_faceswap_id01972_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id01179_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id01392_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id01597_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id01717_JDW6p8yU13A_id02005_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id01779_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id01835_UZbWA0QfXXA_id02005_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id01920_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id02316_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00701/00092_id04727_AAnyugIAXao_id02342_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id00475_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id00781_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id00944_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id00987_S4evN4CPCe4_id01835_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01076_9bqxgm5fT58_id01207_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01171_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01392_fF-g0KFJ7lg_id01170_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01452_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01598_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01717_JDW6p8yU13A_id00761_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01717_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01835_UZbWA0QfXXA_faceswap_id00478_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01835_UZbWA0QfXXA_faceswap_id00761_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01835_UZbWA0QfXXA_faceswap_id01036_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01835_UZbWA0QfXXA_faceswap_id01528_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01835_UZbWA0QfXXA_faceswap_id01717_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01835_UZbWA0QfXXA_id01610_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01856_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01920_w9C_knCPD94_id00076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id01972_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id02051_LSz6x_fNV_Y_id01598_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id02342_RJPBPhJB8TA_id01995_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00761/00072_id02342_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id00366_RSOgEoek8WM_id02494_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id00475_xQjvXRcnPvw_id00366_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id00476_UgdYVJ6xPYg_faceswap_id01170_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id00476_UgdYVJ6xPYg_faceswap_id01610_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id00476_UgdYVJ6xPYg_faceswap_id01972_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id00476_UgdYVJ6xPYg_faceswap_id01995_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id00476_UgdYVJ6xPYg_faceswap_id02494_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id00476_UgdYVJ6xPYg_id01170_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id00478_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id00518_qm7oQcDg4oI_id01179_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id00701_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id00781_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id01171_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id01179_RnqLJMrWELw_id00076_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id01236_7WdumGR5-JM_id02342_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id01236_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id01392_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id01610_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id01972_hBYoeQTm8ZQ_id02342_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id02316_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id02342_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00781/00092_id02494_lObg47hQleE_id01171_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00830/00143_id00076_Isiq7cA-DNE_faceswap_id00478_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00830/00143_id00076_Isiq7cA-DNE_faceswap_id01207_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00830/00143_id00076_Isiq7cA-DNE_faceswap_id01544_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00830/00143_id00076_Isiq7cA-DNE_faceswap_id01920_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00830/00143_id00076_Isiq7cA-DNE_id00781_wavtolip.mp4
+0 /data1/yangye/dataset/FakeAVCeleb/FakeAVCeleb_v1.2/FakeVideo-FakeAudio/African/men/id00830/00143_id00173_wavtolip.mp4
