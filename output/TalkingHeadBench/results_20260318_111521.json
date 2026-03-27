@@ -1,0 +1,1196 @@
+{
+  "model_path": "/data1/yangye/DF_Project/Qwen3-VL-8B-Instruct/weight",
+  "metrics": {
+    "total": 131,
+    "correct": 66,
+    "accuracy": 0.5038167938931297,
+    "real_total": 65,
+    "real_correct": 1,
+    "real_accuracy": 0.015384615384615385,
+    "fake_total": 66,
+    "fake_correct": 65,
+    "fake_accuracy": 0.9848484848484849,
+    "uncertain": 0
+  },
+  "results": [
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__exit_phone_room.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts a woman walking down a modern office hallway. Her facial expressions and movements appear natural, with consistent lighting and realistic shadows. There are no obvious signs of facial distortion, unnatural blinking, or lip-sync anomalies. The background elements, including the hallway, doors, and people, are coherent and show no visual artifacts or inconsistencies typically associated with DeepFakes. The motion blur and camera perspective are consistent with a real camera recording in an indoor environment. No artificial or manipulated features are detectable.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__hugging_happy.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women interacting in front of a painted brick wall. The woman on the right is smiling and appears to be speaking or laughing, while the other woman turns toward her. Facial expressions and lip movements seem natural and synchronized with the context. Lighting is consistent with outdoor or well-lit indoor conditions, and there are no visible artifacts, unnatural skin textures, or mismatched shadows that would suggest AI manipulation. The background and clothing details are coherent and show no signs of generative AI artifacts. No deepfake indicators are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__kitchen_pan.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video appears to show two women engaged in a conversation in what looks like a café or casual dining setting. The lighting is consistent with natural indoor illumination, shadows and reflections on the refrigerators and table are realistic, and the background elements (refrigerators, posters, stools) are coherent and undistorted. Facial expressions, including smiles and eye contact, appear natural and synchronized with the context of conversation. There are no visible artifacts such as unnatural skin textures, inconsistent blinking, or lip-syncing errors that would suggest DeepFake manipulation. The camera movement is smooth and consistent with handheld or dolly shots in a real environment. No visual anomalies indicative of AI-generated or manipulated imagery are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__kitchen_still.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two individuals engaged in a conversation in an indoor setting. The woman facing the camera has natural skin texture, consistent lighting, and realistic facial movements including blinking and lip synchronization with speech. Her posture, hand gestures, and background elements (such as the framed poster and refrigerators) appear coherent and undistorted. There are no visible artifacts, unnatural skin textures, or inconsistencies in motion that would suggest AI manipulation or DeepFake generation. The scene appears to be a genuine recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__meeting_serious.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows four women seated around a conference table in a professional setting. Facial expressions, head movements, and hand gestures appear natural and synchronized with speech. Skin texture, lighting consistency, and reflections on the screen behind them are realistic. There are no visible artifacts such as unnatural skin textures, inconsistent blinking, or lip-syncing errors. The environment, including shadows and reflections, appears consistent with a real video recording. No visual anomalies typical of DeepFakes are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__outside_talking_pan_laughing.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman standing in front of a metal shutter, gesturing and smiling. Her facial expressions and hand movements appear natural and fluid. Skin texture and lighting are consistent with a real outdoor or semi-outdoor environment. There are no visible artifacts such as unnatural skin texture, inconsistent lighting, or mismatched lip synchronization that would suggest DeepFake manipulation. The background and subject remain stable without any telltale signs of AI-generated anomalies.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__outside_talking_still_laughing.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The subject's facial expressions, eye blinking, and hand gestures appear natural and synchronized with speech. Skin texture and lighting are consistent with a real outdoor or studio shot, with no visible artifacts, warping, or unnatural transitions. The background metal shutter shows realistic wear and lighting reflections without distortion. No signs of DeepFake artifacts such as inconsistent facial geometry, unnatural lip sync, or texture mismatch are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__podium_speech_happy.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The woman in the video displays natural skin texture, consistent lighting, and realistic facial movements including blinking and lip synchronization with speech. Her gestures appear fluid and proportional to her body, and there are no visible artifacts, warping, or unnatural shadows that would suggest AI manipulation. The background and objects (whiteboard, wall panel) remain stable and undistorted, with no signs of deepfake artifacts such as inconsistent depth, texture mismatch, or unnatural reflections. All visual elements align with a real human in a real environment.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__secret_conversation.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women engaged in a conversation in an indoor setting. Their facial expressions, head movements, and hand gestures appear natural and synchronized with speech. Skin textures, lighting consistency, and shadows are coherent with the environment. Eye blinking and lip movements are realistic and temporally aligned with speech. No visual artifacts, unnatural distortions, or inconsistencies typical of DeepFakes (e.g., warped features, mismatched lighting, or inconsistent motion) are evident. The scene appears to be a genuine recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__talking_against_wall.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The subject's facial expressions, lip movements, and eye blinking appear natural and synchronized with speech. Skin texture is consistent, lighting is uniform across the face and background, and there are no visible artifacts, warping, or unnatural distortions. The background pattern remains static and undistorted, and the subject’s posture and hand movements are consistent with a real person speaking. No DeepFake indicators such as inconsistent lighting, unnatural skin texture, or mismatched facial features are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__talking_angry_couch.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women engaged in a conversation in a modern indoor setting. The woman on the left, wearing a black top, exhibits natural facial expressions, blinking, and lip movements that appear synchronized with speech. Her skin texture and lighting are consistent with a real camera capture, showing subtle shadows and reflections typical of studio or well-lit environments. The background elements, including the tripod, couch, and branded signage, are coherent and show no signs of distortion or AI artifacts. There are no visual anomalies such as unnatural skin texture, inconsistent lighting, or mismatched facial movements that would suggest DeepFake manipulation. The overall composition and motion appear authentic.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__walk_down_hall_angry.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman walking down a modern hallway with natural lighting and consistent shadows. Her facial expressions, eye blinking, and head movement appear organic and synchronized with her walking motion. Skin texture and lighting are consistent with real camera capture, without signs of artificial warping, unnatural skin texture, or mismatched lip sync. Background elements (doors, walls, lighting fixtures) are coherent and show no visual artifacts typical of DeepFakes. No anomalies detected.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__walking_and_outside_surprised.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women walking and interacting on a city street. Their facial expressions, head movements, and natural body language appear consistent with real human behavior. Skin texture, lighting, and shadows are coherent with outdoor urban illumination. Eye blinking and lip synchronization with speech are natural and not mechanically distorted. No visual artifacts, unnatural skin textures, or inconsistent lighting patterns typical of DeepFakes are evident. The background environment, including cars and storefronts, remains consistent and undistorted. All visual cues suggest a real, unedited video.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__walking_down_indoor_hall_disgust.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women walking down a modern office hallway while conversing. Their facial expressions, lip movements, and head gestures appear natural and synchronized with speech. Skin texture, lighting, and shadows are consistent with real-world filming. Background elements, including hallway architecture, signage, and depth of field, are coherent and show no signs of AI-generated artifacts or unnatural distortions. No visual anomalies such as inconsistent blinking, unnatural skin texture, or mismatched lighting are present. The motion and perspective are consistent with a handheld or steady cam shot in a real environment.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__walking_down_street_outside_angry.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts a woman walking on a city sidewalk with natural background elements including trees, parked cars, and buildings. Her facial features, skin texture, and clothing appear consistent with real-world video capture. There are no visible signs of facial distortion, unnatural blinking, lip-sync anomalies, or lighting inconsistencies typically associated with DeepFakes. The motion blur and depth of field are consistent with handheld or steady-cam footage in an urban environment. No AI-generated artifacts or telltale signs of synthetic manipulation are evident.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/01__walking_outside_cafe_disgusted.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a person walking on a city sidewalk with natural background activity, including other pedestrians and a camera tripod. The subject’s facial features, clothing, and movement appear consistent with real-world footage. There are no visible signs of AI-generated artifacts such as unnatural skin texture, inconsistent lighting, mismatched eye blinking, or lip-sync anomalies. The reflections in the glass door and the depth of field appear authentic. No DeepFake indicators are detected.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__exit_phone_room.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts a woman walking down a hallway with natural lighting and consistent shadows. Her facial expressions, eye movements, and head orientation appear organic and synchronized with her walking motion. There are no visible skin texture anomalies, unnatural blurring, or lip-syncing issues. The background elements, including doors, lighting fixtures, and pipe details, are coherent and consistent with a real indoor environment. No signs of AI-generated artifacts or DeepFake telltale signs (e.g., inconsistent lighting, distorted anatomy, or unnatural motion) are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__hugging_happy.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two individuals interacting in front of a brick wall with yellow paint. The woman is smiling and appears to be hugging the other person. The lighting, shadows, and background textures are consistent with a real outdoor or semi-outdoor environment. Skin texture and facial expressions appear natural, with no obvious signs of artificial manipulation. Eye blinking and head movements seem synchronized with natural motion. There are no visible artifacts, warping, or inconsistencies typical of DeepFakes. The overall visual coherence and lack of synthetic anomalies suggest the video is authentic.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__kitchen_pan.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women engaged in a conversation in what appears to be a café or casual office setting. The lighting is consistent with natural indoor illumination, and shadows and reflections on the glass refrigerators and tabletops appear physically accurate. Facial expressions, head movements, and lip synchronization with speech are natural and fluid. Skin texture and clothing details (fabric folds, stitching, and reflections) appear authentic without signs of AI artifacts such as unnatural skin smearing, inconsistent blinking, or mismatched lighting. There are no visible visual anomalies typically associated with DeepFakes. The scene’s depth, perspective, and background elements (refrigerators, posters, chairs) are coherent and consistent with a real environment.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__kitchen_still.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "output": "{\n  \"reasoning\": \"The video shows two women engaged in a conversation in an indoor setting. Facial expressions, lip movements, and hand gestures appear natural and synchronized with speech. Skin texture, lighting, and shadows are consistent with a real camera capture. Background elements, including the refrigerator, framed poster, and passing person, are coherent and show realistic motion blur and depth. No signs of facial distortion, unnatural blinking, or inconsistent lighting or texture are present. The scene appears to be a genuine recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__meeting_serious.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts four women in a meeting room engaged in conversation. Their facial expressions, eye movements, and lip synchronization appear natural and consistent with real human interaction. Skin textures and lighting are uniform and realistic, with no visible artifacts or unnatural distortions. The reflections on the screen behind them match the room’s lighting and do not show any AI-generated anomalies. There are no signs of deepfake artifacts such as inconsistent blinking, unnatural mouth movements, or distorted facial geometry. The scene appears to be a genuine recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__outside_talking_pan_laughing.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman standing in front of a metal shutter, gesturing and speaking. Her facial expressions and movements appear natural, with consistent lip synchronization to any implied speech (though audio is not provided). Skin texture, lighting, and shadows are consistent with a real outdoor or semi-outdoor environment. There are no visible artifacts, warping, or unnatural blending that would suggest DeepFake manipulation. The background remains static and coherent, and the subject’s clothing and scarf appear physically plausible with natural folds and shadows. No visual anomalies indicative of AI-generated or DeepFake content are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__outside_talking_still_laughing.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman standing in front of a corrugated metal wall, making expressive hand gestures and facial movements. Her skin texture, lighting, and shadows appear natural and consistent with real-world conditions. Eye blinking and lip movements are synchronized with her speech, and there are no visible artifacts, unnatural distortions, or inconsistencies in facial features or background. The motion and depth of field are consistent with a real camera capture. No signs of DeepFake artifacts (e.g., warped facial features, mismatched lighting, or unnatural motion) are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__podium_speech_happy.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The woman in the video displays natural skin texture, consistent lighting, and realistic eye blinking and lip synchronization with speech. Her movements are fluid and appear organic, without the telltale artifacts of DeepFakes such as unnatural facial expressions, inconsistent shadows, or distorted anatomy. The background and objects (whiteboard, thermostat, table) remain static and correctly proportioned, with no warping or AI-induced anomalies. All visual elements align with a real human recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__secret_conversation.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts two women engaged in a conversation in an indoor setting. Visual inspection reveals natural skin textures, consistent lighting across both subjects and the environment, and realistic facial movements including blinking and lip synchronization with speech. The background elements (wall patterns, furniture, and reflections) appear coherent and undistorted. There are no signs of unnatural distortions, facial artifacts, or inconsistent motion that would suggest DeepFake manipulation. The scene appears to be a genuine recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__talking_against_wall.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The subject's facial expressions and mouth movements appear natural and synchronized with implied speech. Skin texture is consistent and shows no obvious artifacts or warping. Eyes blink naturally and maintain consistent lighting and shadowing across frames. Background geometry remains stable without warping or inconsistencies. No signs of AI-generated artifacts, such as unnatural skin textures, mismatched lighting, or inconsistent facial features, are present. The overall visual coherence suggests a real human recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__talking_angry_couch.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women engaged in conversation in a modern indoor setting. Facial expressions, head movements, and lip synchronization appear natural and consistent with real human behavior. Skin texture and lighting are uniform and realistic, with no visible artifacts or unnatural distortions. There are no signs of common DeepFake anomalies such as inconsistent blinking, mismatched mouth movements, or unnatural skin textures. The background and lighting also appear authentic, with no telltale signs of AI-generated imagery. Based on these observations, the video appears to be a genuine recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__walk_down_hall_angry.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman walking down a hallway in what appears to be an office or modern building. The lighting is consistent with indoor fluorescent or LED sources, and shadows and reflections on the floor are natural. The woman’s facial expressions, eye movement, and walking motion appear organic and synchronized with her movement. There are no visible artifacts such as unnatural skin texture, inconsistent lighting, or lip-sync anomalies. The background elements, including doors, walls, and ceiling fixtures, are coherent and show no signs of generative AI distortion. No deepfake indicators are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__walking_and_outside_surprised.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women walking and interacting on a city street. Their facial expressions, head movements, and natural gestures appear fluid and consistent with real human behavior. Skin texture, lighting, shadows, and reflections on the street and buildings align naturally with outdoor daylight conditions. There are no visible signs of artificial artifacts, such as inconsistent blinking, unnatural lip synchronization, or skin texture anomalies that are typical in DeepFakes. The background environment, including vehicles, storefronts, and pedestrians, remains coherent and undistorted. No visual anomalies suggest synthetic manipulation.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__walking_down_indoor_hall_disgust.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women walking and talking in an office hallway. Their facial expressions, lip movements, and head gestures appear natural and synchronized with speech. Skin texture and lighting are consistent with real footage, with no visible artifacts, unnatural blurring, or mismatched shadows. Background elements, including depth of field and reflections on the glass doors, appear authentic. No signs of DeepFake anomalies such as inconsistent eye blinking, unnatural mouth movements, or synthetic skin textures are present. The motion blur and camera movement are consistent with handheld footage in a real environment.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__walking_down_street_outside_angry.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts a woman walking on a city sidewalk. Her facial expressions, eye blinking, and head movement appear natural and consistent with real human behavior. Lighting is consistent with outdoor daylight, shadows align with the time of day, and background elements (cars, buildings, trees, signage) show no signs of distortion or artificial manipulation. There are no visible artifacts such as unnatural skin texture, inconsistent lip synchronization, or warped anatomy that would suggest DeepFake manipulation. The scene appears to be a standard candid or staged urban shot without digital anomalies.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/02__walking_outside_cafe_disgusted.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman walking past a storefront with consistent lighting and natural motion. Her facial expressions, eye movement, and lip synchronization appear natural and unaltered. There are no visible artifacts such as unnatural skin texture, inconsistent shadows, or mismatched reflections that would suggest AI manipulation. The background and reflections in the glass door are coherent with the environment. No DeepFake indicators are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__exit_phone_room.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman walking down a hallway with natural lighting and consistent shadows. Her facial expressions, eye blinking, and lip movements appear synchronized with her walking motion, which is typical of real footage. There are no visible skin texture abnormalities, unnatural lighting distortions, or telltale signs of AI manipulation such as inconsistent facial features or background anomalies. The environment and motion are coherent and realistic. No DeepFake artifacts are detectable.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__hugging_happy.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women interacting in front of a yellow brick wall. The woman on the right displays natural facial expressions, including smiling and gesturing, with consistent lip movement and eye blinking that appear synchronized with speech. Skin texture and lighting are consistent with a real outdoor or well-lit indoor setting. There are no visible artifacts, unnatural skin textures, or inconsistent shadows that would suggest AI manipulation. The motion and depth of field appear natural, with no telltale signs of DeepFake artifacts such as warped facial features or mismatched lighting. Based on these observations, the video appears authentic.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__kitchen_pan.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women in what appears to be a café or breakroom setting. The lighting is consistent with indoor fluorescent or ambient lighting, and shadows and reflections on the refrigerators and table surface appear natural. Facial expressions and head movements are fluid and synchronized with the environment. The woman speaking has natural blinking, slight facial micro-movements, and consistent lip synchronization with implied speech. Skin texture and hair appear natural without obvious AI artifacts or unnatural smoothing. Background elements (refrigerators, posters, bar stools) are coherent and show no visual inconsistencies or distortions. No signs of DeepFake artifacts such as unnatural eye movement, mismatched lighting, or facial warping are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__kitchen_still.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts two individuals engaged in a conversation in what appears to be a café or office setting. The woman speaking shows natural facial expressions, consistent lip movements synchronized with speech, and realistic eye blinking and head movements. Skin texture, lighting, shadows, and reflections on the refrigerator and wall art appear consistent with a real environment. There are no visible artifacts, unnatural distortions, or inconsistencies typical of DeepFake videos (e.g., warped facial features, mismatched lighting, or unnatural eye/blink behavior). The background elements, including the poster and refrigerators, remain stable and correctly proportioned without any AI-induced anomalies. All visual cues suggest a genuine recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__meeting_serious.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows four women seated around a conference table in a professional setting. Their facial expressions, eye movements, and lip synchronization appear natural and consistent with real human behavior. Skin textures, lighting, shadows, and reflections on the screen behind them are coherent and realistic. There are no visible artifacts such as unnatural skin texture, inconsistent blinking, or mismatched mouth movements that would suggest DeepFake manipulation. The environment and objects (like the conference phone and chairs) are rendered with realistic perspective and lighting, with no telltale signs of AI-generated anomalies.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__outside_talking_pan_laughing.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman standing in front of a corrugated metal wall. Her facial expressions and hand gestures appear natural and fluid, with consistent lighting and shadows across her face and clothing. There are no visible artifacts such as unnatural skin texture, inconsistent eye blinking, or lip-syncing errors. The background remains static and consistent, and the subject’s movements are physically plausible. No signs of AI-generated anomalies or DeepFake artifacts are detectable in this clip.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__outside_talking_still_laughing.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman standing in front of a corrugated metal wall, speaking and gesturing naturally. Her facial expressions, blinking, and lip movements appear synchronized with speech, and there are no visible artifacts, unnatural skin textures, or inconsistent lighting. The background remains static and consistent, and the subject’s clothing and scarf show natural folds and movement without distortion. No signs of DeepFake artifacts (e.g., warped features, inconsistent shadows, or mismatched motion) are present. The scene appears to be a real, unedited recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__podium_speech_happy.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The woman in the video appears to be speaking and gesturing naturally. Her facial expressions, eye movements, and lip synchronization with speech seem consistent and realistic. There are no visible artifacts such as unnatural skin texture, inconsistent lighting, or odd shadows. Her hands move fluidly and her posture is natural. No visual anomalies indicative of DeepFake manipulation are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__secret_conversation.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts two women engaged in a natural conversation in an indoor setting. Their facial expressions, head movements, and gestures appear synchronized with speech and realistic in context. Skin texture, lighting consistency, and shadows on their faces and clothing are coherent with the environment. Eye blinking and lip movement are natural and temporally aligned with speech. No visual anomalies such as unnatural skin textures, inconsistent lighting, or mismatched facial movements are present. The scene composition, including background elements and camera perspective, appears authentic without signs of AI manipulation or DeepFake artifacts.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__talking_against_wall.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The subject's facial expressions, lip movements, and eye blinking appear natural and synchronized with implied speech. Skin texture and lighting are consistent across the frame with no visible artifacts, warping, or unnatural transitions. The background pattern remains static and undistorted, and there are no telltale signs of AI-generated artifacts such as inconsistent shadows, unnatural eye reflections, or mismatched motion. These characteristics are consistent with a real human recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__talking_angry_couch.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two individuals engaged in conversation in an indoor setting. The woman in focus displays natural facial expressions, consistent blinking, and lip movement synchronized with speech. Skin texture appears organic, with no visible artifacts or unnatural smoothing. Lighting is consistent with an indoor environment, and shadows and reflections align with the scene’s setup. Background elements, including furniture, lighting equipment, and wall decor, appear coherent and undistorted. There are no signs of facial warping, inconsistent motion, or telltale DeepFake artifacts such as unnatural eye movements or mismatched lighting. All visual elements appear authentic and consistent with real footage.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__walk_down_hall_angry.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts a woman walking down a modern hallway with natural lighting and consistent shadows. Her facial expressions, eye movement, and lip synchronization appear natural and fluid. Skin texture and lighting are consistent with real-world video capture, without signs of artificial warping, unnatural skin texture, or inconsistent lighting that often indicate DeepFakes. There are no visible artifacts, blurring, or mismatched motion that would suggest synthetic generation. The background elements, including the hallway, doors, and ambient lighting, also appear physically coherent and unaltered. Based on these observations, the video appears authentic.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__walking_and_outside_surprised.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women walking and talking on a city street. Their facial expressions, blinking, and lip movements appear natural and synchronized with speech. Skin texture, lighting consistency, and background elements (cars, storefronts, pedestrians) are coherent with real-world footage. No signs of facial distortion, unnatural skin textures, or AI-generated artifacts are visible. The camera movement and depth of field also appear consistent with handheld or gimbal footage in an urban environment. There are no visual anomalies indicative of DeepFake manipulation.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__walking_down_indoor_hall_disgust.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women walking and talking in an office hallway. Their facial expressions, head movements, and lip synchronization appear natural and consistent with real human behavior. Skin texture, lighting, shadows, and background details (such as the exit sign, door frames, and office furniture) are coherent and show no signs of AI-generated artifacts or unnatural distortions. There is no evidence of deepfake telltale signs such as inconsistent eye blinking, unnatural skin textures, or mismatched lighting and shadows. The motion blur and depth of field also appear consistent with a real camera recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__walking_down_street_outside_angry.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman standing on a city sidewalk with natural background elements including cars, trees, and pedestrians. Her facial features, skin texture, and clothing appear consistent with real-world footage. There is no visible sign of facial distortion, unnatural blinking, or lip-sync anomalies. Lighting and shadows are consistent with outdoor daylight, and the background elements (vehicles, trees, buildings) are coherent and show natural motion blur and depth. No AI-generated artifacts or inconsistencies are apparent. The scene appears to be a genuine, unedited real-world recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/03__walking_outside_cafe_disgusted.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman walking out of a building with natural movement, consistent lighting, and realistic facial expressions and blinking. There are no visible artifacts, unnatural skin textures, or lip-syncing errors. The background and reflections in the glass door appear consistent with a real urban environment. No signs of AI manipulation or DeepFake indicators are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/04__exit_phone_room.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts a woman walking down a hallway. Her facial expressions and movement appear natural, with consistent lighting and realistic shadows. There are no visible skin texture abnormalities, unnatural eye blinking, or lip-syncing issues. The background and environment show coherent perspective and consistent motion blur from movement. No telltale signs of DeepFake artifacts such as inconsistent facial geometry, duplicated or smeared features, or unnatural lighting transitions are present. The scene appears to be a real, unedited video.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/04__kitchen_pan.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two individuals engaged in a conversation in an indoor setting, likely a café or office. Facial expressions, skin texture, and lighting appear natural and consistent with real footage. Eye blinking and lip synchronization with speech are coherent and realistic. There are no visible artifacts, unnatural distortions, or inconsistencies typical of DeepFakes. The background elements, including reflections in the refrigerators and framed posters, are consistent and undistorted. No signs of AI-generated anomalies such as mismatched facial features, unnatural skin textures, or inconsistent lighting are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/04__kitchen_still.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts two women engaged in a conversation at a table in what appears to be a casual indoor setting. The facial expressions, eye blinking, and lip movements of the woman speaking appear natural and synchronized with her speech. Skin texture, lighting, shadows, and background elements (including the fridge, framed poster, and table surface) are consistent with a real environment. There are no visible artifacts such as unnatural skin texture, inconsistent lighting, or mismatched facial features that would suggest AI manipulation or DeepFake generation. The camera angle and depth of field also appear natural, without the telltale signs of synthetic rendering.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/04__outside_talking_pan_laughing.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman standing in front of a corrugated metal wall. Her movements are natural, including subtle hand gestures and slight body shifts. Her facial expressions and lip movements appear synchronized with any potential audio (though audio is not provided). Skin texture and lighting are consistent with a real outdoor or studio environment. There are no obvious visual anomalies such as unnatural skin texture, inconsistent shadows, or distorted facial features that would suggest DeepFake manipulation. The background remains static and coherent, with no artifacts or warping. Overall, the video exhibits characteristics of a real human performance.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/04__outside_talking_still_laughing.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The subject’s facial expressions and hand gestures appear natural and fluid. Skin texture and lighting are consistent with outdoor or well-lit studio conditions. Eye blinking and head movements are synchronized with speech, and there are no visible artifacts, warping, or unnatural textures typical of DeepFakes. The background remains static and consistent without any AI-induced distortions. Overall, the video exhibits characteristics of a real human performance.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/04__podium_speech_happy.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The subject's facial expressions, eye blinking, and lip synchronization appear natural and consistent with real human movement. Skin texture and lighting are uniform and realistic, with no visible artifacts or unnatural distortions. There are no signs of AI-generated anomalies such as inconsistent shadows, unnatural skin texture, or mismatched facial features. The background and subject’s clothing also appear consistent with a real recording environment.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/04__secret_conversation.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts two women engaged in a conversation in an indoor setting. Visual inspection reveals natural skin textures, consistent lighting across both subjects, realistic eye blinking and head movements, and natural lip synchronization with speech. There are no visible artifacts such as unnatural facial distortions, inconsistent shadows, or mismatched background elements that would suggest DeepFake manipulation. The scene appears to be a candid or staged real-life interaction with no detectable AI-generated anomalies.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/04__talking_against_wall.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The subject's facial expressions and mouth movements appear natural and synchronized with speech. Skin texture and lighting are consistent across the frame, with no visible artifacts or unnatural distortions. Eye blinking and head movements are fluid and realistic. No signs of DeepFake artifacts such as inconsistent lighting, odd shadows, or unnatural skin textures are present. The background pattern remains static and undistorted, and the subject's clothing and accessories (necklace, watch, scarf) show no anomalies. Overall, the video exhibits characteristics of a real human recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/04__talking_angry_couch.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two women engaged in a conversation in an indoor setting. The woman on the left is speaking and gesturing naturally, with consistent facial expressions, blinking, and lip synchronization that aligns with speech. Skin texture appears natural, lighting is uniform and realistic, and shadows fall consistently with the environment. There are no visual anomalies such as unnatural skin textures, inconsistent lighting, or artificial facial distortions. The background elements, including signage and furniture, are coherent and undistorted. All visual cues suggest a real, unedited recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/04__walk_down_hall_angry.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a person walking down a modern hallway with consistent lighting and natural shadows. The subject's movement, facial expressions, and clothing appear physically coherent without any noticeable distortions, artifacts, or unnatural skin textures. There is no evidence of lip-syncing anomalies, inconsistent eye blinking, or lighting mismatches that would suggest AI manipulation or DeepFake generation. The environment and subject behavior are consistent with a real, unedited video.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/04__walking_down_street_outside_angry.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman walking down a city sidewalk with natural lighting, consistent background elements (cars, trees, buildings), and realistic motion. Her facial expressions and head movements appear natural, with no visible skin texture anomalies, unnatural blinking, or lip-syncing issues. The depth of field, shadows, and reflections on the pavement and windows are consistent with real-world filming. No signs of AI-generated artifacts or DeepFake telltale signs (e.g., inconsistent lighting, warped features, or unnatural motion) are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/04__walking_outside_cafe_disgusted.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a person exiting a building with natural motion and consistent lighting. The facial expressions, eye blinking, and lip movement appear synchronized with the environment and do not show any telltale signs of AI manipulation such as unnatural skin texture, inconsistent lighting, or mismatched facial movements. The background and reflections on the glass door are coherent and realistic. No visual anomalies indicative of DeepFake technology are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/05__exit_phone_room.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a person walking down a hallway and stopping to face the camera. The subject’s facial features, skin texture, and lighting appear natural and consistent with real-world video capture. There is no visible distortion, unnatural blinking, or lip-sync anomalies. The background and environment are coherent with consistent lighting and depth. No signs of AI-generated artifacts or DeepFake telltale signs (e.g., inconsistent shadows, unnatural skin textures, or mismatched motion) are present. The motion and perspective are physically plausible.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/05__hugging_happy.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts two women conversing in front of a yellow brick wall. Facial expressions, head movements, and natural body language appear consistent with real human interaction. Skin texture, lighting, and shadows are uniform and realistic, with no visible artifacts, warping, or unnatural transitions. Lip synchronization with speech (though audio is not provided) appears plausible from visual cues. There are no signs of DeepFake anomalies such as inconsistent eye blinking, unnatural skin textures, or mismatched lighting. The scene composition, clothing, and background details are coherent and realistic.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/05__kitchen_pan.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video depicts two individuals seated at a table in what appears to be a casual indoor setting, possibly a café or break room. The woman with curly hair is shown in multiple frames, speaking and gesturing naturally. Her facial expressions, blinking, and lip movements appear synchronized with her speech, and there are no visible artifacts such as unnatural skin textures, inconsistent lighting, or mismatched shadows. The background elements (refrigerators, posters, chairs) remain consistent and show realistic depth and perspective. There are no signs of facial distortion, warping, or AI-generated anomalies typically associated with DeepFakes. The scene appears to be a genuine recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/05__kitchen_still.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows two individuals engaged in a conversation in what appears to be a café or similar setting. The woman’s facial expressions, eye blinking, and lip movements are natural and synchronized with implied speech. Skin texture, lighting, and shadows are consistent with a real indoor environment. Background elements, including the refrigerator, framed poster, and reflections, appear physically accurate and undistorted. There are no visible artifacts, unnatural skin textures, or inconsistent lighting that would suggest DeepFake manipulation. The framing and motion are consistent with a real camera capture.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/FF++/c23/original_sequences/actors/c23/videos/05__outside_talking_pan_laughing.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman walking and smiling in front of a corrugated metal wall. Her movements appear natural, with consistent gait and hand gestures. Facial expressions, including smiling and slight head tilts, look organic. Lighting and shadows are consistent with outdoor daylight, and there are no visible artifacts such as unnatural skin texture, inconsistent blinking, or lip-syncing errors. The background remains static and undistorted, and there are no telltale signs of AI manipulation or DeepFake artifacts. All elements align with a real, unedited video.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/00023--7lHr2ZNlULA_4--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man with glasses and a beard, smiling. There are no noticeable visual anomalies such as unnatural skin texture, inconsistent lighting, or lip-syncing issues. The eyes appear to blink naturally, and the facial expression transitions smoothly. The background and lighting are consistent with a real indoor setting. No signs of AI manipulation or DeepFake artifacts are evident.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/00698--DF2ou1RxM6I_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman smiling directly at the camera. Her facial expressions appear natural, with consistent lighting and skin texture that lacks artificial smoothing or warping. Eye blinking and mouth movement are subtle but present, and there is no visible distortion or unnatural motion that would suggest deepfake manipulation. The background remains static and out of focus, which is typical of real footage. No signs of facial warping, inconsistent lighting, or lip-sync anomalies are detected. The overall visual coherence supports authenticity.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/01100--kvYThm2Ddpg_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a man with glasses speaking or smiling. His facial movements, including lip motion and slight head tilts, appear natural and synchronized with implied speech. Skin texture is consistent, lighting is uniform and realistic, and there are no obvious artifacts, unnatural blurring, or inconsistent shadows that would suggest AI manipulation. Eye blinking is not clearly visible, but the lack of any visual anomalies or telltale signs of DeepFake generation (e.g., inconsistent mouth shapes, ghosting, or unnatural skin textures) supports authenticity. The background remains static and coherent, with no warping or distortion. Based on these observations, the video appears to be real.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/01254--sigaBPwJeXg_2--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman with blonde hair. There is minimal motion—only a slight smile and subtle lip movement—which appears natural. Skin texture is smooth and consistent with real human skin, and there are no visible artifacts, warping, or unnatural transitions. Lighting is soft and even, with natural shadows under the eyes and on the cheeks, suggesting a real environment. No eye blinking or significant facial micro-movements are present, which is common in static or posed shots. No signs of DeepFake artifacts such as inconsistent facial structure, unnatural skin pores, or mismatched lighting. The overall appearance is consistent with a real photograph or short video clip.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/02017--db50XeSEtv4_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman with natural skin texture, consistent facial expressions, and realistic lighting. Her eyes blink naturally, and her mouth moves in sync with implied speech (though audio is not available for verification). There are no visible artifacts, unnatural skin textures, or inconsistent lighting that would suggest AI manipulation. The background and subject’s clothing appear coherent and undistorted. No DeepFake indicators are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/02183--u0mh-e5qfFw_9--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man's face with consistent lighting and natural skin texture. There are no visible artifacts, unnatural skin distortions, or inconsistent facial movements. The eyes appear to blink naturally, and the mouth movements are synchronized with implied speech, though no audio is provided for verification. The background is uniform and the subject’s attire and lighting are consistent with a real interview or studio setting. No DeepFake indicators such as unnatural skin texture, mismatched lighting, or facial warping are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/02464--8tRST2F7E-w_74--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a man smiling and speaking, with natural facial movements including slight lip movement and subtle head motion. Skin texture appears consistent with real human skin, and lighting is uniform and realistic, suggesting a controlled indoor environment. There are no visible artifacts, unnatural blurring, or inconsistent facial features that would indicate AI manipulation. The background and lighting do not show any telltale signs of DeepFake generation (e.g., inconsistent shadows, unnatural reflections, or mismatched textures). The overall motion and expression appear organic and unedited.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/03651--8lRysx2QaZg_1--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a man with unnaturally red eyes that do not change or blink naturally, which is inconsistent with typical human physiology. The skin texture appears overly smooth and uniform, lacking natural pores or micro-expressions. There is no visible eye blinking or natural movement of the eyelids, and the smile remains static without dynamic lip movement. The lighting is overly uniform and artificial, with an unnatural sheen on the skin. These anomalies suggest digital manipulation rather than a real human subject. The red eyes and lack of natural blinking are strong indicators of a DeepFake.\",\n  \"classification\": \"Fake\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/04195--JZC_q1ZuDik_5--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a young girl with consistent facial features and natural skin texture. There are no visible artifacts, unnatural skin textures, or inconsistent lighting. Her eyes appear to blink naturally, and her lips move subtly in a way that is consistent with a real person’s micro-expressions. The hair and background remain stable without any signs of AI-generated distortions or repetitive patterns. No deepfake indicators such as unnatural skin pores, inconsistent lighting, or mismatched facial movements are present. The overall appearance is consistent with a real, unedited video.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/04739--J2AZJQTsNTY_14--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man's face with natural skin texture, consistent lighting, and subtle facial movements including slight lip movement and natural eye gaze. There are no visible artifacts, unnatural skin transitions, or inconsistent lighting that would suggest DeepFake manipulation. The background and clothing also appear consistent with a real-world environment. No blinking or motion anomalies are present that would indicate AI-generated or manipulated content.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/04910--QffHIpIrxPs_2--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman's face with consistent lighting and natural skin texture. There are no visible artifacts, unnatural blurring, or inconsistent facial movements. The eyes appear to blink naturally, and the lips move subtly in sync with implied speech (though audio is not present). Background foliage is slightly out of focus, which is typical for shallow depth-of-field shots. No signs of AI-generated anomalies such as warped features, mismatched lighting, or unnatural skin pores are evident. The overall composition and motion appear authentic.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/05303--GlkAsxeWlrM_23--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man's face with natural skin texture and consistent lighting. His facial expressions transition smoothly from a smile to a neutral expression, with subtle muscle movements that appear organic. The eyes and mouth move in a way that suggests natural blinking and lip movement, although no audio is present to verify lip sync. There are no visible artifacts, unnatural skin distortions, or inconsistent lighting that would indicate AI manipulation. The background remains out of focus and unchanged, which is typical for real footage. No DeepFake artifacts such as unnatural skin texture, inconsistent facial geometry, or mismatched lighting are evident.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/05711--19KilnM3eDE_3--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The subject's facial features, skin texture, and lighting appear natural and consistent with real video footage. There is no visible distortion, unnatural skin texture, or inconsistent lighting. Eye blinking and lip movement are synchronized with implied audio (though audio is not present in the frame), and the background remains consistent with outdoor greenery. No signs of AI-generated artifacts or DeepFake anomalies are evident in this frame.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/07181--TGZUJ6hImp8_5--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a person with heavy white face paint and red hair adorned with pearls, likely in costume. The subject’s eyes open and close naturally, with subtle blinking and micro-expressions that appear consistent with real human movement. Skin texture under the makeup is consistent, with natural wrinkles and shading that follow realistic lighting. There are no obvious artifacts, unnatural skin transitions, or lip-syncing mismatches. The background is blurred but appears to be a real outdoor or crowd setting. No DeepFake telltale signs (e.g., inconsistent lighting, unnatural facial distortions, or synthetic textures) are present. The overall visual coherence supports a real recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/07393--7YzgA5aX6Q8_3--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman with natural skin texture, consistent lighting, and realistic facial movements including blinking and lip synchronization with speech. There are no visible artifacts, unnatural skin textures, or inconsistent lighting that would suggest deepfake manipulation. The background and object (a tube of toothpaste) appear consistent with a real-world setting. No visual anomalies indicative of deepfake generation are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/07716--ar_o_qS68oA_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman smiling and looking directly at the camera. Her facial expressions are natural, with subtle skin texture and freckles visible, consistent with real human skin. The lighting appears natural and consistent with outdoor daylight. There is no noticeable eye blinking or lip movement that would suggest artificial generation. The background (chain-link fence) remains static and consistent with real-world depth and perspective. No visual anomalies such as unnatural skin smoothing, inconsistent lighting, or AI-generated artifacts are present. The motion and expression appear organic and unedited.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/07908--RnycvPjB7Y0_2--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a person's face with natural-looking skin texture, consistent lighting, and realistic hair movement. The eyes and mouth appear to move in a natural, fluid manner without visible artifacts or unnatural distortions. There are no signs of common DeepFake indicators such as inconsistent facial expressions, unnatural blinking patterns, or skin texture anomalies. The motion appears organic and consistent with real human behavior.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/07987--rDnazOBaF1U_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a static close-up of a person smiling directly at the camera. There is no motion or change in expression, no blinking, and no background movement, which is consistent with a posed photograph or a very short video clip. The skin texture appears natural, with visible pores and slight imperfections, and the lighting is consistent with indoor flash photography. There are no signs of facial warping, unnatural eye movement, or lip-sync anomalies that would suggest DeepFake manipulation. The overall composition and lack of dynamic elements make it unlikely to be a DeepFake.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/08871--0qkVyahL10U_2--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video appears to be a static close-up of a person smiling. There is no motion or change in expression over time, which is atypical for a real video unless it's a still image or very short clip. The skin texture and lighting appear natural, with no obvious signs of AI-generated artifacts such as inconsistent lighting, unnatural skin pores, or mismatched facial features. There is no visible eye blinking or lip movement that would suggest a real person speaking or reacting. The background is slightly blurred but consistent with indoor lighting. The lack of motion and the static nature of the frame make it unlikely to be a DeepFake, which typically involves dynamic facial movements or subtle manipulations. However, without temporal context or motion, it's difficult to confirm authenticity. Given the lack of motion and absence of typical DeepFake artifacts, it is more likely a real still image or very short clip that has been mislabeled as video.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/09573--ar_o_qS68oA_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman with consistent lighting and natural skin texture. Her eyes and lips move in a way that appears organic and synchronized with implied speech. There are no obvious artifacts, unnatural skin transitions, or inconsistent facial movements typically associated with DeepFakes. The background remains static and out of focus, which is consistent with a real camera shot. No visual anomalies indicative of AI manipulation are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/09669--xuphB-zbmPk_26--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a young boy with consistent facial expressions and natural lighting. There are no visible skin texture anomalies, eye blinking or lip movement is absent (which is expected if the video is static or paused), and the lighting appears natural with shadows consistent with outdoor sunlight. No signs of artificial manipulation, warping, or mismatched textures are present. The background elements (wooden structure, sky) also appear consistent with a real outdoor setting. Given the lack of DeepFake indicators such as unnatural skin, inconsistent lighting, or synthetic artifacts, the video appears authentic.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/10091--qp-uFNB9jYo_2--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a person with consistent lighting and natural skin texture. The subject's eyes appear to blink naturally, and the lips move subtly in a way that suggests natural articulation. There are no visible artifacts, unnatural skin textures, or inconsistent lighting that would suggest AI manipulation. The background remains stable and the subject’s posture and expression are consistent with a real human subject. No DeepFake artifacts such as inconsistent facial geometry, unnatural eye reflections, or mismatched motion are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/10150--b0KSEziycmw_3--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a static close-up of a young child with a pink hair bonnet. The child’s eyes are wide and fixed, with no natural blinking or eye movement, which is atypical for a real human subject in a video. The skin texture appears overly smooth and uniformly lit, lacking natural pores or subtle skin imperfections. The lips are slightly parted but do not show natural movement or synchronization with any implied audio (since no audio is present). The hands resting under the chin appear slightly unnaturally posed and lack natural hand motion or subtle movement that would occur in a real recording. The lighting is overly even and soft, with no natural shadows or environmental reflections that would be expected in a real setting. These anomalies suggest digital manipulation or AI-generated imagery, consistent with DeepFake characteristics.\",\n  \"classification\": \"Fake\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/10718--RyevycwXzn4_11--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a young man smiling and looking directly at the camera. His facial expressions appear natural, with subtle micro-expressions and consistent lighting across the frame. Skin texture and hair detail look authentic, and there are no obvious artifacts such as unnatural skin smearing, inconsistent shadows, or mismatched eye movements. The background is softly blurred, suggesting a shallow depth of field typical of real camera footage. There is no evidence of lip-syncing errors, facial distortions, or other DeepFake artifacts commonly associated with AI-generated faces. The overall composition and motion are consistent with a real, unedited portrait video.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/11070--7FyjCUDR0IM_13--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man’s face with consistent lighting and natural skin texture. His eyes blink naturally and his mouth moves in a way that appears synchronized with speech, though no audio is provided for verification. There are no visible artifacts, unnatural skin distortions, or inconsistent facial movements that would suggest DeepFake manipulation. The lighting and background remain static and realistic, with no signs of generative AI artifacts or mismatched expressions. The overall appearance is consistent with a real human subject in a controlled environment.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/11514--jVu_cuFHZnc_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a young girl wearing sunglasses. The lighting is natural and consistent with outdoor daylight, with soft shadows and reflections visible on the sunglasses lenses. Her facial expression is static — a slight smile with visible teeth — and there is no discernible blinking or micro-movements that would indicate natural liveliness. The skin texture appears natural with no obvious artifacts, and the hair and background foliage are consistent with a real outdoor setting. There are no signs of facial warping, unnatural skin textures, or mismatched lighting that would suggest AI manipulation. The reflections in the sunglasses show a plausible outdoor environment with trees and possibly people in the background — consistent with a real scene. No deepfake artifacts such as inconsistent motion, lip-sync errors, or synthetic textures are present. The video appears to be a genuine, unedited real-world recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/11695--5VkI5pMKl7I_4--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a man with natural skin texture, consistent lighting, and realistic facial expressions. His eyes and mouth move in a way that appears synchronized with natural speech, and there are no visible artifacts, unnatural distortions, or inconsistent lighting that would suggest DeepFake manipulation. The background and surrounding people also appear consistent with a real environment. No deepfake indicators (e.g., unnatural blinking, mismatched facial features, or synthetic skin texture) are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/12058--R2DhcfXooy8_4--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a person smiling and speaking, with natural skin texture and consistent lighting. The background foliage is in focus and appears undistorted. Facial movements such as lip movement and slight head tilts are fluid and natural, without the telltale artifacts of DeepFakes such as unnatural skin smoothing, inconsistent blinking, or mismatched lighting. No visual anomalies suggesting AI manipulation are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/12555--JDQcnQpxOj8_19--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman with consistent facial features, natural skin texture, and realistic lighting. Her eyes appear to blink naturally, and her lips move in sync with speech (though audio is not available for verification). There are no visible artifacts, unnatural skin stretching, or inconsistent shadows that would suggest AI manipulation. The background chain-link fence remains static and consistent, and her hands and hair movement appear physically plausible. No deepfake artifacts such as inconsistent lighting, unnatural reflections in eyes, or mismatched textures are evident.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/13573--gyJCrKgiF4g_6--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man smiling with a woman partially visible beside him. The lighting is consistent with outdoor natural light, and the background (water and distant hills) appears naturally blurred, suggesting depth of field typical of real camera footage. Skin texture and facial features appear organic without obvious artifacts, and there is no visible eye blinking or lip movement that would indicate synthetic generation. The man’s glasses and facial hair look naturally rendered, and there are no signs of warping, unnatural reflections, or mismatched lighting that are common in DeepFakes. No anomalies detected that would suggest AI manipulation.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/14091--ZIHWAugnBWI_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a person smiling outdoors in a field. The skin texture appears natural with subtle freckles and natural lighting. The eyes and mouth move in a consistent, organic manner, including slight lip movement and natural blinking. There are no signs of unnatural facial distortions, inconsistent lighting, or AI-generated artifacts. The background remains consistent with natural outdoor lighting and depth. No visual anomalies typical of DeepFakes (e.g., inconsistent eye blinking, unnatural skin texture, or mismatched lighting) are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/15328--_N5wxjtZWtQ_1--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man speaking. His facial features, including skin texture and hair, appear natural with consistent lighting and no visible artifacts or distortions. Eye blinking and lip movement are synchronized with speech, appearing organic and without unnatural repetition or jitter. There are no signs of facial warping, inconsistent shadows, or AI-generated anomalies typically associated with DeepFakes. The background is static and unobtrusive, further supporting authenticity.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/15602--fchFQEPZXmw_1--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man wearing sunglasses with a consistent facial expression and slight mouth movement, suggesting natural speech or reaction. The skin texture appears natural with realistic wrinkles and pores, and there are no visible artifacts, unnatural blurring, or inconsistent lighting. The sunglasses reflect ambient surroundings without distortion, and the background people are slightly out of focus but consistent with depth-of-field expectations. There is no evidence of lip-syncing anomalies, eye blinking irregularities, or synthetic artifacts typical of DeepFakes. The overall visual coherence and natural motion support authenticity.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/16419--Uu3xazfdmvk_33--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a static close-up of a person in cosplay. There is no motion or action to analyze for blinking, lip synchronization, or facial micro-expressions. The lighting is consistent and natural, and skin texture appears realistic without obvious AI artifacts. The background and costume details are coherent and lack the telltale signs of DeepFake manipulation (e.g., unnatural skin smearing, inconsistent lighting, or odd facial geometry). Since there is no dynamic content to analyze for temporal anomalies, and the visual elements appear authentic, the video is likely real.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/16576--Jh1ZNwdufMs_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man's face with consistent lighting and natural skin texture. His eyes appear to blink naturally, and his mouth moves in a way that suggests organic speech or expression. There are no visible artifacts, unnatural skin smoothing, or inconsistent facial movements that would indicate DeepFake manipulation. The background remains static and consistent with real-world lighting and shadows. No telltale signs of AI-generated anomalies (e.g., mismatched eyes, unnatural lip sync, or texture warping) are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/17109--v53yiG9-_xs_1--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman's face with consistent lighting and natural skin texture. There are no visible artifacts, unnatural facial movements, or inconsistencies in eye blinking or lip synchronization. The background is softly blurred, suggesting a shallow depth of field typical of real camera footage. No signs of AI manipulation, such as warped features or inconsistent lighting, are present. The subject’s expression and gaze appear natural and unaltered.\",\n  \"classification\": \"Real\"\n}",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/17304--c_rNmTCG3Mc_2--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a young girl wearing a yellow hard hat and clear safety goggles. Her eyes and mouth are in motion, suggesting she is speaking or reacting. The skin texture appears natural, with subtle variations in lighting and shadows consistent with indoor ambient lighting. The goggles have a slight reflection and a small black dot centered on the lens, which is likely a camera or sensor artifact — not an anomaly. Her eyes blink naturally and move in coordination with her mouth movements, indicating plausible lip synchronization. No obvious signs of facial distortion, unnatural skin texture, or inconsistent lighting are present. The background remains static and consistent with a real indoor setting. There are no telltale signs of AI-generated artifacts such as warped anatomy, inconsistent shadows, or unnatural eye movement. The overall visual consistency and natural motion suggest the video is authentic.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/19851--eXzoP6NYjRk_2--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man with glasses and a goatee, under what appears to be natural outdoor lighting. His eyes blink naturally, and his facial expressions and mouth movements are consistent with real human behavior. Skin texture appears organic with natural wrinkles and pores, and there are no signs of artificial texture or warping. Lighting and shadows fall naturally across his face, and the background elements (tent-like structure, blurred people) are consistent with a real-world environment. There are no visual artifacts, unnatural lip sync, or facial distortions typically associated with DeepFakes. The motion and focus appear natural and unaltered.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/20585--dvbePi1o_Q0_12--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man speaking, with consistent facial expressions and lip movements that appear synchronized with speech. Skin texture and lighting are natural and uniform, with no visible artifacts, warping, or unnatural blending typical of DeepFakes. Background elements (e.g., stock ticker) remain stable and do not show distortions or inconsistencies. There are no signs of AI-generated anomalies such as mismatched eyes, unnatural blinking patterns, or inconsistent lighting/shadows. The overall visual coherence and realism suggest this is a genuine recording.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/21033--mRNCLRo9JAM_10--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video appears to be a static close-up of a person wearing sunglasses with tags still attached. There is no motion, blinking, or lip movement — the subject’s expression remains fixed. The lighting is consistent with an indoor retail environment, and the background elements (clothing racks, tags, and ceiling lights) appear natural and unaltered. The skin texture and reflections on the sunglasses look authentic, with no signs of AI-generated artifacts such as unnatural skin pores, inconsistent shadows, or warped geometry. The presence of physical tags and the candid nature of the shot suggest it is a real photograph or video clip, not a DeepFake. No deepfake indicators (e.g., mismatched eyes, unnatural lip sync, or synthetic textures) are visible.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/22249--xuphB-zbmPk_23--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man’s face with consistent lighting and natural skin texture. His eyes blink naturally, and his mouth moves in a way that appears synchronized with speech (though audio is not present for verification). There are no visible artifacts, unnatural facial distortions, or inconsistencies in lighting or background that would suggest DeepFake manipulation. The background blur and depth of field appear consistent with a real camera capture. No telltale signs of AI-generated anomalies (e.g., smeared edges, inconsistent shadows, or unnatural eye reflections) are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/23026--UFuxiZFwDPs_2--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a young boy with consistent facial features, natural skin texture, and subtle micro-expressions. His eyes appear to blink naturally and his lips move slightly in a way that is consistent with a real human expression. Lighting is even and realistic, with no signs of unnatural artifacts or warping. There are no visible signs of DeepFake artifacts such as inconsistent facial geometry, unnatural skin texture, or mismatched lip synchronization. The overall appearance is consistent with a real, unedited video.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/23803--sigaBPwJeXg_2--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman with natural skin texture, realistic lighting, and consistent facial expressions. Her eyes appear to blink naturally, and her mouth moves in a way that suggests authentic speech or smiling. There are no visible artifacts, unnatural skin textures, or inconsistent lighting that would indicate DeepFake manipulation. The background remains blurred and consistent, suggesting a real outdoor setting. No telltale signs of AI-generated anomalies are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/24313--ia8F0GV10mA_13--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a person speaking outdoors with natural lighting and background foliage. The skin texture appears consistent with real human skin, including natural pores, freckles, and slight imperfections. The eyes blink naturally and the mouth moves in sync with speech, showing realistic lip movement and facial muscle motion. There are no signs of artificial artifacts, such as unnatural skin smearing, inconsistent lighting, or synthetic textures. The background remains stable and natural, and the subject’s expression and movement appear organic and unedited. No DeepFake indicators such as inconsistent facial geometry, mismatched eyes, or AI-generated artifacts are visible.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/24818--0GnWYtQKWVo_2--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a young girl with traditional adornments. Her facial expressions are natural, with subtle lip movement and slight eye movement consistent with a real person speaking or reacting. Skin texture appears organic and consistent with natural lighting and shadows. The beads and headpiece remain static, and there are no unnatural distortions, blurring, or inconsistent lighting that would suggest AI manipulation. No blinking or lip-sync anomalies are present, and the background remains consistent with a real outdoor setting. These characteristics align with authentic footage rather than DeepFake artifacts.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/25830--gBrNY0njwq4_9--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking into a microphone. Her facial expressions, lip movements, and eye blinks appear natural and synchronized with speech. Skin texture and lighting are consistent, with no visible artifacts, unnatural distortions, or mismatched reflections typically associated with DeepFakes. The background and clothing remain stable without warping or inconsistent shadows. No telltale signs of AI manipulation are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/27093--0s1UUn9aSSw_7--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a baby with consistent, natural skin texture and realistic lighting. The baby's eyes appear to blink naturally and the mouth moves subtly, which is consistent with typical infant behavior. There are no signs of artificial artifacts, unnatural skin smoothing, or inconsistent lighting that would suggest DeepFake manipulation. The motion and expressions appear organic and unedited.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/27608--LnaYEQVSAS0_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of an older man speaking. His facial features, including skin texture and wrinkles, appear natural and consistent with real human aging. The lighting is even and realistic, with no unnatural shadows or reflections. His eyes and mouth move in a synchronized manner with speech, and there is natural micro-movement and slight blurring consistent with real video capture. No obvious artifacts, facial distortions, or inconsistent lighting patterns typical of DeepFakes are present. The overall appearance and motion are consistent with a real human speaking in a controlled environment.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/27667--fx8frruNZxA_7--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man speaking into a microphone. His facial expressions, mouth movements, and eye blinking appear natural and synchronized with speech. Skin texture and lighting are consistent with a real video recording, showing natural wrinkles and subtle lighting variations. There are no signs of facial distortion, unnatural eye movements, or inconsistent lip-syncing that would suggest DeepFake manipulation. The microphone and background remain stable, indicating a real recording environment.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/29110--3kSvtdUcsHk_13--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video clip shows a close-up of a woman's face with consistent lighting and natural skin texture. Her eyes blink naturally, and her lips move in sync with speech, indicating authentic motion capture. There are no signs of unnatural skin smoothing, inconsistent shadows, or facial distortions commonly associated with DeepFakes. The background remains static and coherent, and the jewelry and hair appear undistorted. These characteristics suggest the video is genuine.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/29174--SAK2kObsiMY_15--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman with gray hair and red lipstick. There are no noticeable visual anomalies such as unnatural skin texture, inconsistent lighting, or artificial eye blinking. The facial expression appears natural, and there is no evidence of lip-syncing artifacts or morphological distortions typically associated with DeepFakes. The background and lighting are consistent with a real camera capture. No DeepFake indicators are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/30015--AOv5WvKX57s_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a person’s face with exaggerated facial expressions. The skin texture appears natural with visible pores and slight imperfections, and there is consistent lighting across the frame. The eyes show natural blinking and slight movement, and the mouth movements appear synchronized with implied speech or expression, without obvious artifacts or unnatural distortions. There are no signs of common DeepFake artifacts such as inconsistent lighting, unnatural skin textures, or mismatched facial features. The background remains static and consistent with a real environment. Based on these observations, the video appears to be authentic.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/30617--_Oh6aLNkW5o_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman with natural skin texture and consistent lighting. Her facial expressions, including smiling and slight head movements, appear organic and fluid. There are no visible artifacts, unnatural skin textures, or inconsistent lighting that would suggest AI manipulation. Eye blinking and lip movement appear synchronized with implied speech, though audio is not present for verification. No telltale signs of DeepFake artifacts (e.g., warped features, mismatched lighting, or unnatural motion) are present. The overall visual coherence supports a real human subject in a natural setting.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/31266--wsrjqqEi69I_5--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a young child with consistent facial expressions and natural skin texture. There is no visible sign of artificial manipulation such as unnatural skin texture, inconsistent lighting, or mismatched eye blinking. The child’s mouth movement appears natural and synchronized with implied speech, and the background remains consistent without any visual artifacts or distortions. No DeepFake indicators are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/31760--VLgGBz6rZvw_13--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man speaking into a microphone. His facial expressions, mouth movements, and eye blinks appear natural and synchronized with speech. Skin texture and lighting are consistent with a real video recording, with no visible artifacts, unnatural distortions, or mismatched lip movements. There are no signs of common DeepFake indicators such as inconsistent lighting, unnatural eye reflections, or synthetic skin textures. The background is blurred but coherent, suggesting a real environment. No anomalies detected.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/34352--qAHkYcmcFfc_10--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a man and a child smiling and looking at the camera. The man’s facial expression is consistent with natural smiling, and his glasses, skin texture, and beard appear natural and undistorted. The child’s eyes and mouth are expressive and aligned with the man’s pose. There is no visible eye blinking or lip synchronization anomalies, and lighting is consistent with outdoor natural light. No signs of AI-generated artifacts, such as unnatural skin texture, mismatched lighting, or inconsistent facial features, are present. The background foliage is blurred naturally, suggesting a shallow depth of field typical of real photography or video. All visual elements appear consistent with a real, candid moment.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/35592--xuphB-zbmPk_27--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video frame shows a close-up of a man with natural skin texture, realistic facial expressions, and consistent lighting. There are no visible artifacts, unnatural skin textures, or inconsistent lighting that would suggest AI manipulation. The man’s eyes and mouth appear to be in natural state — no exaggerated blinking or lip-sync anomalies. The background is softly blurred, indicating shallow depth of field typical of real camera shots. No visual anomalies indicative of DeepFake are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/35634--PLOSA5L0dxE_2--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a person with a price tag clipped to their fur hat, which is an unusual and out-of-context object. The tag has visible text and a barcode-like symbol, and it remains stationary while the person’s head moves slightly. The skin texture, facial features, and lighting appear natural and consistent with a real camera capture. There is no evidence of facial distortions, unnatural blinking, or lip-sync anomalies that are typical of DeepFakes. The presence of the tag, while odd, does not indicate synthetic manipulation. The scene appears to be candid and unedited, with no signs of AI-generated artifacts.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/35931--_TYRa6vxxb0_10--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a young person with consistent facial features and natural skin texture. The lighting and shadows are coherent with outdoor daylight, and the background remains blurred and static, suggesting a real camera capture. The subject’s eyes and mouth move naturally — there is subtle lip movement and natural blinking — which aligns with real human behavior. No signs of facial distortion, unnatural skin texture, or AI-generated artifacts are visible. The motion and lighting remain consistent across frames, indicating no DeepFake manipulation.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/35998--SAK2kObsiMY_15--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman's face with natural skin texture and subtle facial movements. Her eyes shift slightly and her lips move minimally, consistent with natural human micro-expressions. There is no visible artifacting, unnatural skin smoothing, or inconsistent lighting that would suggest AI manipulation. The background blur and depth of field appear consistent with a real camera shot. No deepfake telltale signs such as unnatural blinking patterns, mismatched facial proportions, or inconsistent lighting are present. The motion appears organic and unedited.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/36552--xGoRE2NsRGI_0--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man speaking, with natural skin texture, consistent lighting, and subtle facial movements including lip synchronization and slight eye blinks. The background is blurred but coherent, and there are no visible artifacts, unnatural distortions, or telltale signs of AI manipulation such as inconsistent facial expressions, mismatched lighting, or synthetic textures. The presence of another person partially in frame also appears natural and undistorted. These characteristics align with real human video footage.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/36719--oUpzcxwFI6o_3--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a static close-up of a woman's face with minimal movement. Her expression is consistent, with slight lip movement that appears natural and synchronized with no apparent audio (so no lip-syncing to evaluate). Skin texture is uniform and lacks the telltale artifacts of DeepFakes such as unnatural smoothing, blemish removal, or inconsistent lighting. Eyebrows, eyes, and hair appear naturally textured and undistorted. There is no blinking or significant motion that would indicate AI-generated anomalies. The background is a simple orange textured wall, and lighting is even without unnatural shadows or reflections. No visual artifacts, warping, or inconsistencies typical of DeepFakes are present.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/37292---5be_UPkLRw_2--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman flanked by two men, all looking directly at the camera. The facial features appear consistent with natural human anatomy: skin texture is uniform and lacks the telltale artificial smoothing or texture repetition common in DeepFakes. There is no visible eye blinking or lip movement that would suggest animation or synthetic generation. Lighting is consistent with a low-light indoor setting, casting natural shadows and highlights. The subjects’ expressions and positioning appear organic and unforced. No signs of facial warping, unnatural skin pores, or mismatched lighting are present. These characteristics are typical of real footage rather than AI-generated or DeepFake content.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/37581--yxp7jICX80U_4--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video appears to be a static close-up portrait with minimal movement. The subject’s eyes and lips show no discernible blinking or motion, which is atypical for a real human in a video. The skin texture is uniformly smooth with no natural pores or micro-expressions, and there are no lighting inconsistencies or shadows that would suggest a natural outdoor environment. The sunglasses resting on the head appear slightly unnatural in positioning, with no realistic reflection or shadow interaction. These anomalies suggest artificial generation, likely DeepFake. Additionally, the lack of motion and consistent lighting across the frame further supports synthetic origin.\",\n  \"classification\": \"Fake\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/38509--lSCTGJbObOg_8--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a man speaking. His facial expressions, lip movements, and eye blinking appear natural and synchronized with speech. Skin texture and lighting are consistent with an outdoor environment, with no visible artifacts, warping, or unnatural transitions. There are no signs of common DeepFake indicators such as inconsistent facial geometry, mismatched mouth movements, or synthetic textures. The background remains stable and realistic, with no telltale AI-generated distortions. Based on these observations, the video appears authentic.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/TalkingHeadBench/fake/Hallo/test/38637--gZOj3143iP0_10--Hallo.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "output": "{\n  \"reasoning\": \"The video shows a close-up of a woman smiling. Her skin texture appears natural with subtle pores and lighting that matches an indoor environment. Her eyes and eyebrows remain consistent in expression, and there is no noticeable unnatural blinking or facial motion artifacts. The lighting is consistent across her face, and there are no signs of AI-generated distortions such as warped features, inconsistent shadows, or unnatural lip movement. No deepfake artifacts are detectable in this short clip.\",\n  \"classification\": \"Real\"\n}",
+      "correct": true
+    }
+  ]
+}

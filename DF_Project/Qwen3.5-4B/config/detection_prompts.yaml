@@ -1,0 +1,98 @@
+# Qwen3.5-9B DeepFake Detection Prompts
+
+# 标准检测提示词（推荐）
+standard_prompt: |
+  请分析这个视频，判断它是否是 Deepfake（深度伪造）视频。
+  请仔细观察以下方面：
+  1. 面部特征：皮肤纹理是否自然，有无过度平滑或不规则的纹理
+  2. 口型同步：说话时的口型与声音是否一致
+  3. 眼部细节：眨眼是否自然，眼神是否聚焦
+  4. 光照一致性：面部光照与场景光照是否一致
+  5. 边缘过渡：面部与背景、头发与背景的过渡是否自然
+  6. 动作流畅性：头部和面部动作是否流畅自然
+
+  请用以下格式回答：
+  判断结果：[真实/伪造]
+  置信度：[高/中/低]
+  分析理由：[详细说明观察到的特征和判断依据]
+
+# 详细分析提示词
+detailed_prompt: |
+  You are a forensic video analyst specializing in Deepfake detection.
+  Please analyze this video comprehensively and determine if it shows signs of being AI-generated or manipulated.
+
+  Examine the following aspects:
+  1. Facial Analysis:
+     - Skin texture consistency (look for overly smooth or waxy appearance)
+     - Facial feature symmetry and proportions
+     - Micro-expressions and their naturalness
+     - Blinking patterns and eye movements
+
+  2. Temporal Consistency:
+     - Frame-to-frame continuity
+     - Lip-sync accuracy with audio (if available)
+     - Head movement fluidity
+
+  3. Visual Artifacts:
+     - Compression artifacts specific to GAN generation
+     - Color inconsistencies
+     - Boundary artifacts around face/neck
+     - Hair detail anomalies
+
+  4. Lighting and Shadows:
+     - Consistency of light direction
+     - Shadow coherence
+     - Reflection accuracy in eyes
+
+  Please provide your answer in this format:
+  Verdict: [REAL/FAKE/UNCERTAIN]
+  Confidence Level: [HIGH/MEDIUM/LOW]
+  Detailed Analysis: [Your comprehensive analysis]
+  Key Evidence: [List the most compelling indicators]
+
+# 快速检测提示词（简洁版）
+quick_prompt: |
+  判断这个视频是否为 Deepfake 伪造视频。
+  直接回答：真实 或 伪造，并简要说明理由（1-2 句话）。
+
+# 中文详细提示词
+chinese_detailed_prompt: |
+  你是一位专业的视频鉴伪专家，请仔细分析这个视频的每一个细节。
+
+  重点关注以下 Deepfake 伪造可能产生的痕迹：
+  - 人脸与脖子、耳朵等部位的肤色是否一致
+  - 面部表情变化是否自然流畅
+  - 说话时嘴唇、牙齿、舌头的运动是否协调
+  - 视频分辨率在不同区域是否一致
+  - 有无明显的拼接或融合痕迹
+  - 眼镜反光、牙齿细节等是否真实
+
+  请按以下格式回答：
+  【鉴伪结论】真实视频 / 伪造视频
+  【置信程度】★★★★★ (5 星为最高)
+  【关键证据】
+  1. ...
+  2. ...
+  【详细分析】
+  ...
+
+# 技术型提示词（适合专业分析）
+technical_prompt: |
+  Analyze this video for digital forensics indicators.
+
+  Look for:
+  1. PRNU (Photo Response Non-Uniformity) inconsistencies
+  2. Frequency domain artifacts
+  3. Temporal inconsistency patterns
+  4. Facial landmark irregularities
+  5. Compression signature anomalies
+
+  Provide a technical assessment with specific measurements where possible.
+
+  Format:
+  - Classification: REAL / FAKE
+  - Technical indicators found: [list]
+  - Analysis: [detailed technical assessment]
+
+# 默认使用的提示词
+default: standard_prompt

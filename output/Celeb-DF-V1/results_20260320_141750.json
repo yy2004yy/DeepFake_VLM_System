@@ -1,0 +1,1018 @@
+{
+  "model_path": "/data1/yangye/DF_Project/Qwen3.5-9B/finetune/v9",
+  "metrics": {
+    "total": 100,
+    "correct": 46,
+    "accuracy": 0.46,
+    "real_total": 38,
+    "real_correct": 14,
+    "real_accuracy": 0.3684210526315789,
+    "fake_total": 62,
+    "fake_correct": 32,
+    "fake_accuracy": 0.5161290322580645,
+    "uncertain": 0,
+    "auc": 0.5787351443123939
+  },
+  "results": [
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00170.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00020352216910168863,
+      "output": "{\n  \"reasoning\": \"The video shows a person holding a large Google search query card. The individual's facial expressions, lip movements, and overall demeanor appear natural and consistent with real human behavior. There are no obvious artifacts such as unnatural skin textures, mismatched eye blinking, or lip synchronization issues. The lighting is even, and the background is clean and professional, typical of a studio setting. No signs of digital manipulation or deepfake technology are evident.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00208.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.0002612472026157775,
+      "output": "{\n  \"reasoning\": \"The video shows a man with a mustache wearing a black sweater and tie, standing in what appears to be a dimly lit environment. His facial expressions and hand gestures are smooth and natural, with no obvious artifacts or inconsistencies in skin texture, lighting, or movement. The background is slightly blurred, which is typical for depth-of-field effects in real video footage. There are no signs of digital manipulation such as warping, unnatural blending, or inconsistent shadows. Overall, the visual cues align with authentic human behavior and cinematography.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00063.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00033553722873591596,
+      "output": "{\n  \"reasoning\": \"The video shows a young girl speaking into a microphone, with subtitles indicating she is delivering a message. The visual quality appears consistent with real footage, and there are no obvious artifacts such as unnatural skin texture, eye blinking issues, or lip synchronization problems. The lighting and background also appear natural, suggesting that this is not a DeepFake.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00024.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 8.482163697376421e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a person speaking with natural facial expressions and mouth movements that align with speech. Skin texture appears consistent, and lighting is even without obvious artifacts. Eye blinking and head movements seem natural. There are no visible signs of digital manipulation such as warping, unnatural edges, or inconsistent shadows. Overall, the visual cues suggest authenticity.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00021.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00026130961894921256,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking at a press conference with the NBA Finals 2019 backdrop. The lighting is consistent, and there are no obvious artifacts in skin texture or eye movement. Lip synchronization appears natural, and the overall scene looks authentic without signs of digital manipulation.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00036.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00029614426848922903,
+      "output": "{\n  \"reasoning\": \"The video shows a man in a suit speaking, with no obvious visual anomalies such as skin texture issues, unnatural blinking, or lip synchronization problems. The lighting and background appear consistent with a typical news studio setting. There are no signs of digital manipulation or deepfake artifacts.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00202.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00017955752575105066,
+      "output": "{\n  \"reasoning\": \"The video shows a news anchor delivering a report with natural facial expressions, consistent blinking, and smooth lip synchronization. The lighting is even and realistic for a studio setting. There are no obvious artifacts or inconsistencies in skin texture, eye movement, or background elements that would suggest manipulation. The MSNBC logo and on-screen graphics appear authentic and properly integrated.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00236.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 9.614012284941964e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and lip movements that align with the audio. There are no obvious artifacts such as unnatural skin textures, inconsistent lighting, or mismatched eye blinking. The background is static and consistent, and the text overlay appears correctly positioned without distortion. These observations suggest the video is authentic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00197.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00023068460669151136,
+      "output": "{\n  \"reasoning\": \"The video shows a news anchor with natural skin texture, consistent eye blinking, and lip synchronization that matches the audio. The lighting and background appear realistic, with no obvious artifacts or inconsistencies typical of deepfakes. The overall presentation is coherent and professional, suggesting authenticity.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00133.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00020369204352732595,
+      "output": "{\n  \"reasoning\": \"The video shows a person sitting in a chair, gesturing with their hands while speaking. The skin texture appears natural, and the lighting is consistent with a studio setting. There are no obvious artifacts or inconsistencies in the facial expressions or movements that would suggest deepfake manipulation. The overall appearance is coherent and realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00213.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.0002612761240854411,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking at a press conference with consistent facial expressions, natural blinking, and proper lip synchronization. The lighting and shadows are realistic, and there are no obvious artifacts or inconsistencies in the skin texture or background elements. The setting appears authentic, with no signs of digital manipulation.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00011.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00029615568580254603,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking with natural facial expressions and lip movements that align with her speech. The lighting and shadows on her face are consistent, and there are no obvious artifacts or inconsistencies in skin texture or eye blinking. The background elements, such as the staircase and chandelier, appear stable and realistic. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00095.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.0001398395637579597,
+      "output": "{\n  \"reasoning\": \"The video shows a person being interviewed outdoors, with natural lighting and realistic background elements like trees and a fence. The subject's facial expressions, eye movements, and lip synchronization appear consistent with real human behavior. There are no obvious artifacts such as unnatural skin textures, warping, or inconsistent lighting that would suggest deepfake manipulation. The presence of a news-style microphone and the 'NEWS BE FUNNY' watermark also suggest this is likely a real interview clip, possibly edited for comedic effect rather than being a deepfake.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00138.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00017968492984721252,
+      "output": "{\n  \"reasoning\": \"The video shows a man in a suit standing behind a podium, with a blue grid background. The lighting is consistent, and the man's facial features, including skin texture and eye movement, appear natural. There are no obvious artifacts or inconsistencies that would suggest deepfake manipulation. The overall appearance is realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00106.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00017962815388727904,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that align with speech. Lighting appears even and realistic, with no obvious artifacts or distortions typical of deepfakes. The subject's expressions and head movements are fluid and coherent, suggesting authenticity.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00194.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00026133438495890005,
+      "output": "{\n  \"reasoning\": \"The video shows a man in a suit speaking on what appears to be a talk show set. His facial expressions, hand gestures, and lip movements are natural and consistent with real human behavior. There are no obvious artifacts such as unnatural skin texture, mismatched eye blinking, or lip synchronization issues. The lighting and background also appear consistent with a real studio environment.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00092.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 7.488377136510849e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man in a formal setting, likely at an event or press conference. The lighting is consistent, and the background elements (such as the 'Colors' banner) appear stable and realistic. There are no obvious visual anomalies such as skin texture issues, unnatural eye movements, or lip synchronization problems. The overall appearance of the subject and the environment suggests that this is a real video.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00227.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00010894081502499375,
+      "output": "{\n  \"reasoning\": \"The video shows a woman sitting on a couch, speaking directly to the camera. Her facial expressions and hand gestures appear natural, with no obvious signs of digital manipulation. The lighting is consistent, and there are no artifacts or inconsistencies in skin texture, eye blinking, or lip synchronization that would suggest deepfake technology. The background elements (couch, pillows, kitchen area) also appear realistic and stable.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00244.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.0001399143235687461,
+      "output": "{\n  \"reasoning\": \"The video shows a news anchor with natural skin texture, consistent eye blinking, and proper lip synchronization with the audio. The lighting and background elements appear realistic, with no obvious artifacts or inconsistencies typical of deepfake videos. The CNBC logo and on-screen graphics are also authentic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00119.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 4.0073161657439016e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man in a chef's uniform speaking in a kitchen environment. The lighting is consistent, and the background elements (stainless steel surfaces, equipment) appear realistic. There are no obvious artifacts such as unnatural skin textures, mismatched lip movements, or inconsistent eye blinking. The subject’s facial expressions and head movements seem natural and aligned with speech patterns. No signs of digital manipulation or deepfake indicators are present.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00082.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00017958016227836993,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking directly to the camera in what appears to be a well-lit indoor setting. Her facial expressions, eye movements, and lip synchronization with speech are natural and consistent. There are no obvious artifacts such as unnatural skin texture, mismatched lighting, or distorted features that would indicate deepfake manipulation. The background environment also appears coherent and static, without any telltale signs of digital compositing or warping. Overall, the visual cues align with authentic human behavior.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00188.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00012351487312400877,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking with natural facial expressions and movements. The skin texture appears realistic, with visible pores and subtle shadows that suggest real lighting conditions. Eye blinking and lip synchronization seem consistent with natural human behavior. There are no obvious artifacts or inconsistencies typically associated with deepfake technology.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00076.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 6.605962203920512e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking into a microphone at what appears to be a promotional event. Her facial expressions, lip movements, and eye blinking are natural and consistent with real human behavior. There are no obvious artifacts such as unnatural skin textures, mismatched lighting, or distorted features that would indicate deepfake manipulation. The background elements (posters, other people) also appear consistent and static, without any signs of digital warping or compositing errors. Overall, the visual cues support authenticity.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00047.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00010892649660121378,
+      "output": "{\n  \"reasoning\": \"The video shows a young woman in a bedroom setting, speaking and gesturing naturally. Her facial expressions, eye movements, and hand gestures appear consistent with real human behavior. There are no obvious artifacts such as unnatural skin textures, mismatched lip movements, or inconsistent lighting that would suggest deepfake manipulation. The background elements (bed, dresser, wall art) also appear stable and realistic. Overall, the visual cues align with authentic human behavior.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00168.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.9770223958039423,
+      "output": "{\n  \"reasoning\": \"The video shows a man in a blue shirt standing in an office setting. The background appears to be a green screen or a digitally inserted image, as the lighting and shadows do not match the foreground subject. The man's movements are smooth, but there are no clear signs of deepfake artifacts such as unnatural skin texture, eye blinking issues, or lip synchronization problems. However, the overall scene feels staged and lacks the depth and realism of a real office environment.\",\n  \"classification\": \"Fake\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00207.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00010896320885933619,
+      "output": "{\n  \"reasoning\": \"The video shows a person in a natural setting, likely outdoors in a forest. The lighting appears consistent with natural sunlight filtering through trees, and the background elements (trees, leaves) are detailed and realistic. There are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking, or lip synchronization issues. The overall scene looks authentic and not manipulated.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00193.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00012350088515233892,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking with natural facial expressions and movements. Her skin texture appears realistic, and her eyes blink naturally. The lighting is consistent, and there are no obvious artifacts or inconsistencies in lip synchronization. The background objects also appear stable and do not exhibit any unnatural motion or distortion. These observations suggest that the video is authentic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00061.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 8.486631524107224e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking in front of a whiteboard with text written on it. The lighting is consistent, and the man's facial expressions and gestures appear natural. There are no obvious artifacts or inconsistencies in skin texture, eye blinking, or lip synchronization that would suggest deepfake manipulation. The background elements (whiteboard, text) also appear stable and realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00023.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 7.489787136805148e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a person speaking with natural facial expressions and hand gestures. The skin texture appears realistic, with visible pores and subtle movements. Eye blinking and lip synchronization seem consistent with natural speech patterns. Lighting is even and does not show any artificial artifacts. No obvious signs of deepfake manipulation are present.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/YouTube-real/00048.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 9.612058566510484e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and consistent lighting. There are no obvious artifacts such as unnatural skin textures, mismatched lip movements, or irregular blinking patterns. The background elements (lamps, artwork) appear stable and coherent. Overall, the visual cues suggest authenticity.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-real/id1_0007.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00015856340431241733,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip synchronization that appears authentic. There are no obvious artifacts or inconsistencies in lighting or facial movements that would suggest manipulation. The background also appears consistent with no signs of digital alteration.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-real/id2_0008.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00013990347707704132,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, realistic eye movements, and consistent lighting. There are no obvious artifacts or inconsistencies in facial features or expressions that would suggest manipulation. The subject appears to be engaged in a conversation, with subtle changes in expression that align with typical human behavior.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-real/id3_0001.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00017975635745415275,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking in what appears to be a studio setting. The lighting is consistent, and the background features a patterned wall with blue oval shapes. The man's facial expressions and mouth movements seem natural, and there are no obvious artifacts or inconsistencies that would suggest deepfake manipulation. The skin texture and details appear realistic, and the overall quality of the video is high, which is typical for real footage.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-real/id6_0005.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 9.611918785523699e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on what appears to be a talk show set. His facial expressions, hand gestures, and lip movements are consistent with natural human behavior. There are no obvious artifacts such as unnatural skin texture, mismatched lighting, or irregular blinking patterns that would suggest deepfake manipulation. The background elements (cityscape, microphone) also appear stable and realistic. Overall, the visual cues align with authentic footage.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-real/id9_0000.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.0003355876739874475,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious artifacts or inconsistencies. Eye blinking and lip synchronization seem normal, and the lighting is consistent with a studio setting. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-real/id11_0008.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 7.485743957502677e-05,
+      "output": "{\n  \"reasoning\": \"The video shows Emma Watson in a promotional interview for Disney's 'Beauty and the Beast.' Her facial expressions, hand gestures, and lip movements appear natural and synchronized with her speech. There are no obvious artifacts such as skin texture inconsistencies, unnatural blinking, or lighting irregularities that would suggest deepfake manipulation. The background poster is static and consistent with real-world promotional materials. Overall, the visual cues align with authentic footage.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-real/id16_0011.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00033553722873591596,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on a talk show set, with natural skin texture, consistent lighting, and proper lip synchronization. There are no obvious artifacts or inconsistencies that suggest manipulation. The background and foreground elements appear coherent and realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-real/id17_0000.mp4",
+      "true_label": 1,
+      "true_category": "real",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 9.613332412428122e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on a talk show set. The background includes a city street with buses and pedestrians, which appears consistent with a live broadcast environment. The man's facial expressions, lip movements, and eye blinking are natural and synchronized with his speech. There are no obvious artifacts or inconsistencies in skin texture, lighting, or motion that would suggest digital manipulation. The overall scene appears authentic and typical of a real television interview.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id1_id0_0007.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.0001585846636515953,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting, shadows, or facial features that would suggest manipulation. The background also appears consistent and realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id1_id2_0007.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00017964842473361387,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting, shadows, or facial features that would suggest manipulation. The background also appears consistent and realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id1_id3_0007.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00015855846781676064,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting, shadows, or facial features that would suggest manipulation. The background also appears consistent and realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id1_id4_0007.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00015854410879967418,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting, shadows, or facial features that would suggest manipulation. The background also appears consistent and realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id1_id6_0007.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00015857474581082442,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting, shadows, or facial features that would suggest manipulation. The background also appears consistent and realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id1_id9_0007.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00015854410879967418,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting, shadows, or facial features that would suggest manipulation. The background also appears consistent and realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id1_id16_0007.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00015855183298185693,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting, shadows, or facial features that would suggest manipulation. The background also appears consistent and realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id1_id17_0007.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00017967205671709507,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip synchronization that appears authentic. There are no obvious artifacts or inconsistencies in lighting or facial movements that would suggest manipulation. The background also appears consistent with no signs of digital alteration.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id2_id0_0008.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.0002035348940694348,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting or facial features that would suggest manipulation. The overall appearance is consistent with real footage.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id2_id1_0008.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00020352454950511856,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting, shadows, or facial features that would suggest manipulation. The overall appearance is consistent with real footage.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id2_id3_0008.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.0002035221860268166,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting or facial features that would suggest manipulation. The overall appearance is consistent with real footage.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id2_id9_0008.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00017960598756161517,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting, shadows, or facial features that would suggest manipulation. The overall appearance is consistent with real footage.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id2_id16_0008.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00017960767866753713,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, realistic eye blinking, and proper lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facial movements that would suggest manipulation. The overall appearance is consistent with real footage.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id2_id17_0008.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00015850166985131864,
+      "output": "{\n  \"reasoning\": \"The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting, shadows, or facial features that would suggest manipulation. The overall appearance is consistent with real footage.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id3_id1_0001.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00015852463366172742,
+      "output": "{\n  \"reasoning\": \"The video shows a man with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is even and realistic, with no obvious artifacts or inconsistencies typical of deepfakes. Facial expressions and head movements are smooth and coherent.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id3_id2_0001.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.000179703221562022,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious artifacts or inconsistencies. Eye blinking and lip synchronization seem normal, and the lighting is consistent with a studio setting. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id3_id4_0001.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.000179703221562022,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, and there are no obvious artifacts or inconsistencies in the lighting or shadows. The background elements, such as the blue circles and the orange panel, are consistent and do not exhibit any warping or unnatural blending. The overall appearance suggests that the video is authentic and not manipulated.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id3_id6_0001.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00020365200774108416,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking in what appears to be a studio setting. The lighting is consistent, and the background features a patterned wall with blue oval shapes. The man's facial expressions and mouth movements seem natural, and there are no obvious artifacts or inconsistencies that would suggest deepfake manipulation. The skin texture and details appear realistic, and the overall quality of the video is high, which is typical for real footage.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id3_id9_0001.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.0002963384446559303,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, and there are no obvious artifacts or inconsistencies in the lighting or shadows. The background elements, such as the blue circles and the orange panel, are consistent and do not exhibit any warping or unnatural blending. The man's mouth movements seem to align with his speech, and there are no signs of deepfake manipulation such as distorted features or unnatural blinking patterns.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id3_id16_0001.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00013995309544156953,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, and there are no obvious artifacts or inconsistencies in the lighting or shadows. The background elements, such as the blue circles and the orange panel, are consistent and do not exhibit any warping or unnatural blending. The man's eyes blink naturally, and his mouth movements align with the speech pattern observed. Overall, the video does not display any typical signs of deepfake manipulation.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id3_id17_0001.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00020351576566923768,
+      "output": "{\n  \"reasoning\": \"The video shows a man with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in lighting, facial features, or motion that would suggest digital manipulation. The background and clothing also appear realistic without any signs of warping or unnatural blending.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id4_id1_0003.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00020367279330457677,
+      "output": "{\n  \"reasoning\": \"The video shows a person speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious artifacts or inconsistencies. Eye blinking and lip synchronization seem normal, and the lighting is consistent with a real-world setting. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id6_id0_0005.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 8.484497367433619e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on what appears to be a talk show set. His facial expressions, hand gestures, and lip movements are natural and consistent with real human behavior. There are no obvious artifacts such as unnatural skin texture, mismatched eye blinking, or lip synchronization issues. The lighting and background also appear consistent with a real studio environment. No signs of deepfake manipulation are evident.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id6_id1_0005.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 8.484040450085217e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on what appears to be a talk show set. His facial expressions, hand gestures, and lip movements are natural and consistent with real human behavior. There are no obvious artifacts such as unnatural skin texture, mismatched eye blinking, or lip synchronization issues. The lighting and background also appear consistent with a real studio environment. No signs of deepfake manipulation are evident.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id6_id2_0005.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 8.484319276647057e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on what appears to be a talk show set. His facial expressions, hand gestures, and lip movements are natural and consistent with real human behavior. There are no obvious artifacts such as unnatural skin texture, mismatched eye blinking, or lip synchronization issues. The lighting and background also appear consistent with a real studio environment. No signs of deepfake manipulation are evident.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id6_id3_0005.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 7.487669416761378e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on what appears to be a talk show set. His facial expressions, hand gestures, and lip movements are natural and consistent with real human behavior. There are no obvious artifacts such as unnatural skin texture, mismatched eye blinking, or lip synchronization issues. The lighting and background also appear consistent with a real studio environment. No signs of deepfake manipulation are evident.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id6_id9_0005.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 8.48409795359828e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on what appears to be a talk show set. His facial expressions, hand gestures, and lip movements are natural and consistent with real human behavior. There are no obvious artifacts such as unnatural skin texture, mismatched eye blinking, or lip synchronization issues. The lighting and background also appear consistent with a real studio environment. No signs of deepfake manipulation are evident.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id6_id16_0005.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 9.614012284941964e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on what appears to be a talk show set. His facial expressions, hand gestures, and lip movements are natural and consistent with real human behavior. There are no obvious artifacts such as unnatural skin texture, mismatched eye blinking, or lip synchronization issues. The lighting and background also appear consistent with a real studio environment. No signs of deepfake manipulation are evident.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id6_id17_0005.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 7.487669416761378e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on what appears to be a talk show set. His facial expressions, hand gestures, and lip movements are natural and consistent with real human behavior. There are no obvious artifacts such as unnatural skin texture, mismatched eye blinking, or lip synchronization issues. The lighting and background also appear consistent with a real studio environment. No signs of deepfake manipulation are evident.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id7_id10_0009.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.0004308655368845393,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking in what appears to be a theater setting. Upon close inspection, there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking, or lip synchronization issues. The lighting and shadows appear consistent with the environment, and the subject's facial expressions and movements seem natural. There are no signs of digital manipulation or deepfake artifacts.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id7_id11_0009.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.0002035684804155835,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking in what appears to be a theater setting. Upon close inspection, there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking, or lip synchronization issues. The lighting and shadows appear consistent with the environment, and the subject's facial expressions and movements seem natural. There are no signs of digital manipulation or deepfake artifacts.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id7_id13_0009.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00023063158290881347,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking in what appears to be a theater setting. Upon close inspection, there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking, or lip synchronization issues. The lighting and shadows appear consistent with the environment, and the subject's facial expressions and movements seem natural. There are no signs of digital manipulation or deepfake artifacts.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id9_id0_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.0003356007661636795,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious artifacts or inconsistencies. Eye blinking and lip synchronization seem normal, and the lighting is consistent with a studio setting. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id9_id1_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00033576335235352417,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious artifacts or inconsistencies. Eye blinking and lip synchronization seem normal, and the lighting is consistent with a studio setting. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id9_id2_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00029620777837635615,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious artifacts or inconsistencies. Eye blinking and lip synchronization seem normal, and the lighting is consistent with a studio setting. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id9_id3_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.0003803301148366245,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious artifacts or inconsistencies. Eye blinking and lip synchronization seem normal, and the lighting is consistent with a studio setting. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id9_id6_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00029620777837635615,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious artifacts or inconsistencies. Eye blinking and lip synchronization seem normal, and the lighting is consistent with a studio setting. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id9_id16_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00033565513859912244,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious artifacts or inconsistencies. Eye blinking and lip synchronization seem normal, and the lighting is consistent with a studio setting. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id9_id17_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00029621206078900286,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious artifacts or inconsistencies. Eye blinking and lip synchronization seem normal, and the lighting is consistent with a studio setting. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id10_id7_0004.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00012343954725224648,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking with natural facial expressions and lip movements that appear synchronized with her speech. The lighting is consistent, and there are no obvious artifacts or inconsistencies in skin texture, eye blinking, or background elements. The overall appearance suggests authenticity.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id10_id11_0004.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00015849628157127427,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking with natural facial expressions and lip movements that appear synchronized with her speech. The lighting is consistent, and there are no obvious artifacts or inconsistencies in skin texture, eye blinking, or background elements. The overall appearance suggests authenticity.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id10_id12_0004.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00015850164364650254,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking with natural facial expressions and lip movements that appear synchronized with her speech. The lighting is consistent, and there are no obvious artifacts or inconsistencies in skin texture, eye blinking, or background elements. The overall appearance suggests authenticity.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id10_id13_0004.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00013988311724233427,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking with natural facial expressions and lip movements that appear synchronized with her speech. The lighting is consistent, and there are no obvious artifacts or inconsistencies in skin texture, eye blinking, or background elements. The overall appearance suggests authenticity.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id10_id7_0001.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.0001089219589651691,
+      "output": "{\n  \"reasoning\": \"The video shows a highly detailed and realistic portrayal of Wonder Woman, with natural skin texture, consistent lighting, and smooth motion. There are no visible artifacts, inconsistencies in facial features, or unnatural movements that would suggest deepfake manipulation. The background fire also appears coherent and well-integrated with the subject.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id10_id11_0001.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 7.488594845384e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a character with highly detailed skin texture, natural lighting, and consistent facial expressions. The background fire effects are realistic, and there are no obvious artifacts or inconsistencies typical of deepfakes. The overall quality and coherence suggest this is a real scene from a movie.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id10_id12_0001.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.000709824916370394,
+      "output": "{\n  \"reasoning\": \"The video shows a highly detailed and realistic portrayal of Wonder Woman, with natural skin texture, consistent lighting, and smooth motion. The background fire effects are well-integrated, and there are no obvious artifacts or inconsistencies that would suggest digital manipulation. The character's expressions and movements appear authentic, indicating this is likely a real scene from a movie or high-quality CGI.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id10_id13_0001.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.0007098687952264982,
+      "output": "{\n  \"reasoning\": \"The video shows a highly detailed and realistic portrayal of Wonder Woman, with natural skin texture, consistent lighting, and smooth hair movement. The background fire effects are well-integrated, and there are no obvious artifacts or inconsistencies that would suggest digital manipulation. The character's facial expressions and movements appear authentic, indicating this is likely a real scene from a movie or high-quality CGI.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id11_id7_0008.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 7.485711857402322e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a woman speaking in front of a promotional backdrop for Disney's 'Beauty and the Beast.' Her facial expressions, hand gestures, and lip movements appear natural and synchronized with her speech. There are no obvious artifacts such as skin texture inconsistencies, unnatural blinking, or misaligned features that would suggest deepfake manipulation. The lighting is consistent, and the background image remains static while she moves naturally. No signs of digital alteration or synthetic generation are evident.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id16_id0_0011.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.0002961061996131775,
+      "output": "{\n  \"reasoning\": \"The video shows a person speaking on a news segment, with natural skin texture, consistent lighting, and proper lip synchronization. There are no obvious artifacts or inconsistencies that suggest manipulation. The background and foreground elements appear coherent and realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id16_id1_0011.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 9.61292990737661e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on a talk show set, with natural skin texture, consistent lighting, and proper lip synchronization. The background elements (wooden panels, studio setup) appear authentic, and there are no obvious artifacts or inconsistencies typical of deepfakes. The ABC logo and text overlay also suggest this is a real broadcast segment.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id16_id2_0011.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.0002961260782399222,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on a news segment, with natural skin texture, consistent lighting, and proper lip synchronization. There are no obvious artifacts or inconsistencies that suggest manipulation. The background and foreground elements appear coherent, and the overall quality is consistent with real footage from a television broadcast.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id16_id3_0011.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.0002960857268874406,
+      "output": "{\n  \"reasoning\": \"The video shows a person speaking on a news segment, with natural skin texture, consistent lighting, and proper lip synchronization. There are no obvious artifacts or inconsistencies that suggest manipulation. The background and foreground elements appear coherent and realistic.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id16_id6_0011.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.0002961061996131775,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on a news segment, with clear facial expressions and natural lip movements that align with the audio. The lighting is consistent, and there are no obvious artifacts or inconsistencies in skin texture, eye blinking, or other visual cues that would suggest manipulation. The overall appearance is consistent with a real-life broadcast.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id16_id9_0011.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.000335551656363009,
+      "output": "{\n  \"reasoning\": \"The video shows a person speaking on a news segment, with natural skin texture, consistent lighting, and proper lip synchronization. There are no obvious artifacts or inconsistencies that suggest manipulation. The background and foreground elements appear coherent, and the overall quality is consistent with real footage from a television broadcast.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id16_id17_0011.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 8.483831559402688e-05,
+      "output": "{\n  \"reasoning\": \"The video shows a person speaking on a talk show set, with natural skin texture, consistent lighting, and proper lip synchronization. The background elements (wooden panels, studio setup) appear authentic, and there are no obvious artifacts or inconsistencies typical of deepfakes. The ABC logo and text overlay also suggest this is a real broadcast segment.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id17_id0_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00017962318219133522,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking in what appears to be a news studio setting. The background includes a busy street scene with buses and pedestrians, which is typical for live news broadcasts. The man's facial expressions, lip movements, and overall demeanor are consistent with a real person speaking. There are no obvious visual anomalies such as skin texture issues, unnatural eye blinking, or lip synchronization problems. The lighting and shadows also appear natural, further supporting the authenticity of the video.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id17_id1_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.0001796119715109512,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking in what appears to be a news studio setting. The background includes a busy street scene with buses and pedestrians, which is typical for morning news programs. The man's facial expressions, lip movements, and overall demeanor are consistent with a real person being interviewed. There are no obvious visual anomalies such as skin texture issues, unnatural eye blinking, or lip synchronization problems. The lighting and shadows also appear natural, further supporting the authenticity of the video.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id17_id2_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00020352602984985424,
+      "output": "{\n  \"reasoning\": \"The video shows a man in a suit sitting on a couch with a city street visible through the window behind him. The lighting is consistent, and there are no obvious artifacts or inconsistencies in skin texture, eye blinking, or lip synchronization. The background elements, such as the bus and pedestrians, appear natural and move smoothly. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id17_id3_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.00013989515254309026,
+      "output": "{\n  \"reasoning\": \"The video shows a man in a suit sitting on a couch with a city street visible through the window behind him. The lighting is consistent, and there are no obvious artifacts or inconsistencies in skin texture, eye blinking, or lip synchronization. The background elements, such as the bus and pedestrians, appear natural and move smoothly. There are no signs of digital manipulation or deepfake indicators.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id17_id6_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.0001585213152139886,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking in what appears to be a news studio setting. The background includes a busy street scene with buses and pedestrians, which is typical for a news broadcast. The man's facial expressions, lip movements, and overall demeanor are consistent with a real person speaking. There are no obvious visual anomalies such as skin texture issues, unnatural eye blinking, or lip synchronization problems. The lighting and shadows also appear natural, further supporting the authenticity of the video.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id17_id9_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 0,
+      "predicted_category": "fake",
+      "confidence_score": 0.000203498790547485,
+      "output": "{\n  \"reasoning\": \"The video shows a man speaking on a talk show set with a city street visible in the background. The lighting is consistent, and the man's facial expressions and lip movements appear natural. There are no obvious artifacts or inconsistencies in skin texture, eye blinking, or lip synchronization that would suggest deepfake manipulation. The background elements, such as the bus and pedestrians, also appear realistic and coherent.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": true
+    },
+    {
+      "video_path": "/data1/yangye/dataset/Celeb-DF-V1/Celeb-synthesis/id17_id16_0000.mp4",
+      "true_label": 0,
+      "true_category": "fake",
+      "predicted_label": 1,
+      "predicted_category": "real",
+      "confidence_score": 0.00010895078850836626,
+      "output": "{\n  \"reasoning\": \"The video shows a man in a suit speaking on a talk show set. The background includes a busy street scene with buses and pedestrians, which appears consistent with a live broadcast environment. There are no obvious visual anomalies such as skin texture issues, unnatural eye blinking, or lip synchronization problems. The lighting and shadows appear natural, and the overall quality of the video suggests it is a real recording from a television show.\",\n  \"classification\": \"Real\"\n}\n",
+      "correct": false
+    }
+  ]
+}

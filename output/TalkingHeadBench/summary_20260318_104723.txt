@@ -1,0 +1,789 @@
+Qwen3.5 Video Detection Results
+==================================================
+
+Dataset: TalkingHeadBench
+Model: /data1/yangye/DF_Project/Qwen3.5-4B/weight
+Timestamp: 20260318_104723
+
+Metrics:
+  Total samples: 131
+  Correct: 82
+  Accuracy: 62.60%
+  Uncertain: 0
+
+  Real samples: 65 (accuracy: 33.85%)
+  Fake samples: 66 (accuracy: 90.91%)
+
+==================================================
+Detailed Results:
+
+[1] 01__exit_phone_room.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking down a hallway with natural lighting and consistent shadows. Her movements appear fluid and realistic, and there are no obvious signs of dee...
+
+[2] 01__hugging_happy.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or poor lip synchronization. The lighting appear...
+
+[3] 01__kitchen_pan.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows natural skin texture with realistic pores and slight imperfections. The lighting is consistent across the frames, and there are no obvious artifacts or inco...
+
+[4] 01__kitchen_still.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or lip synchronization issues. The lighting appe...
+
+[5] 01__meeting_serious.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or lip synchronization issues. The lighting appe...
+
+[6] 01__outside_talking_pan_laughing.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman performing expressive hand gestures and smiling, but there are no obvious signs of deepfake manipulation such as inconsistent lighting, unnatural sk...
+
+[7] 01__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic movements. Her facial expressions and gestures appear fluid and unforced, indicating t...
+
+[8] 01__podium_speech_happy.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with natural skin texture, consistent eye movements, and smooth lip synchronization that aligns with her speech. There are no visible artifacts or i...
+
+[9] 01__secret_conversation.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or lip synchronization issues. The lighting appe...
+
+[10] 01__talking_against_wall.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman speaking with natural facial expressions and consistent eye movements. The skin texture appears realistic, and there are no obvious artifacts or inc...
+
+[11] 01__talking_angry_couch.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or lip synchronization issues. The lighting appe...
+
+[12] 01__walk_down_hall_angry.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking down a hallway with natural lighting and consistent shadows. Her movements appear fluid and realistic, and there are no obvious artifacts or...
+
+[13] 01__walking_and_outside_surprised.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows natural interactions between two individuals, with consistent lighting and realistic skin textures. There are no obvious artifacts or inconsistencies in lip...
+
+[14] 01__walking_down_indoor_hall_disgust.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows two women walking and talking in what appears to be a professional setting. The skin textures, lighting, and movements look natural and consistent with real...
+
+[15] 01__walking_down_street_outside_angry.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking on a sidewalk with natural lighting and realistic movements. There are no obvious visual anomalies such as inconsistent skin texture, unnatu...
+
+[16] 01__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman exiting a building and walking towards the camera. The motion appears natural, with smooth transitions and consistent lighting. There are no obvious...
+
+[17] 02__exit_phone_room.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking down a hallway with natural lighting and consistent shadows. Her movements appear fluid and realistic, and there are no obvious artifacts or...
+
+[18] 02__hugging_happy.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows natural interactions between two individuals, with smooth and realistic movements. The skin texture appears detailed and consistent with real-life photograp...
+
+[19] 02__kitchen_pan.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows natural interactions between two individuals with consistent lighting and realistic skin textures. There are no obvious signs of deepfake manipulation such ...
+
+[20] 02__kitchen_still.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or lip synchronization issues. The lighting appe...
+
+[21] 02__meeting_serious.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or lip synchronization issues that typically ind...
+
+[22] 02__outside_talking_pan_laughing.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman speaking in front of a metal shutter background. The lighting appears consistent, and there are no obvious artifacts or inconsistencies in skin text...
+
+[23] 02__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic movements. Her facial expressions and gestures appear fluid and unforced, indicating t...
+
+[24] 02__podium_speech_happy.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman speaking naturally with consistent lighting and no visible artifacts or inconsistencies in her facial movements. Her skin texture appears realistic,...
+
+[25] 02__secret_conversation.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or lip synchronization issues. The lighting appe...
+
+[26] 02__talking_against_wall.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman speaking with natural facial expressions and consistent lighting. There are no obvious visual anomalies such as unnatural skin texture, inconsistent...
+
+[27] 02__talking_angry_couch.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows natural facial expressions and movements that are consistent with real human interaction. The skin texture appears realistic, and there are no obvious artif...
+
+[28] 02__walk_down_hall_angry.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking down a hallway with natural lighting and consistent shadows. Her movements appear fluid and realistic, and there are no obvious artifacts or...
+
+[29] 02__walking_and_outside_surprised.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows natural interactions between two individuals, with consistent lighting and realistic skin textures. There are no obvious artifacts or inconsistencies in lip...
+
+[30] 02__walking_down_indoor_hall_disgust.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows two women walking and talking in what appears to be a real-world setting. The lighting is consistent, and the skin textures look natural without any obvious...
+
+[31] 02__walking_down_street_outside_angry.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking on a sidewalk with natural lighting and realistic movements. There are no obvious visual anomalies such as inconsistent skin texture, unnatu...
+
+[32] 02__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking out of a building with natural lighting and realistic skin texture. There are no obvious signs of deepfake manipulation such as inconsistent...
+
+[33] 03__exit_phone_room.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking down a hallway with natural lighting and consistent shadows. Her movements are fluid, and her facial expressions appear genuine without any ...
+
+[34] 03__hugging_happy.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows natural interactions between two individuals with consistent lighting and realistic skin textures. There are no obvious signs of deepfake manipulation such ...
+
+[35] 03__kitchen_pan.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements. The lip synchronization is accurate, and there are no obvious artifacts or inconsist...
+
+[36] 03__kitchen_still.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or lip synchronization issues. The lighting appe...
+
+[37] 03__meeting_serious.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or lip synchronization issues. The lighting appe...
+
+[38] 03__outside_talking_pan_laughing.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman standing in front of a metal shutter background. The lighting appears consistent and natural, with no obvious artifacts or inconsistencies in skin t...
+
+[39] 03__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman speaking naturally with consistent eye contact, smooth skin texture, and proper lip synchronization. There are no visible artifacts, inconsistencies...
+
+[40] 03__podium_speech_happy.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman speaking naturally with smooth skin texture, consistent eye movements, and proper lip synchronization. There are no visible artifacts or inconsisten...
+
+[41] 03__secret_conversation.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or poor lip synchronization. The lighting appear...
+
+[42] 03__talking_against_wall.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman speaking with natural facial expressions and consistent lighting. There are no visible artifacts, inconsistencies in skin texture, or unnatural move...
+
+[43] 03__talking_angry_couch.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a natural and consistent interaction between two individuals. The woman's facial expressions, including subtle movements and eye contact, appear genuine. Th...
+
+[44] 03__walk_down_hall_angry.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking down a hallway and then stopping with her arms crossed. The movement appears natural, and there are no obvious signs of deepfake manipulatio...
+
+[45] 03__walking_and_outside_surprised.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows two women walking and talking on a city street. The lighting appears natural and consistent with an outdoor daytime setting. Skin textures, hair details, an...
+
+[46] 03__walking_down_indoor_hall_disgust.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows natural interactions between two individuals with consistent lighting and realistic facial expressions. There are no obvious signs of deepfake manipulation ...
+
+[47] 03__walking_down_street_outside_angry.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking on a sidewalk with natural lighting and realistic movements. There are no obvious visual anomalies such as inconsistent skin texture, unnatu...
+
+[48] 03__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman standing in front of a storefront. The lighting appears natural and consistent with an outdoor setting. There are no obvious visual anomalies such a...
+
+[49] 04__exit_phone_room.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking down a hallway with natural lighting and consistent shadows. Her skin texture appears realistic, and her movements are smooth and fluid, ind...
+
+[50] 04__kitchen_pan.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows natural interactions between two individuals, with consistent lighting and realistic skin textures. The eye movements and lip synchronization appear genuine...
+
+[51] 04__kitchen_still.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows natural interactions between two individuals, with smooth skin textures and consistent lighting. The eye movements and lip synchronization appear genuine, i...
+
+[52] 04__outside_talking_pan_laughing.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman standing in front of a metal shutter background. The lighting appears consistent and natural, with no obvious artifacts or inconsistencies in skin t...
+
+[53] 04__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and smooth movements that are typical of a real person. There are no obvious signs of deepfake manip...
+
+[54] 04__podium_speech_happy.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman speaking naturally with smooth and consistent facial movements. There are no noticeable artifacts, inconsistencies in skin texture, or unnatural bli...
+
+[55] 04__secret_conversation.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows natural interactions between two individuals with consistent lighting and realistic skin textures. There are no obvious signs of deepfake manipulation such ...
+
+[56] 04__talking_against_wall.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with natural skin texture, consistent eye movements, and smooth lip synchronization that aligns with typical speech patterns. There are no obvious a...
+
+[57] 04__talking_angry_couch.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or lip synchronization issues. The lighting appe...
+
+[58] 04__walk_down_hall_angry.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking down a hallway with natural lighting and consistent shadows. Her movements appear fluid and realistic, with no obvious signs of deepfake art...
+
+[59] 04__walking_down_street_outside_angry.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking on a sidewalk with natural lighting and realistic skin texture. Her movements, including walking and slight head turns, appear fluid and con...
+
+[60] 04__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her movements, including walking and facial expressions, appear fluid and consi...
+
+[61] 05__exit_phone_room.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman walking down a hallway with natural lighting and consistent shadows. Her skin texture appears realistic, and her movements are smooth and fluid, ind...
+
+[62] 05__hugging_happy.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or poor lip synchronization. The lighting appear...
+
+[63] 05__kitchen_pan.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows natural skin texture with realistic pores and slight imperfections. The eye movements and blinking appear organic and consistent with real human behavior. L...
+
+[64] 05__kitchen_still.mp4
+    True: real | Pred: real | ✓
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or lip synchronization issues. The lighting appe...
+
+[65] 05__outside_talking_pan_laughing.mp4
+    True: real | Pred: fake | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a woman in front of a metal shutter background. The lighting appears consistent and natural, with no obvious artifacts or inconsistencies in skin texture or...
+
+[66] 00023--7lHr2ZNlULA_4--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with a consistent and natural facial expression, including subtle movements of his eyes and mouth that appear synchronized with typical human behavior...
+
+[67] 00698--DF2ou1RxM6I_0--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: {{"reasoning": "The video shows a static image of a person with no movement, which is inconsistent with a real video. There are no signs of deepfake artifacts like inconsistent lighting, unnatural ski...
+
+[68] 01100--kvYThm2Ddpg_0--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with a natural and consistent facial expression, including subtle movements of the eyes and mouth that align with typical human behavior. The skin tex...
+
+[69] 01254--sigaBPwJeXg_2--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a young woman with blonde hair, and her facial expressions appear natural and consistent with real-life interactions. There are no obvious visual anomalies ...
+
+[70] 02017--db50XeSEtv4_0--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with natural skin texture, subtle wrinkles, and realistic lighting that matches the environment. Her facial expressions and movements appear smooth ...
+
+[71] 02183--u0mh-e5qfFw_9--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+    "reasoning": "The video shows a man with a static expression and no visible movement, such as blinking or natural facial muscle changes. The skin texture appears overly smooth and lacks the fine...
+
+[72] 02464--8tRST2F7E-w_74--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with a natural and consistent facial expression, including subtle movements of the eyes and mouth that appear to be synchronized with speech. The skin...
+
+[73] 03651--8lRysx2QaZg_1--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a person with a smooth, almost plastic-like skin texture that lacks natural imperfections such as pores or fine lines, which is often a sign of deepfake gen...
+
+[74] 04195--JZC_q1ZuDik_5--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a young girl with a consistent and natural appearance. There are no noticeable visual anomalies such as inconsistent skin texture, unnatural eye movements, ...
+
+[75] 04739--J2AZJQTsNTY_14--Hallo.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+    "reasoning": "The video shows a man with a slight smile, and there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking, or poor lip synchronization. The lig...
+
+[76] 04910--QffHIpIrxPs_2--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a young woman with smooth skin and natural lighting, which is typical of high-quality photography or video. There are no obvious signs of deepfake artifacts...
+
+[77] 05303--GlkAsxeWlrM_23--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with a smooth and consistent skin texture, which is typical of high-quality footage. The lighting appears natural, and there are no obvious artifacts ...
+
+[78] 05711--19KilnM3eDE_3--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+    "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious signs of deepfake manipulation such as inconsistent lip s...
+
+[79] 07181--TGZUJ6hImp8_5--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a person with a white face paint and red wig, likely in a costume or theatrical setting. The skin texture appears smooth and consistent with makeup, but the...
+
+[80] 07393--7YzgA5aX6Q8_3--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+    "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic eye movements. Her facial expressions and lip movements appear synchronized with speech, indic...
+
+[81] 07716--ar_o_qS68oA_0--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: {{"reasoning": "The video shows a woman smiling and laughing, with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious signs of deepfake manipulation such as i...
+
+[82] 07908--RnycvPjB7Y0_2--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a person with natural skin texture and consistent lighting, which are typical of real footage. There are no obvious signs of deepfake manipulation such as i...
+
+[83] 07987--rDnazOBaF1U_0--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a person with a static expression and no movement, which is inconsistent with natural human behavior. The lack of eye blinking, subtle facial muscle movemen...
+
+[84] 08871--0qkVyahL10U_2--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a person with natural skin texture, including visible pores and minor imperfections, which is typical of real footage. The lighting appears consistent and n...
+
+[85] 09573--ar_o_qS68oA_0--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with smooth skin and well-defined makeup, which is typical for professional photography or video. However, there are no obvious signs of deepfake ma...
+
+[86] 09669--xuphB-zbmPk_26--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a young boy with natural skin texture and consistent lighting. His facial expressions and movements appear smooth and realistic, with no obvious signs of de...
+
+[87] 10091--qp-uFNB9jYo_2--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a young woman with smooth skin and natural lighting, which is consistent with a real-life scenario. There are no obvious visual anomalies such as unnatural ...
+
+[88] 10150--b0KSEziycmw_3--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video appears to be a static image or a very still frame with no motion, which makes it impossible to assess dynamic elements like eye blinking or lip synchronization. ...
+
+[89] 10718--RyevycwXzn4_11--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a young man with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious signs of deepfake manipulation such as inconsi...
+
+[90] 11070--7FyjCUDR0IM_13--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with natural skin texture and realistic lighting. His facial expressions and movements appear consistent with real human behavior, including subtle ch...
+
+[91] 11514--jVu_cuFHZnc_0--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a young girl with natural skin texture and consistent lighting, which are typical of real footage. There are no obvious signs of deepfake manipulation such ...
+
+[92] 11695--5VkI5pMKl7I_4--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with natural skin texture and consistent lighting. His facial expressions, including slight movements of the eyes and mouth, appear organic and synchr...
+
+[93] 12058--R2DhcfXooy8_4--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with natural skin texture, subtle imperfections, and consistent lighting that suggests a real-world setting. Her facial expressions and movements ap...
+
+[94] 12555--JDQcnQpxOj8_19--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with smooth skin texture and consistent lighting, which are typical of real footage. There are no obvious signs of deepfake artifacts such as unnatu...
+
+[95] 13573--gyJCrKgiF4g_6--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with a natural and consistent facial expression, including subtle movements of his eyes and mouth that appear genuine. The skin texture looks realisti...
+
+[96] 14091--ZIHWAugnBWI_0--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a person with natural skin texture, including visible pores and slight imperfections, which is typical of real footage. The lighting appears consistent with...
+
+[97] 15328--_N5wxjtZWtQ_1--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with a consistent and natural appearance. There are no noticeable visual anomalies such as irregular skin textures, unnatural eye movements, or lip sy...
+
+[98] 15602--fchFQEPZXmw_1--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with natural skin texture and consistent lighting, which are typical of real footage. There are no obvious signs of deepfake manipulation such as inco...
+
+[99] 16419--Uu3xazfdmvk_33--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a person with blue hair and a cap, but there are no obvious signs of deepfake manipulation such as inconsistent lighting, unnatural skin texture, or lack of...
+
+[100] 16576--Jh1ZNwdufMs_0--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video appears to be a static image with no movement or changes over time. There are no visual anomalies such as skin texture issues, eye blinking, or lip synchronizatio...
+
+[101] 17109--v53yiG9-_xs_1--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with natural skin texture, subtle imperfections, and consistent lighting that suggests it is a real recording. There are no obvious signs of deepfak...
+
+[102] 17304--c_rNmTCG3Mc_2--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a young girl wearing safety goggles and a hard hat. Upon close inspection, the skin texture appears natural with consistent lighting and no obvious artifact...
+
+[103] 19851--eXzoP6NYjRk_2--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with natural skin texture and realistic lighting, which are typical of real footage. There are no obvious visual anomalies such as unnatural blinking ...
+
+[104] 20585--dvbePi1o_Q0_12--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with natural skin texture and consistent lighting. His facial expressions and mouth movements appear smooth and synchronized with typical speech patte...
+
+[105] 21033--mRNCLRo9JAM_10--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a person wearing sunglasses with a tag still attached, suggesting it's a real-life scenario in a store. The skin texture appears natural, and there are no o...
+
+[106] 22249--xuphB-zbmPk_23--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with a consistent and natural appearance. There are no noticeable visual anomalies such as inconsistent skin texture, unnatural eye movements, or lip ...
+
+[107] 23026--UFuxiZFwDPs_2--Hallo.mp4
+    True: fake | Pred: real | ✗
+    Output: ```json
+{
+    "reasoning": "Upon analyzing the video, there are no significant visual anomalies such as unnatural skin textures, inconsistent eye blinking, or poor lip synchronization. The lighting ap...
+
+[108] 23803--sigaBPwJeXg_2--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with natural skin texture, including visible pores and slight imperfections, which is typical of real footage. Her eye movements and expressions app...
+
+[109] 24313--ia8F0GV10mA_13--Hallo.mp4
+    True: fake | Pred: real | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a person with natural skin texture and subtle imperfections, which are typical of real footage. The lighting appears consistent with outdoor conditions, and...
+
+[110] 24818--0GnWYtQKWVo_2--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a person with natural skin texture, consistent lighting, and no obvious signs of deepfake manipulation such as inconsistent eye movements or lip synchroniza...
+
+[111] 25830--gBrNY0njwq4_9--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman speaking into a microphone. The skin texture appears natural with realistic lighting and shadows. Her eye movements and lip synchronization seem con...
+
+[112] 27093--0s1UUn9aSSw_7--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a baby with smooth skin and natural lighting, which appears consistent with real footage. There are no obvious artifacts or inconsistencies in eye movement ...
+
+[113] 27608--LnaYEQVSAS0_0--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: {{"reasoning": "The video shows a close-up of an older man with glasses. Upon analysis, the skin texture appears natural with realistic wrinkles and pores. The eye movements and blinking seem consiste...
+
+[114] 27667--fx8frruNZxA_7--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man speaking into a microphone with natural skin texture and consistent lighting. There are no obvious signs of deepfake manipulation such as inconsistent...
+
+[115] 29110--3kSvtdUcsHk_13--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with smooth skin and consistent lighting, which are typical of high-quality photography or video. There are no obvious visual anomalies such as unna...
+
+[116] 29174--SAK2kObsiMY_15--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video appears to be a static image of a person with no movement or changes over time. There are no visual anomalies such as skin texture issues, eye blinking, or lip sy...
+
+[117] 30015--AOv5WvKX57s_0--Hallo.mp4
+    True: fake | Pred: real | ✗
+    Output: {{"reasoning": "The video shows a person making exaggerated facial expressions, but there are no obvious visual anomalies such as inconsistent skin texture, unnatural eye movements, or poor lip synchr...
+
+[118] 30617--_Oh6aLNkW5o_0--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: {{"reasoning": "The video shows a woman with natural skin texture and consistent lighting. Her eye movements and facial expressions appear genuine, with no signs of unnatural blinking or lip synchroni...
+
+[119] 31266--wsrjqqEi69I_5--Hallo.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+    "reasoning": "The video shows a young child with a static background, and there are no significant visual anomalies such as unnatural skin texture, inconsistent eye movements, or lip synchroniza...
+
+[120] 31760--VLgGBz6rZvw_13--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man speaking into a microphone with natural skin texture and consistent lighting. There are no obvious visual anomalies such as unnatural eye movements, l...
+
+[121] 34352--qAHkYcmcFfc_10--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+    "reasoning": "The video shows a man and a child with natural skin textures, consistent lighting, and realistic facial expressions. There are no visible artifacts, inconsistencies in eye movement...
+
+[122] 35592--xuphB-zbmPk_27--Hallo.mp4
+    True: fake | Pred: real | ✗
+    Output: ```json
+{
+    "reasoning": "The video shows a man with natural skin texture, including visible pores and slight imperfections, which is typical of real footage. The lighting appears consistent and nat...
+
+[123] 35634--PLOSA5L0dxE_2--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a person wearing a fur hat with a price tag, and the individual is smiling while looking at the camera. There are no obvious visual anomalies such as incons...
+
+[124] 35931--_TYRa6vxxb0_10--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a young person with natural skin texture, including visible pores and minor imperfections, which is typical of real footage. The lighting appears consistent...
+
+[125] 35998--SAK2kObsiMY_15--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with natural skin texture, subtle imperfections, and consistent lighting. Her eye movements and facial expressions appear organic and unscripted, la...
+
+[126] 36552--xGoRE2NsRGI_0--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a person with natural skin texture and consistent lighting, indicating it is likely a real recording. There are no obvious signs of deepfake manipulation su...
+
+[127] 36719--oUpzcxwFI6o_3--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a person with a highly unnatural and overly smooth skin texture, lacking the typical imperfections and pores seen in real human skin. The facial expressions...
+
+[128] 37292---5be_UPkLRw_2--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with two men on either side, all appearing to be in a close-up shot. The skin texture looks natural with visible pores and slight imperfections, whi...
+
+[129] 37581--yxp7jICX80U_4--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with natural skin texture, subtle imperfections, and consistent lighting that suggests a real-world setting. Her facial expressions and slight movem...
+
+[130] 38509--lSCTGJbObOg_8--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a man with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious signs of deepfake manipulation such as inconsistent ...
+
+[131] 38637--gZOj3143iP0_10--Hallo.mp4
+    True: fake | Pred: fake | ✓
+    Output: ```json
+{
+    "reasoning": "The video shows a woman with a consistent and natural facial expression, including subtle movements of her eyes and mouth that suggest genuine emotion. The lighting appears...
+

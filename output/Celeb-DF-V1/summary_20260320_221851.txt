@@ -1,0 +1,8 @@
+Qwen3.5 Video Detection Results
+==================================================
+
+Dataset: Celeb-DF-V1
+Model: /data1/yangye/DF_Project/Qwen3.5-27B/weight
+Timestamp: 20260320_221851
+
+Metrics:

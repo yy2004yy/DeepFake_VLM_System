@@ -1,0 +1,2517 @@
+Qwen3.5 Video Detection Results
+==================================================
+
+Dataset: FF++
+Model: /data1/yangye/DF_Project/Qwen3.5-9B/finetune/v8
+Timestamp: 20260320_142408
+
+Metrics:
+  Total samples: 497
+  Correct: 282
+  Accuracy: 56.74%
+  Uncertain: 3
+  AUC: 0.5407
+
+  Real samples: 175 (accuracy: 28.00%)
+  Fake samples: 322 (accuracy: 72.36%)
+
+==================================================
+Detailed Results:
+
+[1] 01__exit_phone_room.mp4
+    True: real | Pred: real | Conf(fake): 0.0004 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her movements are smooth, and her facial expressions appear genuine. There are no obvious ...
+
+[2] 01__hugging_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye blinking and lip synchronization. There are no obvious artifacts or inconsistencies typical of deepfake v...
+
+[3] 01__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[4] 01__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with the audio. Lighting appears even and realistic, with no artifacts or inconsistencie...
+
+[5] 01__meeting_serious.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[6] 01__outside_talking_pan_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip synchronization with her speech. Lighting appears even and realistic, with no artifacts or ...
+
+[7] 01__outside_talking_still_laughing.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a metal shutter. Her facial expressions, eye movements, and lip synchronization appear natural. There are no obvious artifacts such as sk...
+
+[8] 01__podium_speech_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking at a podium with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital arti...
+
+[9] 01__secret_conversation.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. Their facial expressions, hand gestures, and body language appear consistent with real human interaction. There are...
+
+[10] 01__talking_against_wall.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[11] 01__talking_angry_couch.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a conversation. The woman on the left is speaking and gesturing naturally, with smooth skin texture and realistic eye movements. The woman ...
+
+[12] 01__walk_down_hall_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The subject's movements, facial expressions, and interactions with the environment appear...
+
+[13] 01__walking_and_outside_surprised.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows two women walking and talking on a city street. Their facial expressions, body language, and interactions appear natural and consistent with real-life behavior. The...
+
+[14] 01__walking_down_indoor_hall_disgust.mp4
+    True: real | Pred: fake | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows two women walking and talking in an office hallway. Their facial expressions, lip movements, and body language appear natural and consistent with real human behavior....
+
+[15] 01__walking_down_street_outside_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a city street. The lighting is consistent with natural daylight, and the environment (buildings, trees, parked cars) appears realistic. There are...
+
+[16] 01__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking out of a building and then standing on the sidewalk. The lighting is consistent with natural daylight, and there are no obvious artifacts or inconsist...
+
+[17] 02__exit_phone_room.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her movements, facial expressions, and interactions with the environment appear consistent...
+
+[18] 02__hugging_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, realistic eye blinking, and smooth lip synchronization with the audio. Lighting and shadows are consistent, and there are no artifacts or distor...
+
+[19] 02__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no artifacts or distortions t...
+
+[20] 02__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[21] 02__meeting_serious.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+    "reasoning": "The video shows four women engaged in a discussion around a conference table. The lighting is consistent, and the skin textures appear natural without any obvious artifacts or inco...
+
+[22] 02__outside_talking_pan_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a metal shutter. Her facial expressions, lip movements, and hand gestures appear natural and consistent with real human behavior. There a...
+
+[23] 02__outside_talking_still_laughing.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her facial expressions and gestures appear natural, with smooth skin texture and consistent lighting. There are no obvio...
+
+[24] 02__podium_speech_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a classroom or presentation setting. Her facial expressions, hand gestures, and lip movements are natural and consistent with r...
+
+[25] 02__secret_conversation.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows two women engaged in a natural conversation. Their facial expressions, gestures, and body language appear consistent and realistic. There are no obvious artifacts suc...
+
+[26] 02__talking_against_wall.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[27] 02__talking_angry_couch.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural facial expressions, smooth skin texture, and consistent lighting. The woman's movements and gestures appear fluid and realistic, with no obvious artifacts or ...
+
+[28] 02__walk_down_hall_angry.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[29] 02__walking_and_outside_surprised.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows two women walking and talking on a city street. Their facial expressions, body language, and interactions appear natural and consistent with real-life behavior. The...
+
+[30] 02__walking_down_indoor_hall_disgust.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two women walking and talking in a hallway. Their facial expressions, lip movements, and body language appear natural and consistent with real human behavior. There a...
+
+[31] 02__walking_down_street_outside_angry.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking on a city sidewalk. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no o...
+
+[32] 02__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her movements, including walking and facial expressions, appear smooth and consistent wit...
+
+[33] 03__exit_phone_room.mp4
+    True: real | Pred: fake | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her movements, including hand gestures and facial expressions, appear smooth and consisten...
+
+[34] 03__hugging_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions. The woman's movements and interactions appear smooth and coherent, with no obvious artifa...
+
+[35] 03__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[36] 03__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[37] 03__meeting_serious.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows four women engaged in a natural conversation around a conference table. Their facial expressions, hand gestures, and body language appear consistent with real human i...
+
+[38] 03__outside_talking_pan_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a corrugated metal background. Her facial expressions, hand gestures, and body language appear natural and consistent with real human beh...
+
+[39] 03__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter, wearing a colorful scarf and a dark dress. Her facial expressions and hand gestures appear natural, with no obvious sign...
+
+[40] 03__podium_speech_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking at a podium with natural hand gestures and facial expressions. Her skin texture appears realistic, with no obvious digital artifacts or inconsistenci...
+
+[41] 03__secret_conversation.mp4
+    True: real | Pred: real | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows two women engaged in a natural conversation. Their facial expressions, body language, and lip movements appear consistent with real human interaction. There are no ob...
+
+[42] 03__talking_against_wall.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[43] 03__talking_angry_couch.mp4
+    True: real | Pred: fake | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[44] 03__walk_down_hall_angry.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[45] 03__walking_and_outside_surprised.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+    "reasoning": "The video shows two women walking and talking on a city street. The lighting is consistent with natural daylight, and the shadows appear realistic. Skin textures look natural witho...
+
+[46] 03__walking_down_indoor_hall_disgust.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+    "reasoning": "The video shows two women walking and talking in an office hallway. The facial expressions, lip movements, and body language appear natural and consistent with real human behavior....
+
+[47] 03__walking_down_street_outside_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0004 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking on a city sidewalk. The lighting is consistent with natural daylight, and the background elements (cars, trees, buildings) appear realistic. There are...
+
+[48] 03__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her movements, including walking and adjusting her scarf, appear smooth and consistent wi...
+
+[49] 04__exit_phone_room.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[50] 04__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[51] 04__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. The facial expressions, eye movements, and lip synchronization appear consistent with real human behavior. There ar...
+
+[52] 04__outside_talking_pan_laughing.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her movements are natural, and her facial expressions and hand gestures appear consistent with real human behavior. Ther...
+
+[53] 04__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth, realistic movements. The facial expressions and gestures appear coherent and unforced, with no ob...
+
+[54] 04__podium_speech_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting is even and realistic, with no artifacts or distortions typical of...
+
+[55] 04__secret_conversation.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. The facial expressions, eye movements, and lip synchronization appear consistent with real human interaction. There...
+
+[56] 04__talking_against_wall.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or wa...
+
+[57] 04__talking_angry_couch.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[58] 04__walk_down_hall_angry.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The subject's movements, including head turns and body posture, appear smooth and consist...
+
+[59] 04__walking_down_street_outside_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a city sidewalk. The lighting is consistent with natural daylight, and the environment (buildings, trees, parked cars, moving truck) appears real...
+
+[60] 04__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her movements, including walking and head turns, appear smooth and consistent with real h...
+
+[61] 05__exit_phone_room.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The subject's movements, including arm crossing and head turning, appear smooth and consi...
+
+[62] 05__hugging_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals interacting naturally. Skin textures appear realistic with natural pores and lighting. Eye movements and blinking are consistent with real human behav...
+
+[63] 05__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[64] 05__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[65] 05__outside_talking_pan_laughing.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking in front of a corrugated metal background. Her movements are natural, and her facial expressions (smiling, looking around) appear consistent with real...
+
+[66] 05__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and smooth motion. Her facial expressions, including smiling and head movement, appear organic without any dig...
+
+[67] 05__podium_speech_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and smooth, realistic movements. The subject's facial expressions and gestures appear genuine, with no signs of digital man...
+
+[68] 05__talking_against_wall.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip movements that align with her speech. Lighting is even and realistic, with no artifacts or ...
+
+[69] 05__walk_down_hall_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. The lighting is consistent, and the shadows and reflections on the floor appear natural. The woman's movements are smooth and realisti...
+
+[70] 05__walking_down_street_outside_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking on a sidewalk, and her movements appear natural. The lighting and shadows are consistent with an outdoor urban environment. There are no obvious artif...
+
+[71] 05__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a storefront with the name 'galvanize' visible on the window. The lighting and shadows appear consistent with natural outdoor conditions....
+
+[72] 06__exit_phone_room.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[73] 06__hugging_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. The woman's gestures and the man's reactions appear smooth and coherent, wi...
+
+[74] 06__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with the dialogue. Lighting appears even and realistic, with no artifacts or distortions...
+
+[75] 06__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[76] 06__outside_talking_pan_laughing.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her movements and expressions appear natural, with no obvious artifacts or inconsistencies in skin texture, lighting, or...
+
+[77] 06__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her facial expressions and hand gestures appear natural, with smooth skin texture and consistent lighting. There are no ...
+
+[78] 06__podium_speech_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking and gesturing naturally. Her facial expressions, eye movements, and hand gestures appear consistent with real human behavior. There are no obvious ar...
+
+[79] 06__talking_against_wall.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[80] 06__talking_angry_couch.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural facial expressions, consistent eye movements, and realistic lip synchronization with speech. Skin texture appears authentic without digital artifacts or warpi...
+
+[81] 06__walk_down_hall_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway, and her movements appear natural. The lighting is consistent, and there are no obvious artifacts or inconsistencies in skin texture, e...
+
+[82] 06__walking_and_outside_surprised.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[83] 06__walking_down_indoor_hall_disgust.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[84] 06__walking_down_street_outside_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a city street. The lighting is consistent with natural daylight, and the environment (sidewalk, trees, parked cars, moving truck) appears realist...
+
+[85] 06__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic shadows. Her facial expressions, movements, and interactions with the environment (e.g., stepping out o...
+
+[86] 07__exit_phone_room.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic skin texture. Her movements are smooth, and her facial expressions appear genuine. There are no obv...
+
+[87] 07__hugging_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions. Lip synchronization appears accurate, and there are no obvious artifacts or inconsistenci...
+
+[88] 07__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye blinking. Lip synchronization appears accurate, and there are no obvious artifacts or distortions typical...
+
+[89] 07__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and proper lip synchronization with the audio. Lighting appears even and realistic, with no obvious artifacts or incons...
+
+[90] 07__outside_talking_pan_laughing.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. Ther...
+
+[91] 07__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. Ther...
+
+[92] 07__podium_speech_happy.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking and gesturing naturally. Her facial expressions, eye movements, and hand gestures appear consistent with real human behavior. There are no obvious ar...
+
+[93] 07__secret_conversation.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural facial expressions, consistent lighting, and realistic movements. The skin texture appears authentic, and there are no signs of digital manipulation or artifa...
+
+[94] 07__talking_against_wall.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[95] 07__talking_angry_couch.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. The facial expressions, eye movements, and lip synchronization appear consistent with real human behavior. There ar...
+
+[96] 07__walk_down_hall_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her posture and gait appear consistent with real human behavior. The lighting is even, and there are no...
+
+[97] 07__walking_down_street_outside_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0012 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a city street. The lighting is consistent with natural daylight, and the background elements (trees, buildings, vehicles) appear realistic. There...
+
+[98] 07__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her movements, including walking and facial expressions, appear smooth and consistent wit...
+
+[99] 08__exit_phone_room.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic motion. Skin texture, clothing movement, and background details (e.g., doors, pipes, ceiling light...
+
+[100] 08__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[101] 08__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a person with highly realistic skin texture, natural eye blinking, and smooth lip synchronization. The lighting is consistent, and there are no obvious artifacts or d...
+
+[102] 08__outside_talking_pan_laughing.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth motion. There are no obvious artifacts such as warped edges, unnatural blinking, or lip-sync issue...
+
+[103] 08__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth motion. Eye blinking and facial expressions appear authentic, and lip movements align with speech ...
+
+[104] 08__podium_speech_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a person speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or wa...
+
+[105] 08__talking_against_wall.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that align with speech. Lighting is even and realistic, with no obvious artifacts or di...
+
+[106] 08__walk_down_hall_angry.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man walking down a hallway. His movements are natural, and his facial expressions and body language appear consistent with real human behavior. There are no obvious...
+
+[107] 08__walking_down_street_outside_angry.mp4
+    True: real | Pred: real | Conf(fake): 0.0004 | ✓
+    Output: {
+  "reasoning": "The video shows a man walking down a city sidewalk. His movements appear natural, with no obvious artifacts or inconsistencies in skin texture, lighting, or motion. The background el...
+
+[108] 08__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man walking out of a building with natural lighting and realistic skin texture. His movements, including head turns and facial expressions, appear smooth and consis...
+
+[109] 09__exit_phone_room.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man walking down a hallway with natural lighting and realistic shadows. His facial expressions, eye movements, and body language appear consistent with real human b...
+
+[110] 09__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[111] 09__outside_talking_pan_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a metal shutter. His facial expressions, hand gestures, and lip movements appear natural and consistent with real human behavior. There are...
+
+[112] 09__outside_talking_still_laughing.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a metal shutter. His facial expressions, hand gestures, and lip movements appear natural and consistent with real human behavior. There are...
+
+[113] 09__podium_speech_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or warpi...
+
+[114] 09__talking_against_wall.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or warpi...
+
+[115] 09__talking_angry_couch.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a conversation. The man on the left is speaking, and his facial expressions and mouth movements appear natural and synchronized with his sp...
+
+[116] 09__walk_down_hall_angry.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man walking down a hallway. His movements are natural, and his facial expressions and body language appear consistent with real human behavior. There are no obvious...
+
+[117] 09__walking_down_street_outside_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a man walking down a city sidewalk. The lighting is consistent with an outdoor urban environment, and the background elements (trees, parked cars, buildings) appear n...
+
+[118] 10__exit_phone_room.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The skin texture appears consistent, and there are no obvious artifacts or distortions ty...
+
+[119] 10__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[120] 10__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[121] 10__outside_talking_pan_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person performing boxing movements with natural motion, consistent lighting, and realistic skin texture. There are no obvious artifacts such as warping, unnatural b...
+
+[122] 10__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distort...
+
+[123] 10__podium_speech_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person standing and speaking, with natural hand gestures and facial expressions. The lighting is consistent, and there are no obvious artifacts or inconsistencies i...
+
+[124] 10__talking_against_wall.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization. The lighting is even, and there are no obvious artifacts or inconsistenci...
+
+[125] 10__talking_angry_couch.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. The facial expressions, eye movements, and lip synchronization appear consistent with real human behavior. There ar...
+
+[126] 10__walk_down_hall_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway, and there are no obvious visual anomalies such as skin texture issues, eye blinking problems, or lip synchronization errors. The ligh...
+
+[127] 10__walking_down_street_outside_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0007 | ✗
+    Output: {
+  "reasoning": "The video shows a man walking on a sidewalk, and there is no visible evidence of deepfake manipulation such as unnatural skin texture, eye blinking issues, or lip synchronization pro...
+
+[128] 10__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person exiting a building with natural body movements and realistic facial expressions. The lighting is consistent, shadows are properly cast, and there are no obvi...
+
+[129] 11__exit_phone_room.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man walking down a hallway with natural lighting and realistic shadows. His facial expressions, eye movements, and body language appear consistent with real human b...
+
+[130] 11__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic movements. The man's facial expressions and gestures appear genuine, with no signs of digital manipulation or...
+
+[131] 11__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements. Lip synchronization appears accurate, and there are no obvious artifacts or distortions typica...
+
+[132] 11__outside_talking_pan_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent lighting, and smooth motion. His facial expressions and gestures appear authentic, with no obvious artifacts or inconsiste...
+
+[133] 11__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man standing in front of a metal shutter, wearing a striped shirt and cap. His facial expressions and hand gestures appear natural, with smooth skin texture and con...
+
+[134] 11__podium_speech_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or warpi...
+
+[135] 11__secret_conversation.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[136] 11__talking_against_wall.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or warpi...
+
+[137] 11__talking_angry_couch.mp4
+    True: real | Pred: real | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a conversation. The man on the left is speaking, and his facial expressions, hand gestures, and lip movements appear natural and synchroniz...
+
+[138] 11__walk_down_hall_angry.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man walking down a hallway. His movements appear natural, with no obvious artifacts or inconsistencies in skin texture, lighting, or motion. The background environm...
+
+[139] 11__walking_down_street_outside_angry.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man walking on a city sidewalk. His movements are natural, and his facial expressions and body language appear consistent with real human behavior. There are no obv...
+
+[140] 11__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man exiting a building with natural lighting and realistic shadows. His facial expressions, clothing details, and movement appear consistent with real-world physics...
+
+[141] 12__exit_phone_room.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The subject's movements, including head turns and body posture, appear smooth and consist...
+
+[142] 12__hugging_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye blinking and lip synchronization. There are no obvious artifacts or inconsistencies typical of deepfake v...
+
+[143] 12__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no artifacts or distortions t...
+
+[144] 12__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[145] 12__outside_talking_pan_laughing.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth motion. There are no obvious artifacts such as warped edges, unnatural blinking patterns, or lip-s...
+
+[146] 12__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth, realistic movements. Eye blinking and facial expressions appear genuine, and there are no artifac...
+
+[147] 12__podium_speech_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or wa...
+
+[148] 12__secret_conversation.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows natural facial expressions, consistent lighting, and realistic interactions between the two individuals. There are no obvious artifacts such as skin texture issues, u...
+
+[149] 12__talking_against_wall.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization. Lighting appears even and realistic, with no obvious artifacts or distort...
+
+[150] 12__talking_angry_couch.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[151] 12__walk_down_hall_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. The lighting is consistent, and the environment appears realistic with no obvious artifacts or distortions. The woman's movements are ...
+
+[152] 12__walking_and_outside_surprised.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[153] 12__walking_down_indoor_hall_disgust.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows two individuals in an office setting. The woman on the left has long braids and is wearing glasses, while the man on the right is wearing a denim shirt. Both appear...
+
+[154] 12__walking_down_street_outside_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking on a sidewalk, and her movements appear natural. The lighting and shadows are consistent with an outdoor urban environment. There are no obvious artif...
+
+[155] 12__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her movements, including walking and head turns, appear smooth and consistent with real h...
+
+[156] 13__exit_phone_room.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man walking down a hallway with natural lighting and realistic shadows. His facial expressions, eye movements, and body language appear consistent with real human b...
+
+[157] 13__hugging_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and gestures. The interaction between the two individuals appears genuine, with no obvious...
+
+[158] 13__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate with the spoken words. There are no obvious ...
+
+[159] 13__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with the audio. Lighting appears even and realistic, with no artifacts or distortions ty...
+
+[160] 13__outside_talking_pan_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man standing in front of a corrugated metal background. His movements are natural, and his facial expressions and gestures appear consistent with real human behavio...
+
+[161] 13__outside_talking_still_laughing.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man standing in front of a metal shutter. His movements are natural, and his facial expressions and gestures appear consistent with real human behavior. There are n...
+
+[162] 13__podium_speech_happy.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man standing behind a table, smiling and then leaning forward. His facial expressions and movements appear natural, with no obvious artifacts or inconsistencies in ...
+
+[163] 13__secret_conversation.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. The man on the right exhibits realistic facial expressions, blinking patterns, and lip synchronization with his spe...
+
+[164] 13__talking_against_wall.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or warpi...
+
+[165] 13__talking_angry_couch.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization between the two individuals. Lighting appears even and realistic, with no obvious artifa...
+
+[166] 13__walk_down_hall_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man walking down a hallway, and his movements appear natural. The lighting is consistent, and there are no obvious artifacts or inconsistencies in skin texture, eye...
+
+[167] 13__walking_and_outside_surprised.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic movements. The individuals' facial expressions and body language appear genuine, with no obvious artifacts or...
+
+[168] 13__walking_down_indoor_hall_disgust.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows two individuals in an office setting. The woman on the left has long braids and is wearing glasses, while the man on the right is wearing a denim shirt. Both appear...
+
+[169] 13__walking_down_street_outside_angry.mp4
+    True: real | Pred: fake | Conf(fake): 0.0032 | ✗
+    Output: {
+  "reasoning": "The video shows a man walking on a sidewalk, but there are no clear visual anomalies such as skin texture issues, eye blinking problems, or lip synchronization errors. The lighting a...
+
+[170] 13__walking_outside_cafe_disgusted.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man exiting a building with natural lighting and realistic shadows. His facial expressions, movements, and interactions with the environment (e.g., holding the door...
+
+[171] 14__exit_phone_room.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The subject's movements, facial expressions, and clothing details appear consistent with ...
+
+[172] 14__hugging_happy.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, realistic eye blinking, and smooth lip synchronization between the two individuals. Lighting appears consistent with no obvious artifacts or dis...
+
+[173] 14__kitchen_pan.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[174] 14__kitchen_still.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[175] 14__outside_talking_pan_laughing.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth motion. The scarf and suit appear realistic with no obvious artifacts or distortions. Eye movement...
+
+[176] 01_02__exit_phone_room__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements appear natural, with no obvious artifacts in skin texture, lighting, or motion. The environment (hallway, doors, pipes) ...
+
+[177] 01_02__hugging_happy__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions. The woman's movements and interactions appear smooth and coherent, with no obvious artifa...
+
+[178] 01_02__meeting_serious__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[179] 01_02__outside_talking_still_laughing__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth movements. The facial expressions and gestures appear genuine, with no obvious artifacts or incons...
+
+[180] 01_02__secret_conversation__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. Their facial expressions, hand gestures, and body language appear consistent with real human interaction. There are...
+
+[181] 01_02__talking_against_wall__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[182] 01_02__talking_angry_couch__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows two individuals engaged in a conversation. The person on the left, with short hair and a black top, appears to be speaking naturally, with hand gestures that align ...
+
+[183] 01_02__walk_down_hall_angry__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The subject's movements, facial expressions, and interactions with the environment appear...
+
+[184] 01_02__walking_and_outside_surprised__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two women walking and talking on a city street. Their facial expressions, lip movements, and interactions appear natural and consistent with real-life behavior. There...
+
+[185] 01_02__walking_down_indoor_hall_disgust__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows two women walking down a hallway, with natural lighting and realistic skin textures. Their facial expressions and movements appear consistent with real human behavior...
+
+[186] 01_02__walking_outside_cafe_disgusted__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a street with natural lighting and realistic shadows. Her movements, including head turns and arm swings, appear fluid and consistent with real h...
+
+[187] 01_03__exit_phone_room__480LQD1C.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[188] 01_03__hugging_happy__ISF9SP4G.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. There are no obvious artifacts or inconsistencies in eye blinking, lip sync...
+
+[189] 01_03__kitchen_pan__JZUXXFRB.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[190] 01_03__kitchen_still__JZUXXFRB.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[191] 01_03__meeting_serious__JZUXXFRB.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[192] 01_03__outside_talking_pan_laughing__ISF9SP4G.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip synchronization with her speech. Lighting appears even and realistic, with no artifacts or ...
+
+[193] 01_03__outside_talking_still_laughing__JZUXXFRB.mp4
+    True: fake | Pred: real | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth, realistic movements. There are no obvious artifacts or inconsistencies in facial expressions, eye...
+
+[194] 01_03__podium_speech_happy__480LQD1C.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking at a podium with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital arti...
+
+[195] 01_03__podium_speech_happy__JZUXXFRB.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing behind a podium, speaking and gesturing naturally. Her facial expressions, eye movements, and lip synchronization appear consistent with real human b...
+
+[196] 01_03__secret_conversation__480LQD1C.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. Their facial expressions, hand gestures, and body language appear consistent with real human interaction. There are...
+
+[197] 01_03__talking_against_wall__JZUXXFRB.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[198] 01_03__talking_angry_couch__ISF9SP4G.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a conversation. The woman on the left, with short hair and wearing a black top, appears to be speaking naturally, with her mouth movements ...
+
+[199] 01_03__talking_angry_couch__JZUXXFRB.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a conversation. The woman on the left is speaking and gesturing naturally, with smooth skin texture and realistic eye movements. The woman ...
+
+[200] 01_03__walking_and_outside_surprised__JZUXXFRB.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows two women walking and talking on a city street. The skin textures appear natural, with visible pores and subtle movements that are consistent with real human behavi...
+
+[201] 01_04__exit_phone_room__0XUW13RW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural human movement and consistent lighting. The woman's facial expressions, eye movements, and body language appear authentic without any obvious artifacts or inc...
+
+[202] 01_04__hugging_happy__GBC7ZGDP.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. There are no obvious artifacts or inconsistencies in lip synchronization, e...
+
+[203] 01_04__kitchen_pan__GBC7ZGDP.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[204] 01_04__kitchen_still__GBC7ZGDP.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with the audio. Lighting appears even and realistic, with no artifacts or distortions ty...
+
+[205] 01_04__meeting_serious__0XUW13RW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[206] 01_04__outside_talking_still_laughing__0XUW13RW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth movements. The facial expressions and gestures appear genuine, with no obvious artifacts or incons...
+
+[207] 01_04__podium_speech_happy__0XUW13RW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person standing behind a podium, speaking and gesturing naturally. Skin texture appears realistic with natural lighting and shadows. Eye blinking and facial express...
+
+[208] 01_04__podium_speech_happy__6I623VU9.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person standing behind a podium, speaking and gesturing naturally. Skin texture appears realistic with natural lighting and shadows. Eye blinking and facial express...
+
+[209] 01_04__podium_speech_happy__GBC7ZGDP.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person standing behind a podium, speaking and gesturing naturally. Skin texture appears realistic with natural lighting and shadows. Eye blinking and facial express...
+
+[210] 01_04__talking_angry_couch__0XUW13RW.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a conversation. The person on the left, with short hair and wearing a black sleeveless top, is gesturing with their hands while speaking. T...
+
+[211] 01_04__walk_down_hall_angry__0XUW13RW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The skin texture appears consistent, and there are no obvious artifacts or distortions ty...
+
+[212] 01_04__walk_down_hall_angry__GBC7ZGDP.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The skin texture appears consistent, and there are no obvious artifacts or distortions ty...
+
+[213] 01_04__walking_and_outside_surprised__GBC7ZGDP.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+    "reasoning": "The video shows two individuals walking and talking on a city street. The lighting is natural, and the background elements (cars, buildings, street signs) appear consistent with a ...
+
+[214] 01_04__walking_down_street_outside_angry__0XUW13RW.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a city street. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no o...
+
+[215] 01_04__walking_down_street_outside_angry__GBC7ZGDP.mp4
+    True: fake | Pred: real | Conf(fake): 0.0006 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking on a city sidewalk. Her movements appear natural, with no obvious artifacts or inconsistencies in her gait or facial expressions. The background eleme...
+
+[216] 01_04__walking_outside_cafe_disgusted__0XUW13RW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking on a city sidewalk, with natural lighting and realistic shadows. Her movements are fluid and consistent with real human motion. The background element...
+
+[217] 01_09__exit_phone_room__6TSGVLHA.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The movement is smooth, and the environment (doors, walls, pipes) appears consistent with...
+
+[218] 01_09__hugging_happy__SJZRV69J.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. There are no obvious artifacts or inconsistencies in lip synchronization, e...
+
+[219] 01_09__kitchen_pan__6TSGVLHA.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[220] 01_09__secret_conversation__SJZRV69J.mp4
+    True: fake | Pred: error | Conf(fake): N/A | ✗
+    Output: Error: nframes should in interval [2, 13], but got 16....
+
+[221] 01_09__talking_angry_couch__O8HNNX43.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a conversation. The person on the left, with short hair and wearing a black sleeveless top, is gesturing with their hands while speaking. T...
+
+[222] 01_09__talking_angry_couch__P70H1JB0.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a natural conversation between two individuals. The person on the left exhibits realistic facial expressions, hand gestures, and lip movements that align with speech....
+
+[223] 01_09__walk_down_hall_angry__P70H1JB0.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The skin texture appears consistent, and there are no obvious artifacts or distortions ty...
+
+[224] 01_11__exit_phone_room__4OJNJLOO.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[225] 01_11__exit_phone_room__9229VVZ3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The movement is smooth, and the environment (doors, walls, pipes) appears consistent with...
+
+[226] 01_11__hugging_happy__4OJNJLOO.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye blinking and lip synchronization. There are no obvious artifacts or inconsistencies that would suggest ma...
+
+[227] 01_11__hugging_happy__5OVT6C66.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye blinking and lip synchronization. There are no obvious artifacts or inconsistencies typical of deepfake v...
+
+[228] 01_11__hugging_happy__EKE2KNRE.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye blinking and lip synchronization. There are no obvious artifacts or inconsistencies typical of deepfake v...
+
+[229] 01_11__hugging_happy__P06JKA75.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye blinking and lip synchronization. There are no obvious artifacts or inconsistencies typical of deepfake v...
+
+[230] 01_11__kitchen_pan__WIZ7GKOD.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[231] 01_11__kitchen_still__5OVT6C66.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[232] 01_11__meeting_serious__18HYCC8C.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[233] 01_11__meeting_serious__9OM3VE0Y.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[234] 01_11__meeting_serious__FAFWDR4W.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[235] 01_11__meeting_serious__FCNL2OVP.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[236] 01_11__meeting_serious__WIZ7GKOD.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[237] 01_11__outside_talking_pan_laughing__9OM3VE0Y.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth motion. The facial expressions and gestures appear authentic, with no obvious artifacts or inconsi...
+
+[238] 01_11__outside_talking_pan_laughing__LL4RUKZA.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth motion. The facial expressions and gestures appear authentic, with no obvious artifacts or inconsi...
+
+[239] 01_11__outside_talking_pan_laughing__UQ0BOBNO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth motion. The facial expressions and gestures appear authentic, with no obvious artifacts or inconsi...
+
+[240] 01_11__outside_talking_pan_laughing__WIZ7GKOD.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth motion. The facial expressions and hand gestures appear coherent and unforced. There are no obviou...
+
+[241] 01_11__outside_talking_still_laughing__4OJNJLOO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth movements. The facial expressions and gestures appear genuine, with no obvious artifacts or incons...
+
+[242] 01_11__outside_talking_still_laughing__9229VVZ3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth movements. The facial expressions and gestures appear authentic, with no obvious artifacts or inco...
+
+[243] 01_11__podium_speech_happy__WIZ7GKOD.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking at a podium with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital arti...
+
+[244] 01_11__secret_conversation__4OJNJLOO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. Their facial expressions, hand gestures, and body language appear consistent with real human interaction. There are...
+
+[245] 01_11__secret_conversation__WIZ7GKOD.mp4
+    True: fake | Pred: error | Conf(fake): N/A | ✗
+    Output: Error: nframes should in interval [2, 12], but got 16....
+
+[246] 01_11__talking_against_wall__4OJNJLOO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[247] 01_11__talking_against_wall__9229VVZ3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person speaking with natural facial expressions, consistent blinking, and lip movements that align with speech. Skin texture appears realistic without digital artif...
+
+[248] 01_11__talking_against_wall__P06JKA75.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is even and realistic, with no obvious a...
+
+[249] 01_11__talking_against_wall__UQ0BOBNO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[250] 01_11__talking_against_wall__WIZ7GKOD.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[251] 01_11__talking_angry_couch__FAFWDR4W.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with short hair and a black sleeveless top engaged in conversation. The skin texture appears natural, with no obvious artifacts or inconsistencies. Eye blink...
+
+[252] 01_11__walking_and_outside_surprised__18HYCC8C.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals walking and interacting naturally on a city street. Their facial expressions, eye movements, and lip synchronization appear consistent with real human...
+
+[253] 01_11__walking_outside_cafe_disgusted__FAFWDR4W.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking out of a building, and the scene transitions to a man walking towards the camera. The lighting and shadows appear consistent with natural outdoor cond...
+
+[254] 01_12__kitchen_pan__TNI7KUZ6.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[255] 01_12__outside_talking_pan_laughing__TNI7KUZ6.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or dis...
+
+[256] 01_12__outside_talking_still_laughing__TNI7KUZ6.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no obvious artifact...
+
+[257] 01_14__hugging_happy__0S0NS5C6.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural facial expressions, consistent lighting, and realistic interactions between the two individuals. There are no obvious artifacts such as skin texture inconsist...
+
+[258] 01_14__kitchen_still__01YF7VQM.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[259] 01_14__outside_talking_still_laughing__01YF7VQM.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no obvious artifact...
+
+[260] 01_14__walking_and_outside_surprised__01YF7VQM.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows two individuals walking and interacting naturally. Their facial expressions, eye movements, and lip synchronization appear consistent with real human behavior. Ther...
+
+[261] 01_14__walking_outside_cafe_disgusted__01YF7VQM.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a street with natural movements and realistic lighting. There are no obvious visual anomalies such as skin texture issues, unnatural blinking, o...
+
+[262] 01_15__exit_phone_room__02HILKYO.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[263] 01_15__hugging_happy__02HILKYO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate with speech, and there are no obvious artifa...
+
+[264] 01_15__kitchen_pan__02HILKYO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[265] 01_15__kitchen_still__02HILKYO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with the audio. Lighting appears even and realistic, with no obvious artifacts or incons...
+
+[266] 01_15__meeting_serious__02HILKYO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[267] 01_15__outside_talking_pan_laughing__02HILKYO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. There are no signs of digital manipulation, such as warping, unnatural blen...
+
+[268] 01_15__outside_talking_still_laughing__02HILKYO.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her facial expressions and body language appear natural, with smooth transitions between frames. The lighting is consist...
+
+[269] 01_15__podium_speech_happy__02HILKYO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing behind a podium, speaking and gesturing naturally. Her facial expressions, eye movements, and lip synchronization appear consistent with real human b...
+
+[270] 01_15__walk_down_hall_angry__02HILKYO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The subject's movements, facial expressions, and interactions with the environment appear...
+
+[271] 01_15__walking_and_outside_surprised__02HILKYO.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+    "reasoning": "The video shows two women walking and talking on a city street. The lighting is natural, and the background elements (buildings, cars, street signs) appear consistent with a real-w...
+
+[272] 01_15__walking_down_street_outside_angry__02HILKYO.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a city street. Her movements appear natural, and her facial expressions and body language are consistent with real human behavior. There are no o...
+
+[273] 01_20__hugging_happy__6UBMLXK3.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. There are no obvious artifacts or inconsistencies in lip synchronization, e...
+
+[274] 01_20__hugging_happy__FW94AIMJ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural facial expressions, consistent lighting, and realistic skin texture. The woman's movements and interactions with the other person appear smooth and unforced, ...
+
+[275] 01_20__kitchen_pan__6UBMLXK3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[276] 01_20__kitchen_still__D8GWGO2A.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with the audio. Lighting appears even and realistic, with no obvious artifacts or incons...
+
+[277] 01_20__kitchen_still__FW94AIMJ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with the audio. Lighting appears even and realistic, with no artifacts or distortions ty...
+
+[278] 01_20__meeting_serious__6UBMLXK3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[279] 01_20__meeting_serious__D8GWGO2A.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[280] 01_20__meeting_serious__FW94AIMJ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows four women engaged in a natural conversation around a conference table. Their facial expressions, hand gestures, and body language appear consistent and realistic. Th...
+
+[281] 01_20__outside_talking_pan_laughing__6UBMLXK3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth motion. The facial expressions and hand gestures appear coherent and aligned with typical human be...
+
+[282] 01_20__outside_talking_pan_laughing__OTGHOG4Z.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and smooth motion without any artifacts or inconsistencies typically associated with deepfakes. The subject's expressions a...
+
+[283] 01_20__outside_talking_still_laughing__6UBMLXK3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth movements. The facial expressions and gestures appear genuine, with no obvious artifacts or incons...
+
+[284] 01_20__outside_talking_still_laughing__FW94AIMJ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth, realistic movements. The facial expressions and gestures appear genuine, with no signs of digital...
+
+[285] 01_20__outside_talking_still_laughing__OTGHOG4Z.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and smooth movements. The facial expressions and gestures appear genuine, with no obvious artifacts or incons...
+
+[286] 01_20__secret_conversation__6UBMLXK3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. Their facial expressions, hand gestures, and body language appear consistent with real human interaction. There are...
+
+[287] 01_20__secret_conversation__FW94AIMJ.mp4
+    True: fake | Pred: error | Conf(fake): N/A | ✗
+    Output: Error: nframes should in interval [2, 13], but got 16....
+
+[288] 01_20__talking_angry_couch__6UBMLXK3.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+    "reasoning": "The video shows two individuals engaged in a conversation. The person on the left, with short hair and wearing a black sleeveless top, is speaking and gesturing with their hands. T...
+
+[289] 01_20__talking_angry_couch__FW94AIMJ.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a conversation. The person on the left, with short hair and wearing a black sleeveless top, is gesturing with their hands while speaking. T...
+
+[290] 01_20__walk_down_hall_angry__FW94AIMJ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The skin texture appears consistent, and there are no obvious artifacts or distortions ty...
+
+[291] 01_20__walking_and_outside_surprised__6UBMLXK3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals walking and talking on a city street. Their facial expressions, eye movements, and lip synchronization appear natural and consistent with real human b...
+
+[292] 01_20__walking_and_outside_surprised__OTGHOG4Z.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+    "reasoning": "The video shows two women walking and talking on a city street. The lighting is natural, and the background elements (cars, buildings, street signs) appear consistent with real-wor...
+
+[293] 01_21__kitchen_pan__03X7CELV.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[294] 01_21__outside_talking_pan_laughing__03X7CELV.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or dis...
+
+[295] 01_21__secret_conversation__03X7CELV.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. Their facial expressions, gestures, and body language appear consistent with real human interaction. There are no o...
+
+[296] 01_21__talking_angry_couch__03X7CELV.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a conversation. The person on the left, wearing a black sleeveless top, appears to be speaking and gesturing with their hands. The person o...
+
+[297] 01_21__walk_down_hall_angry__03X7CELV.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The subject's movements, including head turns and body posture, appear smooth and consist...
+
+[298] 01_26__exit_phone_room__BTVMWLG6.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements appear natural, with no obvious artifacts or inconsistencies in her gait or facial expressions. The lighting and shadows...
+
+[299] 01_26__meeting_serious__ZMEJ535O.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[300] 01_26__outside_talking_pan_laughing__ZMEJ535O.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. There are no signs of digital manipulation, such as unnatural blending, inc...
+
+[301] 01_26__walking_outside_cafe_disgusted__BTVMWLG6.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a person walking out of a building with natural movements and realistic lighting. There are no obvious artifacts such as skin texture issues, unnatural blinking, or l...
+
+[302] 01_27__hugging_happy__ZYCZ30C0.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. There are no obvious artifacts or inconsistencies in lip synchronization, e...
+
+[303] 01_27__meeting_serious__ZYCZ30C0.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women sitting around a table in what appears to be a professional setting. The lighting is consistent, and the skin textures look natural without any obvious a...
+
+[304] 01_27__outside_talking_pan_laughing__S2YCUY48.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a metal shutter. Her facial expressions, eye movements, and lip synchronization appear natural. There are no obvious artifacts such as sk...
+
+[305] 01_27__outside_talking_still_laughing__S2YCUY48.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her movements are natural, and her facial expressions, including smiling and gesturing, appear consistent with real huma...
+
+[306] 01_27__outside_talking_still_laughing__ZYCZ30C0.mp4
+    True: fake | Pred: real | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a metal shutter. Her facial expressions, eye movements, and lip synchronization appear natural. There are no obvious artifacts such as sk...
+
+[307] 01_27__talking_against_wall__ZYCZ30C0.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[308] 01_27__talking_angry_couch__ZYCZ30C0.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a conversation. The woman on the left is speaking and gesturing naturally, with smooth skin texture and realistic facial expressions. Her e...
+
+[309] 01_27__walking_outside_cafe_disgusted__ZYCZ30C0.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a street with natural lighting and realistic movements. There are no obvious visual anomalies such as skin texture issues, unnatural eye blinking...
+
+[310] 02_01__exit_phone_room__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[311] 02_01__hugging_happy__YVGY8LOK.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. There are no obvious artifacts or inconsistencies in lip synchronization, e...
+
+[312] 02_01__meeting_serious__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women engaged in a discussion around a conference table. The lighting is consistent, and the skin textures appear natural without any obvious digital artifacts...
+
+[313] 02_01__outside_talking_still_laughing__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter, gesturing with her hands. Her facial expressions and movements appear natural, with no obvious signs of deepfake manipul...
+
+[314] 02_01__secret_conversation__YVGY8LOK.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two women engaged in a natural conversation. Their facial expressions, body language, and lip movements appear consistent with real human interaction. There are no ob...
+
+[315] 02_01__talking_against_wall__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[316] 02_01__talking_angry_couch__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural facial expressions, consistent lighting, and realistic skin texture. The woman's movements and interactions appear smooth and coherent, with no obvious artifa...
+
+[317] 02_01__walk_down_hall_angry__YVGY8LOK.mp4
+    True: fake | Pred: real | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[318] 02_01__walking_and_outside_surprised__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows two women walking and interacting naturally on a city street. Their facial expressions, body language, and movements appear consistent with real human behavior. There...
+
+[319] 02_01__walking_down_indoor_hall_disgust__YVGY8LOK.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows two women walking and talking in a hallway. Their facial expressions, lip movements, and body language appear natural and consistent with real human behavior. There a...
+
+[320] 02_01__walking_outside_cafe_disgusted__YVGY8LOK.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her facial expressions, including furrowed brows and a serious demeanor, appear consisten...
+
+[321] 02_03__kitchen_still__ZESUJMM7.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[322] 02_03__podium_speech_happy__QH3Y0IG0.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a classroom or presentation setting. Her facial expressions, hand gestures, and lip movements are natural and consistent with r...
+
+[323] 02_03__walking_and_outside_surprised__GYX5OFTD.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two women walking and talking on a city street. Their facial expressions, eye movements, and lip synchronization appear natural. There are no obvious artifacts such a...
+
+[324] 02_03__walking_down_street_outside_angry__QH3Y0IG0.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0004 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking on a city sidewalk. Her movements appear natural, with no obvious artifacts or inconsistencies in her gait or facial expressions. The lighting and sha...
+
+[325] 02_03__walking_outside_cafe_disgusted__GYX5OFTD.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her movements, including walking and facial expressions, appear smooth and consistent wit...
+
+[326] 02_03__walking_outside_cafe_disgusted__QH3Y0IG0.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her movements, including walking and facial expressions, appear smooth and consistent wit...
+
+[327] 02_04__exit_phone_room__SUIZOXAJ.mp4
+    True: fake | Pred: real | Conf(fake): 0.0004 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[328] 02_04__hugging_happy__SUIZOXAJ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic movements. The subjects' interactions, including facial expressions and body language, appear genuine without...
+
+[329] 02_04__outside_talking_pan_laughing__8CH7R4LW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a corrugated metal background. Her movements are natural, and her facial expressions and gestures appear consistent with real human behav...
+
+[330] 02_04__outside_talking_still_laughing__8CH7R4LW.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her facial expressions and body language appear natural, with smooth transitions and consistent lighting. There are no o...
+
+[331] 02_04__podium_speech_happy__8CH7R4LW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a plain background. Her facial expressions, hand gestures, and lip movements appear natural and consistent with real human behavior. Ther...
+
+[332] 02_04__secret_conversation__8CH7R4LW.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two women engaged in a natural conversation. Their facial expressions, body language, and lip movements appear consistent with real human interaction. There are no ob...
+
+[333] 02_04__walk_down_hall_angry__8CH7R4LW.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[334] 02_04__walk_down_hall_angry__SUIZOXAJ.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway, and her movements and expressions appear natural. The lighting is consistent, and there are no obvious artifacts or inconsistencies in...
+
+[335] 02_04__walking_and_outside_surprised__SUIZOXAJ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two women walking and interacting naturally on a city street. Their facial expressions, body language, and movements appear consistent with real human behavior. There...
+
+[336] 02_06__exit_phone_room__3J3BHSHI.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[337] 02_06__exit_phone_room__HZAXM70B.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[338] 02_06__kitchen_pan__0M6JNS5D.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no artifacts or distortions t...
+
+[339] 02_06__kitchen_pan__3J3BHSHI.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[340] 02_06__kitchen_pan__O9WOC1KJ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[341] 02_06__kitchen_still__HZAXM70B.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[342] 02_06__meeting_serious__0M6JNS5D.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows four women engaged in a natural conversation around a conference table. Their facial expressions, hand gestures, and body language appear consistent with real human i...
+
+[343] 02_06__outside_talking_pan_laughing__N8OSN8P6.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her movements and gestures appear natural, with no obvious artifacts or inconsistencies in skin texture, lighting, or li...
+
+[344] 02_06__podium_speech_happy__N8OSN8P6.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a classroom or presentation setting. Her facial expressions, hand gestures, and lip movements are natural and consistent with r...
+
+[345] 02_06__podium_speech_happy__SU4OQCS9.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a plain background. Her facial expressions, hand gestures, and lip movements appear natural and consistent with real human behavior. Ther...
+
+[346] 02_06__secret_conversation__O9WOC1KJ.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two women engaged in a natural conversation. Their facial expressions, body language, and lip movements appear consistent with real human interaction. There are no ob...
+
+[347] 02_06__talking_angry_couch__GH8TGTBS.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural facial expressions, smooth skin texture, and consistent lighting. The subject's movements and interactions appear genuine, with no obvious artifacts or incons...
+
+[348] 02_06__talking_angry_couch__J1W9R0NG.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural facial expressions, smooth skin texture, and consistent lighting. The eye movements and blinking appear realistic, and there are no obvious artifacts or incon...
+
+[349] 02_06__talking_angry_couch__MKZTXQ2T.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural facial expressions, smooth skin texture, and consistent lighting. The woman's mouth movements align with her speech, and there are no signs of digital manipul...
+
+[350] 02_06__walk_down_hall_angry__0M6JNS5D.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway, and her movements and expressions appear natural. The lighting is consistent, and there are no obvious artifacts or inconsistencies in...
+
+[351] 02_06__walk_down_hall_angry__MKZTXQ2T.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[352] 02_06__walking_and_outside_surprised__N8OSN8P6.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows two women walking and talking on a city street. Their facial expressions, eye movements, and lip synchronization appear natural and consistent with real human behavio...
+
+[353] 02_06__walking_and_outside_surprised__O9WOC1KJ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two women walking and interacting naturally on a city street. Their facial expressions, body language, and movements appear consistent with real human behavior. There...
+
+[354] 02_06__walking_down_indoor_hall_disgust__GH8TGTBS.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two women walking down a hallway, engaged in conversation. Their facial expressions, lip movements, and body language appear natural and consistent with real human in...
+
+[355] 02_06__walking_down_indoor_hall_disgust__HZAXM70B.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+    "reasoning": "The video shows two women walking down a hallway. The woman on the left has short hair and is wearing a black top, while the woman on the right has long hair and is wearing a light...
+
+[356] 02_06__walking_down_indoor_hall_disgust__SU4OQCS9.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows two women walking and talking in an office hallway. Their facial expressions, lip movements, and body language appear natural and consistent with real human behavior....
+
+[357] 02_06__walking_down_indoor_hall_disgust__U6MDWIHG.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows two women walking and talking in an office hallway. Their facial expressions, lip movements, and body language appear natural and consistent with real human behavior....
+
+[358] 02_06__walking_down_street_outside_angry__MKZTXQ2T.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0004 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking on a sidewalk. Her movements appear natural, with no obvious artifacts or inconsistencies in her gait or facial expressions. The lighting and shadows ...
+
+[359] 02_06__walking_outside_cafe_disgusted__37DH75GQ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her facial expressions and movements appear consistent with real human behavior, and ther...
+
+[360] 02_06__walking_outside_cafe_disgusted__GH8TGTBS.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her facial expressions, including furrowed brows and a serious demeanor, appear consisten...
+
+[361] 02_07__exit_phone_room__1JCLEEBQ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her movements, facial expressions, and interactions with the environment appear consistent...
+
+[362] 02_07__exit_phone_room__9NVRE2KQ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her movements, facial expressions, and interactions with the environment appear consistent...
+
+[363] 02_07__hugging_happy__1JCLEEBQ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, realistic eye blinking, and smooth lip synchronization with the audio. Lighting and shadows are consistent, and there are no artifacts or distor...
+
+[364] 02_07__hugging_happy__O4SXNLRL.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. There are no obvious artifacts or inconsistencies in lip synchronization, e...
+
+[365] 02_07__kitchen_pan__34PVT42V.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[366] 02_07__kitchen_pan__O4SXNLRL.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no artifacts or distortions t...
+
+[367] 02_07__kitchen_still__1ZE4HC06.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[368] 02_07__kitchen_still__TBLYQBIY.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[369] 02_07__meeting_serious__1H07DFQJ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women engaged in a meeting. The woman in the center is speaking, and her mouth movements appear to be synchronized with her speech. The other women are listeni...
+
+[370] 02_07__meeting_serious__1JCLEEBQ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women in a meeting room engaged in a discussion. The lighting is consistent, and the skin textures appear natural without any obvious artifacts or inconsistenc...
+
+[371] 02_07__meeting_serious__O4SXNLRL.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows four women engaged in a natural conversation around a conference table. Their facial expressions, hand gestures, and body language appear consistent with real human i...
+
+[372] 02_07__outside_talking_pan_laughing__34PVT42V.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her movements and expressions appear natural, with no obvious artifacts or inconsistencies in skin texture, lighting, or...
+
+[373] 02_07__outside_talking_pan_laughing__O4SXNLRL.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman laughing and gesturing naturally. Her facial expressions, including eye blinking and mouth movements, appear consistent with real human behavior. The lighting...
+
+[374] 02_07__podium_speech_happy__0IYV5DQ5.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a classroom or presentation setting. Her facial expressions, hand gestures, and lip movements are natural and consistent with r...
+
+[375] 02_07__podium_speech_happy__1KPVZAAP.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a classroom or presentation setting. Her facial expressions, hand gestures, and lip movements are natural and consistent with r...
+
+[376] 02_07__podium_speech_happy__UH60ROEK.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing behind a podium, speaking and gesturing naturally. Her facial expressions, eye movements, and hand gestures appear consistent with real human behavio...
+
+[377] 02_07__secret_conversation__0IYV5DQ5.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two women engaged in a natural conversation. Their facial expressions, body language, and lip movements appear consistent with real human interaction. There are no ob...
+
+[378] 02_07__secret_conversation__1JCLEEBQ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two women engaged in a natural conversation. Their facial expressions, body language, and lip movements appear consistent with real human interaction. There are no ob...
+
+[379] 02_07__secret_conversation__1VMZUH1W.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two women engaged in a natural conversation. Their facial expressions, body language, and interactions appear consistent with real human behavior. There are no obviou...
+
+[380] 02_07__talking_against_wall__1ZE4HC06.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[381] 02_07__talking_against_wall__O4SXNLRL.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[382] 02_07__talking_angry_couch__1VMZUH1W.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural facial expressions, smooth skin texture, and consistent lighting. The woman's mouth movements align with her speech, and there are no signs of digital manipul...
+
+[383] 02_07__walk_down_hall_angry__1JCLEEBQ.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[384] 02_07__walk_down_hall_angry__O4SXNLRL.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway, and her movements appear natural. The lighting is consistent, and there are no obvious artifacts or inconsistencies in skin texture, e...
+
+[385] 02_07__walk_down_hall_angry__U7DEOZNV.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her movements, facial expressions, and interactions with the environment (e.g., passing an...
+
+[386] 02_07__walking_and_outside_surprised__1VMZUH1W.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+    "reasoning": "The video shows two women walking and talking on a city street. Their facial expressions, body language, and interactions appear natural and consistent with real-life behavior. The...
+
+[387] 02_07__walking_and_outside_surprised__UH60ROEK.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+    "reasoning": "The video shows two women walking and talking on a city street. Their facial expressions, body language, and interactions appear natural and consistent with real-life behavior. The...
+
+[388] 02_07__walking_down_street_outside_angry__O4SXNLRL.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking on a sidewalk. Her movements appear natural, and there are no obvious visual anomalies such as skin texture issues, eye blinking problems, or lip sync...
+
+[389] 02_07__walking_outside_cafe_disgusted__1H07DFQJ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking out of a building with natural lighting and realistic skin texture. Her facial expressions and movements appear consistent with real human behavior, a...
+
+[390] 02_09__exit_phone_room__6KUOFMZW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The individual's movements, facial expressions, and interactions with the environment app...
+
+[391] 02_09__exit_phone_room__HIH8YA82.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking down a hallway with natural lighting and realistic shadows. The subject's movements, facial expressions, and interactions with the environment appear...
+
+[392] 02_09__hugging_happy__9TDCEK1Q.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic movements. The subjects' interactions, including facial expressions and body language, appear genuine without...
+
+[393] 02_09__hugging_happy__HIH8YA82.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic movements. The subjects' interactions, including facial expressions and body language, appear genuine without...
+
+[394] 02_09__kitchen_pan__6KUOFMZW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no artifacts or distortions t...
+
+[395] 02_09__kitchen_pan__9TDCEK1Q.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no artifacts or distortions t...
+
+[396] 02_09__kitchen_pan__HIH8YA82.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[397] 02_09__kitchen_still__6KUOFMZW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with the audio. Lighting appears even and realistic, with no obvious artifacts or incons...
+
+[398] 02_09__meeting_serious__6KUOFMZW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows four individuals engaged in a discussion around a conference table. The lighting is consistent, and the skin textures appear natural without any obvious digital art...
+
+[399] 02_09__meeting_serious__9TDCEK1Q.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows four individuals engaged in a discussion around a conference table. The lighting is consistent, and the skin textures appear natural without any obvious digital art...
+
+[400] 02_09__outside_talking_pan_laughing__6KUOFMZW.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her movements are natural, and her facial expressions and gestures appear consistent with real human behavior. There are...
+
+[401] 02_09__outside_talking_pan_laughing__HIH8YA82.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her movements and expressions appear natural, with no obvious artifacts such as skin texture issues, eye blinking anomal...
+
+[402] 02_09__outside_talking_still_laughing__9TDCEK1Q.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter, gesturing and speaking. Her facial expressions, eye movements, and lip synchronization appear natural and consistent wit...
+
+[403] 02_09__podium_speech_happy__9TDCEK1Q.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person standing behind a podium, speaking and gesturing naturally. The skin texture appears realistic with natural lighting and shadows. Eye blinking and facial exp...
+
+[404] 02_09__podium_speech_happy__HIH8YA82.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person standing behind a podium, speaking and gesturing naturally. The skin texture appears realistic with natural lighting and shadows. Eye blinking and facial exp...
+
+[405] 02_09__secret_conversation__6KUOFMZW.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. Their facial expressions, body language, and gestures appear consistent with real human interaction. There are no o...
+
+[406] 02_09__talking_angry_couch__6KUOFMZW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural facial expressions, smooth skin texture, and consistent lighting. The subject's movements and interactions appear genuine, with no obvious artifacts or incons...
+
+[407] 02_09__walk_down_hall_angry__6KUOFMZW.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[408] 02_09__walk_down_hall_angry__9TDCEK1Q.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway, and her movement appears natural. The lighting is consistent, and there are no obvious artifacts or distortions in her skin texture, c...
+
+[409] 02_09__walking_down_street_outside_angry__6KUOFMZW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0006 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking on a sidewalk with natural lighting and realistic environmental details. The individual's movements, clothing, and surroundings appear consistent wit...
+
+[410] 02_09__walking_down_street_outside_angry__9TDCEK1Q.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0006 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking on a sidewalk with natural lighting and realistic environmental details. The subject's movements, clothing, and surroundings appear consistent with r...
+
+[411] 02_09__walking_down_street_outside_angry__HIH8YA82.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0005 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking on a sidewalk with natural lighting and realistic environmental details. The subject's movements, clothing, and surroundings appear consistent with r...
+
+[412] 02_11__meeting_serious__NZJ1YEWE.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women engaged in a discussion around a conference table. The lighting is consistent, and the skin textures appear natural without any obvious artifacts or inco...
+
+[413] 02_12__hugging_happy__9D2ZHEKW.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. There are no obvious artifacts or inconsistencies in lip synchronization, e...
+
+[414] 02_12__outside_talking_pan_laughing__9D2ZHEKW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her facial expressions, hand gestures, and body movements appear natural and consistent with real human behavior. There ...
+
+[415] 02_12__podium_speech_happy__9D2ZHEKW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a plain background. Her facial expressions, hand gestures, and lip movements appear natural and consistent with real human behavior. Ther...
+
+[416] 02_12__walking_and_outside_surprised__9D2ZHEKW.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+    "reasoning": "The video shows two women walking and talking on a city street. Their facial expressions, eye movements, and lip synchronization appear natural and consistent with real human behav...
+
+[417] 02_13__exit_phone_room__CP5HFV3K.mp4
+    True: fake | Pred: real | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[418] 02_13__exit_phone_room__PLNVLO74.mp4
+    True: fake | Pred: real | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[419] 02_13__hugging_happy__PLNVLO74.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, realistic eye blinking, and smooth lip synchronization with the audio. Lighting and shadows are consistent with a real-world environment. No obv...
+
+[420] 02_13__kitchen_pan__0RKOCC6A.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no artifacts or distortions t...
+
+[421] 02_13__kitchen_pan__2YSYT2N3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no artifacts or distortions t...
+
+[422] 02_13__kitchen_pan__CP5HFV3K.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[423] 02_13__kitchen_still__2YSYT2N3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with the audio. Lighting appears even and realistic, with no obvious artifacts or incons...
+
+[424] 02_13__meeting_serious__CP5HFV3K.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women in a meeting room engaged in a discussion. The woman in the center, wearing a light blue shirt, appears to be speaking animatedly, with her mouth open an...
+
+[425] 02_13__outside_talking_pan_laughing__0RKOCC6A.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman laughing naturally with smooth skin texture and realistic facial expressions. Her movements are fluid, and the lighting appears consistent with an outdoor urb...
+
+[426] 02_13__outside_talking_pan_laughing__2YSYT2N3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a woman dancing in front of a metal shutter. Her movements are fluid and natural, with no obvious artifacts or inconsistencies in skin texture, lighting, or motion. T...
+
+[427] 02_13__outside_talking_still_laughing__2YSYT2N3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter, gesturing with her hands. Her facial expressions and movements appear natural, with no obvious signs of deepfake manipul...
+
+[428] 02_13__outside_talking_still_laughing__CP5HFV3K.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her facial expressions and hand gestures appear natural, with smooth skin texture and consistent lighting. There are no ...
+
+[429] 02_13__podium_speech_happy__2YSYT2N3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a plain background. Her facial expressions, hand gestures, and lip movements appear natural and consistent with real human behavior. Ther...
+
+[430] 02_13__secret_conversation__CP5HFV3K.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. Their facial expressions, eye movements, and hand gestures appear consistent with real human behavior. There are no...
+
+[431] 02_13__secret_conversation__PLNVLO74.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two women engaged in a natural conversation. Their facial expressions, body language, and lip movements appear consistent with real human interaction. There are no ob...
+
+[432] 02_13__talking_angry_couch__AROBAY8R.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a woman sitting on a couch, engaged in conversation with another person. Her facial expressions and body language appear natural, with smooth transitions between fram...
+
+[433] 02_13__talking_angry_couch__CP5HFV3K.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural facial expressions, smooth skin texture, and consistent lighting. The subject's movements and interactions appear genuine, with no obvious artifacts or incons...
+
+[434] 02_13__walking_and_outside_surprised__CP5HFV3K.mp4
+    True: fake | Pred: real | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows two women walking and talking on a city street. Their facial expressions, eye movements, and lip synchronization appear natural. There are no obvious artifacts such a...
+
+[435] 02_13__walking_down_indoor_hall_disgust__CP5HFV3K.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals walking down a hallway. The person on the right appears to have an unnatural facial structure and skin texture, with exaggerated features that do not ...
+
+[436] 02_13__walking_down_street_outside_angry__2YSYT2N3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows a person walking on a sidewalk. The lighting and shadows appear consistent with natural outdoor conditions. The person's movements are smooth and natural, with no o...
+
+[437] 02_13__walking_outside_cafe_disgusted__AROBAY8R.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person exiting a building with natural lighting and realistic shadows. The facial expressions, head movements, and clothing details appear consistent with real-worl...
+
+[438] 02_13__walking_outside_cafe_disgusted__CP5HFV3K.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person exiting a building with natural movements and expressions. The lighting is consistent, and there are no obvious artifacts or inconsistencies in skin texture,...
+
+[439] 02_14__exit_phone_room__3IUBEKCT.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[440] 02_14__kitchen_pan__3IUBEKCT.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no artifacts or distortions t...
+
+[441] 02_14__meeting_serious__3IUBEKCT.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women engaged in a discussion around a conference table. The lighting is consistent, and the skin textures appear natural without any obvious artifacts or inco...
+
+[442] 02_14__outside_talking_pan_laughing__3IUBEKCT.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and smooth lip synchronization with her speech. Lighting appears consistent, and there are no obvious artif...
+
+[443] 02_14__podium_speech_happy__3IUBEKCT.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a classroom or presentation setting. Her facial expressions, hand gestures, and lip movements are natural and consistent with r...
+
+[444] 02_14__secret_conversation__3IUBEKCT.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows two individuals engaged in a natural conversation. Their facial expressions, body language, and interactions appear consistent with real human behavior. There are no ...
+
+[445] 02_14__walking_and_outside_surprised__3IUBEKCT.mp4
+    True: fake | Pred: real | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows two women walking and talking on a city street. Their facial expressions, eye movements, and lip synchronization appear natural. There are no obvious artifacts such a...
+
+[446] 02_14__walking_outside_cafe_disgusted__3IUBEKCT.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her movements, including walking and facial expressions, appear smooth and consistent wit...
+
+[447] 02_15__exit_phone_room__HTG660F8.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[448] 02_15__exit_phone_room__I8G2LWD1.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[449] 02_15__exit_phone_room__MCRFMYAE.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0004 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[450] 02_15__exit_phone_room__MZWH8ATN.mp4
+    True: fake | Pred: real | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[451] 02_15__hugging_happy__HTG660F8.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. There are no obvious artifacts or inconsistencies in lip synchronization, e...
+
+[452] 02_15__hugging_happy__MZWH8ATN.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic movements. The woman's facial expressions and the man's actions appear genuine, with no signs of digital mani...
+
+[453] 02_15__hugging_happy__XNJIS4S3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic facial expressions and movements. The interaction between the two individuals appears genuine, with no signs ...
+
+[454] 02_15__kitchen_pan__SB6PMCO0.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+
+[455] 02_15__kitchen_still__HTG660F8.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with the audio. Lighting appears even and realistic, with no obvious artifacts or incons...
+
+[456] 02_15__kitchen_still__I8G2LWD1.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[457] 02_15__kitchen_still__XNJIS4S3.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with the audio. Lighting appears even and realistic, with no artifacts or inconsistencie...
+
+[458] 02_15__meeting_serious__HTG660F8.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women engaged in a discussion around a conference table. The lighting is consistent, and the skin textures appear natural without any obvious artifacts or inco...
+
+[459] 02_15__meeting_serious__MZWH8ATN.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women engaged in a discussion around a conference table. The lighting is consistent, and the skin textures appear natural without any obvious artifacts or inco...
+
+[460] 02_15__meeting_serious__N864L40U.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women engaged in a discussion around a conference table. The lighting is consistent, and the skin textures appear natural without any obvious artifacts or inco...
+
+[461] 02_15__meeting_serious__TSRK8QS4.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women engaged in a discussion around a conference table. The lighting is consistent, and the skin textures appear natural without any obvious artifacts or inco...
+
+[462] 02_15__outside_talking_pan_laughing__I8G2LWD1.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and smooth lip synchronization with her speech. Lighting appears consistent, and there are no obvious artif...
+
+[463] 02_15__outside_talking_pan_laughing__SB6PMCO0.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her movements and gestures appear natural, with no obvious artifacts or inconsistencies in skin texture, lighting, or li...
+
+[464] 02_15__outside_talking_pan_laughing__TN2CWM3K.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman in front of a metal shutter. Her movements are natural, and her facial expressions and gestures appear consistent with real human behavior. There are no obvio...
+
+[465] 02_15__outside_talking_still_laughing__HTG660F8.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter, gesturing and speaking. Her facial expressions, eye movements, and lip synchronization appear natural and consistent wit...
+
+[466] 02_15__outside_talking_still_laughing__SB6PMCO0.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her facial expressions and body language appear natural, with smooth transitions and consistent lighting. There are no o...
+
+[467] 02_15__podium_speech_happy__I8G2LWD1.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a plain background. Her facial expressions, hand gestures, and lip movements appear natural and consistent with real human behavior. Ther...
+
+[468] 02_15__podium_speech_happy__MZWH8ATN.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a plain background. Her facial expressions, hand gestures, and lip movements appear natural and consistent with real human behavior. Ther...
+
+[469] 02_15__podium_speech_happy__N864L40U.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a plain background. Her facial expressions, hand gestures, and lip movements appear natural and consistent with real human behavior. Ther...
+
+[470] 02_15__secret_conversation__MZWH8ATN.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows two women engaged in a natural conversation. Their facial expressions, eye movements, and hand gestures appear consistent with real human behavior. There are no obvio...
+
+[471] 02_15__secret_conversation__N864L40U.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two women engaged in a natural conversation. Their facial expressions, body language, and lip movements appear consistent with real human interaction. There are no ob...
+
+[472] 02_15__talking_against_wall__HTG660F8.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[473] 02_15__talking_against_wall__I8G2LWD1.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[474] 02_15__talking_against_wall__MZWH8ATN.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or wa...
+
+[475] 02_15__talking_against_wall__P2FAY3DR.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[476] 02_15__talking_against_wall__QYSDT9SO.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and smooth lip synchronization. Skin texture appears realistic without digital artifacts or war...
+
+[477] 02_15__talking_angry_couch__HTG660F8.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural facial expressions, smooth skin texture, and consistent lighting. The woman's mouth movements align with her speech, and there are no signs of digital manipul...
+
+[478] 02_15__talking_angry_couch__I8G2LWD1.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows natural facial expressions, smooth skin texture, and consistent lighting. The woman's mouth movements align with her speech, and there are no signs of digital manipul...
+
+[479] 02_15__walk_down_hall_angry__HTG660F8.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[480] 02_15__walk_down_hall_angry__TN2CWM3K.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[481] 02_15__walking_and_outside_surprised__HTG660F8.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+    "reasoning": "The video shows two women walking and talking on a city street. Their facial expressions, gestures, and interactions appear natural and consistent with real-life behavior. There ar...
+
+[482] 02_15__walking_and_outside_surprised__I8G2LWD1.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two women walking and interacting naturally on a city street. Their facial expressions, body language, and movements appear consistent with real human behavior. There...
+
+[483] 02_15__walking_and_outside_surprised__MZWH8ATN.mp4
+    True: fake | Pred: real | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows two women walking and talking on a city street. Their facial expressions, eye movements, and lip synchronization appear natural. There are no obvious artifacts such a...
+
+[484] 02_15__walking_down_indoor_hall_disgust__HTG660F8.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows two women walking and talking in an office hallway. Their facial expressions, lip movements, and body language appear natural and consistent with real human behavior....
+
+[485] 02_15__walking_down_street_outside_angry__I8G2LWD1.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0004 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking on a sidewalk with natural lighting and realistic environmental details. The subject's movements, clothing, and surroundings appear consistent with r...
+
+[486] 02_15__walking_down_street_outside_angry__MZWH8ATN.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking on a sidewalk. Her movements appear natural, and her facial expressions and body language are consistent with real human behavior. There are no obviou...
+
+[487] 02_15__walking_outside_cafe_disgusted__HTG660F8.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her movements, including walking and facial expressions, appear smooth and consistent wit...
+
+[488] 02_15__walking_outside_cafe_disgusted__MZWH8ATN.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman exiting a building with natural lighting and realistic skin texture. Her movements, including walking and facial expressions, appear smooth and consistent wit...
+
+[489] 02_18__exit_phone_room__B95S4G6F.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[490] 02_18__exit_phone_room__OXMEEFUQ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway with natural lighting and realistic shadows. Her facial expressions, eye movements, and body language appear consistent with real human...
+
+[491] 02_18__kitchen_still__B95S4G6F.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[492] 02_18__kitchen_still__OXMEEFUQ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent eye blinking, and smooth lip synchronization with speech. Lighting appears even and realistic, with no artifacts or distortions typic...
+
+[493] 02_18__meeting_serious__B95S4G6F.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+    "reasoning": "The video shows four women engaged in a discussion around a conference table. The lighting is consistent, and the skin textures appear natural without any obvious digital artifacts...
+
+[494] 02_18__outside_talking_pan_laughing__OXMEEFUQ.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter. Her facial expressions and hand gestures appear natural, with no obvious artifacts or inconsistencies in skin texture, l...
+
+[495] 02_18__outside_talking_still_laughing__OXMEEFUQ.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing in front of a metal shutter, gesturing with her hands. Her facial expressions and movements appear natural, with no obvious signs of deepfake manipul...
+
+[496] 02_18__secret_conversation__B95S4G6F.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows two women engaged in a natural conversation. Their facial expressions, body language, and lip movements appear consistent with real human interaction. There are no ob...
+
+[497] 02_18__walk_down_hall_angry__B95S4G6F.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking down a hallway. Her movements are natural, and her facial expressions and body language appear consistent with real human behavior. There are no obvio...
+
+[498] 02_18__walking_and_outside_surprised__B95S4G6F.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows two women walking and interacting naturally on a city street. Their facial expressions, body language, and movements appear consistent with real human behavior. There...
+
+[499] 02_18__walking_down_street_outside_angry__21JTDDEL.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0005 | ✓
+    Output: {
+  "reasoning": "The video shows a person walking on a sidewalk with natural lighting and realistic environmental details. The individual's movements, clothing, and surroundings appear consistent wit...
+
+[500] 02_21__kitchen_pan__Z0XHPQAR.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows natural skin texture, consistent lighting, and realistic eye movements and blinking. Lip synchronization appears accurate, and there are no obvious artifacts or disto...
+

@@ -1,0 +1,3128 @@
+Qwen2.5-VL Video Detection Results
+==================================================
+
+Dataset: Celeb-DF-V2
+Model: /data1/yangye/DF_Project/Qwen2.5-VL-7B-Instruct/weight
+Timestamp: 20260322_135956
+
+Metrics:
+  Total samples: 518
+  Correct: 334
+  Accuracy: 64.48%
+  Uncertain: 0
+  AUC: 0.5171
+
+  Real samples: 178 (accuracy: 14.61%)
+  Fake samples: 340 (accuracy: 90.59%)
+
+==================================================
+Detailed Results:
+
+[1] 00170.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which is typical for real footage. The eye blinking and lip movements ...
+
+[2] 00208.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with visible hand gestures and facial expressions. The skin texture appears consistent throughout the frames, and there are no noticeable ar...
+
+[3] 00063.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be edited with text overlays that seem out of place and unnatural for a real scene. The child's mouth movements do not perfectly align with the spoken wo...
+
+[4] 00024.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepFake,...
+
+[5] 00021.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking at a press conference with a backdrop that includes logos for the NBA Finals and YouTube TV. The individual appears to be gesturing naturall...
+
+[6] 00036.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which is typical for real footage. The eyes blink naturally, and there...
+
+[7] 00202.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a news broadcast, specifically an MSNBC segment titled 'TRMS Special Report.' The individual in the frame is speaking and gesturing, which sugges...
+
+[8] 00236.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural lines or inconsistencies that might suggest ...
+
+[9] 00197.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a news segment from CNBC's 'Squawk Alley' with a guest named Gwen Cheni. The background shows a bridge and water, likely representing a cityscape. The...
+
+[10] 00133.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking with natural hand gestures and facial expressions that are consistent with human behavior. The lighting is even and there are n...
+
+[11] 00213.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[12] 00011.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Kate Winslet discussing 'Titanic.' The background and setting look authentic, matching the interior of the Titanic ship. The lig...
+
+[13] 00095.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person being interviewed outdoors. There are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a DeepFake...
+
+[14] 00138.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual appears to be speaking with a consistent mouth movement that aligns with the audio, and there are no noticeable visual anomalies such as unnatural skin texture...
+
+[15] 00106.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink in a synchronized manner with the mouth mov...
+
+[16] 00194.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is no noticeable lip-sync...
+
+[17] 00092.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking into microphones at what seems to be a press event. The person's facial expressions and movements seem natural, with no obv...
+
+[18] 00227.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepFake,...
+
+[19] 00244.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a news broadcast on CNBC, indicated by the logo and the text overlay. The person's skin texture looks natural, there is no noticeable delay in ey...
+
+[20] 00119.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a chef in a professional kitchen environment. The chef's skin appears smooth and consistent with human skin texture. There is no noticeable delay or mismatch ...
+
+[21] 00082.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking directly to the camera. There are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a Dee...
+
+[22] 00188.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur or inconsistencies in facial expressions that would typically indicate a DeepFake. The lighti...
+
+[23] 00076.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin tone, with no visible signs of unnatural blending or distortion. The eyes blink naturally, and there is ...
+
+[24] 00047.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting on a bed in a well-lit room with consistent lighting and shadows that appear natural. The person's hand movements and facial expressions seem...
+
+[25] 00168.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural folds or distortions. The eyes do not show a...
+
+[26] 00207.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person walking through a forested area. The individual appears to be wearing a straw hat and a light-colored shirt. There are no visible signs of motion blu...
+
+[27] 00193.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with consistent lighting and clear facial features. The subject's expressions and movements seem natural, and there are no visible art...
+
+[28] 00061.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink in a synchronized manner with the mouth...
+
+[29] 00023.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, indicating a plausible scenari...
+
+[30] 00048.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows an individual speaking directly to the camera. There are no noticeable visual anomalies such as unnatural skin textures, inconsistent eye blinking patterns, o...
+
+[31] 00250.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a man speaking into a microphone with a background that includes the UFC logo and branding. The man's skin appears natural, there are no visible artifacts or ...
+
+[32] 00251.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with a person discussing a topic related to 'Dickinson' on Apple TV+. The individual's facial expressions and hand gestures seem natu...
+
+[33] 00252.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a man speaking into a microphone at what appears to be a press conference for the Rugby World Cup 2019. The background features logos of sponsors such as Mast...
+
+[34] 00253.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a man speaking into a microphone against a backdrop with logos. The man's skin appears natural and there are no visible signs of motion blur or inconsistencie...
+
+[35] 00254.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any noticeable artifacts or irregularities. The eyes blink naturally, and there is good ...
+
+[36] 00255.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real recording of Linda Raynier CPA, CA. The background and her attire are consistent with a professional setting. There are no visible signs of mot...
+
+[37] 00256.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is no noticeable lip-sync iss...
+
+[38] 00257.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the foreground appears to be speaking, but there is no visible eye blinking or lip movement that would typically accompany speech. The background image of t...
+
+[39] 00258.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which is typical for real footage. The eyes do not show any signs of r...
+
+[40] 00259.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of inconsistencies that would suggest a DeepFake. ...
+
+[41] 00260.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a man speaking at a press conference with microphones in front of him. The background features logos and text related to the Los Angeles Lakers and UCLA Healt...
+
+[42] 00261.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or shadows that ...
+
+[43] 00262.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepFake,...
+
+[44] 00263.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person wearing a traditional Indian saree. The skin texture appears consistent and natural, with no visible signs of manipulation. The eyes blink naturally,...
+
+[45] 00264.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is good lip synchronizati...
+
+[46] 00265.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture across different frames. The eyes blink naturally, and there is good lip synchronization wit...
+
+[47] 00266.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person wearing a sports jersey with a logo and a Nike swoosh. The individual appears to be speaking, but there's no visible lip movement that corresponds wi...
+
+[48] 00267.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a DeepFake due to the unnatural alignment of the eyes and lips, which do not move in sync with each other. The background is plain and lacks any envir...
+
+[49] 00268.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking in front of a bookshelf. There are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a De...
+
+[50] 00269.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking in front of a laptop and desk setup. There are no visible signs of motion blur or inconsistencies in the skin texture that would typically i...
+
+[51] 00270.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural folds or distortions. The eyes blink natural...
+
+[52] 00271.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking with natural mouth movements and gestures that align with typical human speech patterns. The lighting is consistent and the...
+
+[53] 00272.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural lines or inconsistencies that are often seen...
+
+[54] 00273.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural wrinkles or discoloration. The eyes do not s...
+
+[55] 00274.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting on a couch with a neutral background. The individual appears to be speaking, and there are no noticeable visual anomalies such as inconsisten...
+
+[56] 00275.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be edited with a graphical overlay from Kaiser Permanente promoting their Access PPO plans. The woman's movements and expressions seem natural, but the o...
+
+[57] 00276.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking directly to the camera. There are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a Dee...
+
+[58] 00277.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural folds or distortions. The eyes blink natural...
+
+[59] 00278.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which suggests natural lighting and no significant changes that would ...
+
+[60] 00279.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The man's facial expressions and hand gestures appear natural and consistent with human movement. The lighting is even and there are no visible artifacts or inconsistencies i...
+
+[61] 00280.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking and gesturing naturally. The skin texture looks consistent with human skin, there's no noticeable delay in lip movement that wo...
+
+[62] 00281.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person's hand movements and facial expressions appear natural and consistent with human behavior. The lighting is even and there are no visible artifacts or inconsistenci...
+
+[63] 00282.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking and gesturing naturally. The lighting is consistent with a studio setting, and there are no visible artifacts or inconsistencie...
+
+[64] 00283.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a talk show setting with a guest seated and speaking. There are no visible signs of motion blur or inconsistencies in the skin texture that would...
+
+[65] 00284.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting on a couch in what appears to be a talk show setting. The individual's facial expressions and hand gestures seem natural and consistent with ...
+
+[66] 00285.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a talk show setting with a guest seated on a couch. The individual's facial expressions and gestures seem natural and consistent with typical hum...
+
+[67] 00286.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking with natural hand gestures and facial expressions that align with typical human behavior. The lighting is consistent and th...
+
+[68] 00287.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is no noticeable lip-sync...
+
+[69] 00288.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person with exaggerated facial expressions and movements that appear unnatural. The eyes do not blink consistently with the mouth's movement, which can be a...
+
+[70] 00289.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real recording of a person speaking directly to the camera. The lighting is consistent and natural, with no visible artifacts or unnatural movements...
+
+[71] id1_0007.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[72] id2_0008.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with natural lighting and no visible artifacts that would suggest digital manipulation. The subject's facial expressions and movements...
+
+[73] id3_0001.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[74] id6_0005.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue. The l...
+
+[75] id9_0000.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is no noticeable delay or...
+
+[76] id11_0008.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin tone and texture across the face, which is typical for real footage. The eyes do not blink, which could be an indica...
+
+[77] id16_0011.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview segment from 'Good Morning America' ('GMA') on ABC. The individual's skin texture and facial features seem consistent with human char...
+
+[78] id17_0000.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual appears to be speaking with natural facial expressions and gestures that are consistent with human behavior. The background shows a busy urban environment with...
+
+[79] id35_0008.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real recording of an event. The speaker's facial expressions and movements seem natural and consistent with human behavior. There are no visible sig...
+
+[80] id39_0005.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with Jennifer Aniston. There are no noticeable visual anomalies such as unnatural skin textures, inconsistent eye blinking ...
+
+[81] id48_0000.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The lighting is even and there are no signs of motion blur that w...
+
+[82] id32_0008.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview setting with a person seated and speaking. There are no visible signs of motion blur, inconsistent lighting, or unnatural skin textur...
+
+[83] id56_0009.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Keira Knightley. The background and setting look authentic for a talk show environment. There are no visible signs of digital ma...
+
+[84] id54_0007.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a DeepFake. The eyes app...
+
+[85] id37_0005.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with a subject speaking directly to the camera. There are no visible signs of motion blur, inconsistent lighting, or unnatu...
+
+[86] id29_0008.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement that aligns with human behavior. The lighting is even and there are no noticeable a...
+
+[87] id43_0006.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Jessica Alba. The lighting is consistent and natural, there are no visible artifacts or unnatural movements that would suggest d...
+
+[88] id1_0006.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Brad Pitt. The lighting is consistent and natural, there are no visible artifacts or inconsistencies in the skin texture, and th...
+
+[89] id51_0001.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Gwyneth Paltrow. The background and setting are consistent with a typical talk show environment. There are no visible signs of d...
+
+[90] id31_0007.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a live broadcast from CNN, as indicated by the logo and the timestamp. The individual's facial expressions and mouth movements seem natural and consis...
+
+[91] id2_0003.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking in front of a background that appears to be digitally added. The background features a fantastical cityscape with dramatic lighting and a cl...
+
+[92] id21_0009.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with consistent lighting and clear facial features. There are no visible signs of motion blur or inconsistencies that would typically ...
+
+[93] id50_0003.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a DeepFake. The eyes app...
+
+[94] id21_0006.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with a background that includes the text 'Be Cool'. The individual's facial expressions and mouth movements appear to be consistent with nat...
+
+[95] id44_0003.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of a real person speaking. The individual's facial expressions and movements seem natural, with consistent eye blinking and lip movements that align w...
+
+[96] id36_0006.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which is typical for real footage. The eyes do not show any signs of r...
+
+[97] id36_0008.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement that aligns with human behavior. The lighting is even and there are no noticeable a...
+
+[98] id1_0008.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking into a microphone. There are no visible signs of motion blur, inconsistent lighting, or unnatural skin textures that would typically indicat...
+
+[99] id45_0003.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepFake,...
+
+[100] id48_0003.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural head movements and facial expressions. The lighting appears consistent throughout the frames, and there are no visible artifact...
+
+[101] id23_0001.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[102] id16_0010.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement that aligns with human behavior. The lighting is even and there are no noticeable a...
+
+[103] id31_0004.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows Sean Penn during an interview on CNN. There are no visible anomalies in his skin texture, eye blinking, or lip synchronization that would typically indicate a...
+
+[104] id35_0000.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking and gesturing naturally. The skin texture looks consistent with human skin, there's no noticeable delay in lip movement tha...
+
+[105] id58_0002.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural head movements and hand gestures. The skin texture appears consistent throughout the frames, and there are no noticeable artifa...
+
+[106] id30_0007.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[107] id12_0005.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with natural lighting and a consistent background. The subject's hair and makeup look well-maintained and there are no visible signs o...
+
+[108] id56_0002.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink in a synchronized manner with the mouth mov...
+
+[109] id33_0005.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking with natural hand gestures and facial expressions that are consistent with human behavior. The lighting is even and there are n...
+
+[110] id29_0009.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a DeepFake. The lighting...
+
+[111] id13_0013.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with consistent lighting and no visible artifacts that would typically indicate a DeepFake. The person's skin texture looks natural, a...
+
+[112] id28_0009.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and there are no visible signs of motion blur or inconsistencies that would typically indicate a DeepFake. ...
+
+[113] id36_0000.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a talk show set with a guest seated and speaking. The guest's facial expressions and hand gestures seem natural and consistent with typical inter...
+
+[114] id24_0009.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural lines or inconsistencies that are often seen...
+
+[115] id39_0004.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview setting with Jennifer Aniston. The lighting is consistent and natural, there are no visible artifacts or unnatural movements that wou...
+
+[116] id27_0008.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[117] id11_0006.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with consistent lighting and focus. The subject's facial expressions and movements seem natural, and there are no visible artifacts or...
+
+[118] id19_0007.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement of the mouth and eyes. The lighting is even and there are no visible artifacts or u...
+
+[119] id37_0009.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Liam Neeson discussing his role in 'Run All Night.' There are no visible signs of deepfake technology being used. The background...
+
+[120] id3_0008.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur, inconsistent lighting, or unnatural skin textures that would typically indicate a DeepFake. ...
+
+[121] id46_0000.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting in a chair and speaking. There are no visible anomalies in the skin texture, eye blinking, or lip synchronization that would typically indica...
+
+[122] id33_0008.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural lines or inconsistencies that are often seen...
+
+[123] id8_0000.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with a person speaking about media strategies. The individual's facial expressions and mouth movements seem natural and synchronized ...
+
+[124] id16_0007.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural head movements and facial expressions. The lighting appears consistent throughout the frames, and there are no visible artifact...
+
+[125] id1_0001.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking at what appears to be an awards ceremony. The individual's facial expressions and movements seem natural, with no obvious signs of animation...
+
+[126] id32_0002.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a natural skin texture and there are no visible signs of unnatural lighting or shadows that would typically indicate a DeepFake. The e...
+
+[127] id19_0005.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[128] id27_0009.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural lighting across the frames. The eyes do not show any signs of rapid blinking which could be ...
+
+[129] id2_0001.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with natural lighting and a consistent background. The subject's skin texture looks realistic, and there are no visible signs of motio...
+
+[130] id13_0011.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with natural lighting and a consistent background. The subject's skin texture looks realistic, and there are no visible signs of motio...
+
+[131] id49_0004.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink synchronously with the mouth movements, whi...
+
+[132] id57_0007.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible artifacts or inconsistencies that are typically associated with DeepFakes. T...
+
+[133] id26_0008.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Joseph Gordon-Levitt discussing his film 'Don Jon.' There are no visible signs of visual anomalies such as unnatural skin textur...
+
+[134] id2_0004.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with consistent lighting and clear facial features. The subject's expressions and movements seem natural, and there are no visible sig...
+
+[135] id36_0001.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement of the eyes and mouth. The lighting is even and there are no visible artifacts or u...
+
+[136] id0_0001.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Aamir Khan. The lighting and background are consistent with typical television studio settings. There are no visible signs of di...
+
+[137] id10_0007.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking directly to the camera. There are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a Dee...
+
+[138] id17_0002.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[139] id4_0004.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, but there are some visual anomalies that suggest it might be a DeepFake. The eyes appear to be slightly out of focus and do not blink natur...
+
+[140] id36_0002.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement that aligns with human behavior. The lighting is even and there are no noticeable a...
+
+[141] id53_0003.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural head movements and facial expressions. The lighting appears consistent throughout the frames, and there are no visible artifact...
+
+[142] id25_0010.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with a person speaking directly to the camera. There are no visible signs of motion blur, inconsistent lighting, or unnatur...
+
+[143] id51_0006.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting at a table in a well-lit kitchen environment. The person's hand movements and facial expressions appear natural and consistent with human beh...
+
+[144] id22_0000.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural hand gestures and facial expressions. The skin texture appears consistent throughout the frames, and there are no noticeable ar...
+
+[145] id10_0001.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The image shows a character with a headpiece and flowing hair against a fiery background. The lighting appears consistent and natural for a scene with fire, but there's no vi...
+
+[146] id6_0002.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person wearing a suit with a parrot perched on their shoulder. The person's facial expressions and hand movements appear natural, and there are no obvious s...
+
+[147] id12_0000.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a staged interview setup with a person seated and wearing a blood pressure cuff. The inset image shows a graph that seems to be from an ECG machine, w...
+
+[148] id35_0003.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which is typical for real footage. There are no noticeable artifacts o...
+
+[149] id3_0002.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement that aligns with human behavior. The lighting is even and there are no noticeable a...
+
+[150] id31_0003.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows Sean Penn speaking during an interview. There are no visible signs of motion blur, inconsistent lighting, or unnatural skin textures that would typically indi...
+
+[151] id52_0002.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue. The l...
+
+[152] id2_0002.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, indicating a plausible sce...
+
+[153] id44_0001.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural hand gestures and facial expressions. The skin texture appears consistent throughout the frames, and there are no noticeable ar...
+
+[154] id8_0009.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real recording of an interview. The subject's facial expressions and movements seem natural and consistent with human behavior. There are no visible...
+
+[155] id33_0002.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural hand gestures and facial expressions. The skin texture appears consistent throughout the frames, and there are no noticeable ar...
+
+[156] id50_0000.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking and gesturing with their hands. There are no visible anomalies such as unnatural skin texture, inconsistent eye blinking, or poor lip synchr...
+
+[157] id40_0003.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with natural lighting and a consistent background. The subject's facial expressions and hand movements seem fluid and natural. There a...
+
+[158] id7_0006.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepFake,...
+
+[159] id53_0007.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting and speaking. There are no visible anomalies in the skin texture, eye blinking, or lip synchronization that would typically indicate a DeepFa...
+
+[160] id43_0002.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with a person seated and speaking. There are no visible signs of motion blur, inconsistent lighting, or unnatural skin text...
+
+[161] id56_0000.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with a subject seated against a dark background. The lighting is even and focused on the subject, which is typical for such...
+
+[162] id13_0004.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Angelina Jolie. The lighting and background are consistent with a typical television studio setup. There are no visible signs of...
+
+[163] id43_0001.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of a real person speaking. The skin texture looks natural and consistent with human skin. There is no noticeable delay or mismatch in eye blinking or ...
+
+[164] id20_0008.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking directly to the camera. There are no visible signs of motion blur or inconsistencies in the background that would suggest a DeepFake. The li...
+
+[165] id28_0004.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking into a microphone, and there is a background image of a construction site with the text 'Sherlock Holmes.' The person's fac...
+
+[166] id22_0009.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking and moving their head and hands naturally. The skin texture looks consistent with human skin, and there are no noticeable a...
+
+[167] id53_0000.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with a person speaking. The individual's facial expressions and mouth movements seem natural and synchronized with the audio. There a...
+
+[168] id50_0006.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview from 'Variety Studio Actors on Actors,' as indicated by the logo and text overlay. The person being interviewed shows natural hand ge...
+
+[169] id32_0003.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[170] id32_0006.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real recording of an interview. The man's facial expressions and gestures seem natural, and there are no noticeable visual anomalies such as inconsi...
+
+[171] id57_0003.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of a real person speaking. The lighting is consistent and natural, with no noticeable artifacts or inconsistencies in the skin texture or facial featu...
+
+[172] id37_0004.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a DeepFake. The eyes app...
+
+[173] id28_0007.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking patterns, or poor lip synchronization t...
+
+[174] id52_0001.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a talk show setting with a guest seated and speaking. The guest's facial expressions and hand gestures seem natural and consistent with typical h...
+
+[175] id40_0009.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with consistent lighting and no visible artifacts that would typically indicate a DeepFake. The subject's skin texture looks natural, ...
+
+[176] id51_0005.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with natural lighting and smooth motion. The subject's skin texture looks consistent throughout the frames, and there are no visible s...
+
+[177] id34_0006.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking and gesturing naturally. The lighting is consistent with a studio setting, and there are no visible artifacts or inconsistencie...
+
+[178] id42_0002.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking patterns, or poor lip synchronization t...
+
+[179] id1_id0_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[180] id1_id3_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of inconsistencies that would suggest a DeepFake. ...
+
+[181] id1_id4_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[182] id1_id9_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[183] id1_id16_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural eye blinking, which suggests that this could be a real interview. However, there's no visibl...
+
+[184] id1_id17_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[185] id2_id0_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking patterns, or poor lip synchronization t...
+
+[186] id2_id3_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be of a real person speaking. The individual's facial expressions and movements seem natural, with consistent eye blinking and lip movements that align w...
+
+[187] id2_id9_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with natural lighting and no visible artifacts that would suggest digital manipulation. The subject's facial expressions and movements...
+
+[188] id3_id1_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which suggests natural movement rather than a DeepFake. The eyes blink...
+
+[189] id3_id2_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[190] id3_id4_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which suggests natural movement rather than a DeepFake. The eyes do no...
+
+[191] id3_id6_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which suggests natural movement rather than a DeepFake. The eyes blink...
+
+[192] id3_id9_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames. The eyes do not blink, which could be an indicator of a DeepFake, but th...
+
+[193] id3_id16_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, which is a common characte...
+
+[194] id4_id1_0003.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Chris Evans. The background and lighting are consistent throughout the frames, and there are no noticeable visual anomalies such...
+
+[195] id6_id0_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, indicating a high level of det...
+
+[196] id6_id1_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue. The l...
+
+[197] id6_id2_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which is typical for real footage. There are no noticeable artifacts o...
+
+[198] id6_id3_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[199] id6_id16_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[200] id7_id10_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking in what appears to be an empty theater setting. The individual's facial expressions and mouth movements seem to match the audio, suggesting ...
+
+[201] id7_id11_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking in an auditorium setting. The person's facial expressions and mouth movements appear to be in sync with their speech, suggesting natural lip...
+
+[202] id7_id13_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking in an auditorium setting. The person's facial expressions and mouth movements appear to be in sync with their speech, suggesting natural lip...
+
+[203] id9_id0_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of unnatural blending or distortion. The eyes blin...
+
+[204] id9_id1_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, which is a common characte...
+
+[205] id9_id2_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, which is a common characte...
+
+[206] id9_id3_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, which is a common characte...
+
+[207] id9_id6_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, indicating a high level of...
+
+[208] id9_id16_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, which is a common characte...
+
+[209] id10_id7_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a DeepFake due to the unnatural alignment of the lips and eyes, which do not move in sync with each other. The lighting and background also seem to be...
+
+[210] id10_id11_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a DeepFake due to the unnatural smoothness of the skin and the lack of realistic eye blinking. The lips seem to move in a way that does not match the ...
+
+[211] id10_id12_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a DeepFake due to the unnatural alignment of the subject's eyes and mouth, which do not seem to move in sync with each other. The lighting and backgro...
+
+[212] id10_id13_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a DeepFake due to the unnatural alignment of the mouth and lips with the facial expressions. The eyes do not blink naturally, and there's a lack of re...
+
+[213] id10_id7_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The image shows a character with a headpiece and flowing hair against a fiery background. The lighting appears consistent across the face, suggesting a controlled environment...
+
+[214] id10_id11_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The image shows a character with a headpiece and flowing hair against a fiery background. The lighting appears consistent across the face and hair, suggesting a controlled en...
+
+[215] id10_id12_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a DeepFake due to the unnatural alignment of the eyes and the lack of natural eye blinking. The character's eyes seem to be fixed in place without the...
+
+[216] id10_id13_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The image shows a character with a headpiece and flowing hair against a fiery background. The lighting appears consistent across the face and hair, suggesting a controlled en...
+
+[217] id11_id7_0008.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking with natural hand gestures and facial expressions that align with typical human behavior. The background image of 'Beauty and t...
+
+[218] id16_id0_0011.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a television show, indicated by the studio background and the presence of a news ticker at the bottom. The individual's skin texture seems consis...
+
+[219] id16_id1_0011.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview from 'Good Morning America' ('GMA') as indicated by the logo and the show's branding. The individual is speaking, and there are no vi...
+
+[220] id16_id2_0011.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a television broadcast, likely a talk show given the setting and the presence of a logo for 'GMA' (Good Morning America) at the bottom of the scr...
+
+[221] id16_id3_0011.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a television broadcast, likely a talk show given the setting and the presence of a logo for 'GMA' (Good Morning America) at the bottom of the scr...
+
+[222] id16_id6_0011.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a television broadcast, likely from 'Good Morning America' ('GMA') given the logo and text overlay. The individual's skin texture looks natural, ...
+
+[223] id17_id0_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which suggests that there might not be significant changes in lighting...
+
+[224] id17_id1_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and there are no visible signs of artificial enhancement such as unnatural eye blinking or lip synchronizat...
+
+[225] id17_id2_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[226] id17_id3_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[227] id17_id6_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[228] id17_id9_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes do not show any signs of rapid blinking or unnatural movement th...
+
+[229] id17_id16_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and there are no visible signs of artificial enhancement such as unnatural eye blinking or lip movements th...
+
+[230] id16_id20_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a DeepFake. The lighting...
+
+[231] id17_id23_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the face, with no visible signs of digital manipulation such as unnatural lighting or sh...
+
+[232] id3_id28_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no noticeable inconsistencies that would suggest digital manipulation. ...
+
+[233] id35_id32_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking at an event. There are no visible signs of motion blur, inconsistent lighting, or unnatural skin textures that would typically indicate a De...
+
+[234] id30_id26_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking and gesturing naturally. The lighting is consistent with a typical talk show setting, and there are no visible artifacts or inc...
+
+[235] id16_id20_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[236] id4_id20_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural eye blinking pattern. The lip movements seem synchronized with the voice-over, suggesting a ...
+
+[237] id26_id3_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural eye blinking pattern. The lip movements seem synchronized with the speech, which is a common...
+
+[238] id20_id31_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with an individual seated in front of a backdrop with a floral arrangement and a lamp. The person's facial expressions and head movem...
+
+[239] id6_id23_0001.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking with natural hand gestures and facial expressions that align with typical human behavior. The lighting is consistent and th...
+
+[240] id9_id23_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural lines or inconsistencies that might suggest ...
+
+[241] id32_id33_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a natural skin texture and there are no visible signs of unnatural lighting or shadows that would typically indicate a DeepFake. The m...
+
+[242] id16_id20_0012.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[243] id29_id30_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin texture and natural movement that aligns with human behavior. The lighting is even and there are no abrupt changes i...
+
+[244] id3_id20_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the voice-over, suggesting a high leve...
+
+[245] id22_id27_0001.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement of the eyes and mouth. The lighting is even and there are no visible artifacts or i...
+
+[246] id27_id21_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with a person speaking in front of a backdrop featuring logos associated with Superman and Batman. The individual's facial expression...
+
+[247] id29_id35_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[248] id21_id19_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a smooth and uniform skin texture without any visible pores or imperfections that are typically seen in real human skin. The eyes ...
+
+[249] id23_id26_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with an individual wearing a leather jacket and speaking directly to the camera. There are no visible signs of digital manipulation s...
+
+[250] id30_id35_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural lines or inconsistencies that are often seen...
+
+[251] id9_id26_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, which is a common characte...
+
+[252] id33_id32_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a talk show setting with a guest speaking into a microphone. The individual's facial expressions and hand gestures seem natural and consistent wi...
+
+[253] id30_id34_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, indicating a plausible sce...
+
+[254] id29_id37_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview setup for the movie 'Fright Night'. The individual's facial expressions and gestures seem natural and consistent with typical intervi...
+
+[255] id35_id31_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[256] id37_id34_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking patterns, or poor lip synchronization t...
+
+[257] id26_id16_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual appears to be speaking into a microphone while standing behind a podium. The background features a dynamic, animated character that seems out of place with the...
+
+[258] id17_id23_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the foreground appears to be speaking, but there is a noticeable delay between their mouth movements and the corresponding audio. This suggests that the aud...
+
+[259] id6_id20_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking with natural hand gestures and facial expressions that are consistent with human behavior. The lighting is even and there a...
+
+[260] id1_id20_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual appears to be speaking into a microphone, and there are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a ...
+
+[261] id1_id23_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Brad Pitt. The lighting is consistent and natural, there are no visible artifacts or inconsistencies in the skin texture, and th...
+
+[262] id37_id35_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the face, with no visible signs of digital manipulation such as unnatural lighting or sh...
+
+[263] id4_id23_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking patterns, or poor lip synchronization t...
+
+[264] id17_id26_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin texture and natural eye blinking pattern. The lighting is even and there are no visible artifacts or unnatural movem...
+
+[265] id20_id1_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview segment from a news show. The individual is speaking and gesturing naturally, which suggests that this is not a DeepFake. There are n...
+
+[266] id0_id26_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural lines or inconsistencies that are often seen...
+
+[267] id38_id33_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[268] id28_id35_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking, but there is a noticeable lack of natural eye movement and blink patterns that would typically accompany speech. The mouth...
+
+[269] id23_id35_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with consistent lighting and clear facial features. However, there's a noticeable lack of natural eye movement and blink patterns that...
+
+[270] id6_id28_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person with a bird perched on their shoulder. The bird appears to be a cockatoo, which is a common pet bird. The person's attire and the setting suggest a t...
+
+[271] id35_id28_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural lines or discoloration that might indicate a...
+
+[272] id32_id31_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person seated in an interview setting with a consistent background and lighting. The individual's facial expressions and movements appear natural and fluid,...
+
+[273] id38_id34_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking and gesturing naturally. The lighting is consistent with a typical interview setting, and there are no visible artifacts or inc...
+
+[274] id3_id28_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur, inconsistent lighting, or unnatural skin textures that would typically indicate a DeepFake. ...
+
+[275] id37_id28_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with a person speaking about a submarine, indicated by the background image of a submarine labeled 'K19'. The individual's facial exp...
+
+[276] id1_id20_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual appears to have a natural skin texture and there are no visible signs of motion blur or inconsistencies that would typically indicate a DeepFake. The lighting ...
+
+[277] id37_id31_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a DeepFake. The lighting...
+
+[278] id30_id23_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[279] id28_id26_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement that aligns with human behavior. The eyes blink naturally, and there is no noticeab...
+
+[280] id2_id28_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking in front of a background that appears to be digitally added. The background features a fantastical cityscape with dramatic lighting and a ra...
+
+[281] id27_id24_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which suggests natural movement rather than a DeepFake. The eyes do no...
+
+[282] id30_id32_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual appears to be speaking with natural head movements and facial expressions that are consistent with human behavior. The lighting is even and there are no visibl...
+
+[283] id35_id31_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking into a microphone on a stage with a vibrant background. The individual's facial expressions and gestures appear natural and consistent with ...
+
+[284] id4_id21_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, but there are some visual anomalies that suggest it might be a DeepFake. The eyes appear to blink at irregular intervals and the mouth move...
+
+[285] id37_id21_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with consistent lighting and clear facial features. The subject's expressions and movements seem natural, and there are no visible sig...
+
+[286] id30_id21_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[287] id16_id23_0011.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a television broadcast, likely a talk show given the setting and the presence of a logo for 'Good Morning America' (GMA) at the bottom of the scr...
+
+[288] id9_id20_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is no noticeable lip-sync...
+
+[289] id6_id21_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin texture and natural movement of the mouth and eyes. The lighting is even and there are no visible artifacts or unnat...
+
+[290] id20_id19_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with natural lighting and smooth motion. The person's skin texture looks consistent throughout the frames, and there are no visible si...
+
+[291] id28_id4_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes do not show any signs of rapid blinking or unnatural movement th...
+
+[292] id35_id34_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[293] id35_id26_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[294] id22_id28_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with hands gesturing. The skin texture appears consistent and natural. There is no noticeable delay or mismatch in eye blinking or lip synch...
+
+[295] id30_id21_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink in a synchronized manner with the mouth...
+
+[296] id24_id20_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The lighting is even and there are no signs of motion blur th...
+
+[297] id4_id20_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural eye blinking, which suggests that the video is not a DeepFake. The lip movements also seem s...
+
+[298] id2_id26_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with natural lighting and a consistent background. The subject's skin texture looks realistic, and there are no visible signs of motio...
+
+[299] id21_id6_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a smooth and uniform skin texture without any visible pores or imperfections that are typically seen in real human skin. The eyes ...
+
+[300] id21_id9_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural lines or inconsistencies that are often seen...
+
+[301] id22_id21_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with a person seated and speaking. There are no noticeable visual anomalies such as unnatural skin textures, inconsistent e...
+
+[302] id22_id27_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a DeepFake. The lighting...
+
+[303] id23_id2_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lighting is consistent with a typical television studio setup. There are no...
+
+[304] id23_id3_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking patterns, or poor lip synchronization t...
+
+[305] id24_id19_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[306] id24_id21_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[307] id24_id26_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The lighting is even and there are no signs of motion blur th...
+
+[308] id25_id19_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[309] id25_id24_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink in a synchronized manner with the mouth...
+
+[310] id27_id21_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[311] id27_id22_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural hand gestures and facial expressions. The skin texture appears consistent throughout the frames, and there are no noticeable ar...
+
+[312] id27_id25_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames. The eyes do not blink, which could be an indicator of a DeepFake, but th...
+
+[313] id28_id3_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking into a microphone, and there is a background image of a 'Sherlock Holmes' movie poster. The individual's facial expressions and...
+
+[314] id28_id6_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement that aligns with human behavior. The lighting is even and there are no noticeable a...
+
+[315] id29_id32_0000.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin texture and natural movement that aligns with human behavior. The lighting is even and there are no noticeable artif...
+
+[316] id29_id37_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a DeepFake. The lighting...
+
+[317] id30_id20_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking and gesturing naturally. The lighting is consistent with a studio setting, and there are no visible artifacts or inconsiste...
+
+[318] id30_id23_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[319] id32_id33_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement of the mouth and eyes. The lighting is even across the face, which suggests a contr...
+
+[320] id33_id38_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which is typical for real footage. There are no noticeable artifacts o...
+
+[321] id34_id33_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking on a talk show set. The individual's facial expressions and hand gestures appear natural and consistent with human behavior. There are no vi...
+
+[322] id35_id31_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking at an event. There are no visible anomalies in the skin texture, eye blinking, or lip synchronization that would typically indicate a DeepFa...
+
+[323] id49_id52_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin tone and texture throughout the frames. The eyes blink naturally, and there is no noticeable delay or mismatch in li...
+
+[324] id9_id2_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, which is a common characte...
+
+[325] id7_id11_0007.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview setting with a person seated and speaking. The background includes decorative elements like a lamp, flowers, and a sign that reads 'V...
+
+[326] id4_id37_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking patterns, or poor lip synchronization t...
+
+[327] id37_id38_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual appears to be speaking with natural facial expressions and gestures that align with typical human behavior. The lighting is consistent across the frames, and t...
+
+[328] id29_id30_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a DeepFake. The lighting...
+
+[329] id0_id6_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural eye blinking pattern. The lighting is even across the face, which suggests a controlled envi...
+
+[330] id0_id16_0004.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview segment from a news program titled 'Frankly Speaking with Arnab Goswami.' The individual's facial expressions and movements seem natu...
+
+[331] id31_id33_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural head movements and facial expressions. The skin texture appears consistent throughout the frames, and there are no noticeable a...
+
+[332] id54_id49_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin tone and texture across the face, with no visible signs of digital manipulation such as unnatural lighting or shadow...
+
+[333] id0_id1_0000.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is good lip synchronizati...
+
+[334] id21_id28_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[335] id33_id29_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement of the mouth and eyes. The lighting is even across the face, and there are no visib...
+
+[336] id28_id0_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[337] id6_id9_0006.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin texture and natural movement of the mouth and hands that align with typical human behavior. The background and light...
+
+[338] id9_id0_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[339] id26_id2_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with a person speaking directly to the camera. There are no visible signs of motion blur, inconsistent lighting, or unnatur...
+
+[340] id1_id3_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual appears to have a natural skin texture and there's no noticeable delay in eye blinking or lip movement that would typically indicate a DeepFake. The lighting i...
+
+[341] id4_id6_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural lighting, mismatched shadows, or inconsisten...
+
+[342] id16_id28_0005.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with a person speaking. The individual's facial expressions and mouth movements seem natural and synchronized with the audio. There a...
+
+[343] id37_id35_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with a person speaking directly to the camera. There are no visible signs of motion blur, inconsistent lighting, or unnatur...
+
+[344] id19_id20_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Leonardo DiCaprio discussing 'The Wolf of Wall Street.' There are no visible signs of DeepFake technology being used. The lighti...
+
+[345] id46_id41_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting in a chair with a neutral background. The person's skin appears smooth and consistent without any visible anomalies such as unnatural folds o...
+
+[346] id51_id57_0004.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real recording of a person sitting on a couch during an interview. The individual is wearing headphones and is engaged in conversation. There are no...
+
+[347] id29_id37_0005.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The speaker's gestures and facial expressions appear natural and consistent with human movement. The lighting is even and there are no visible artifacts or inconsistencies th...
+
+[348] id35_id23_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with consistent lighting and clear visibility of the speaker's facial features. There are no noticeable visual anomalies such as unnat...
+
+[349] id34_id33_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking and gesturing with their hands. The skin texture appears consistent throughout the frames, and there are no noticeable artifacts or inconsis...
+
+[350] id1_id3_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Brad Pitt. The lighting is consistent and natural, there are no visible artifacts or inconsistencies in the skin texture, and th...
+
+[351] id13_id10_0005.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Angelina Jolie. The lighting and background are consistent with a typical television studio setup. There are no visible signs of...
+
+[352] id56_id55_0009.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Keira Knightley. The background and setting look authentic for a talk show environment. There are no visible signs of digital ma...
+
+[353] id25_id28_0010.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with a person speaking directly to the camera. There are no visible signs of motion blur, inconsistent lighting, or unnatur...
+
+[354] id20_id37_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Tom Hanks. The background and lighting are consistent with typical interview setups. There are no visible signs of digital manip...
+
+[355] id37_id29_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepF...
+
+[356] id56_id54_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person's skin appears smooth and consistent with natural human skin. The eyes do not show any signs of rapid blinking or unnatural movement that would typically be associ...
+
+[357] id19_id20_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[358] id4_id28_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[359] id53_id58_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with consistent lighting and focus. The subject's facial expressions and movements seem natural, and there are no visible artifacts or...
+
+[360] id55_id57_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural lines or inconsistencies that are often seen in ...
+
+[361] id24_id26_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepF...
+
+[362] id20_id0_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Tom Hanks discussing 'Saving Mr. Banks.' There are no visible signs of DeepFake technology being used. The lighting is consisten...
+
+[363] id37_id2_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Liam Neeson discussing his role in the movie 'Run All Night.' The background is consistent with promotional material for the fil...
+
+[364] id30_id26_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting on a couch with a cityscape and trees in the background. The individual appears to be speaking, but there are no significant visual anomalies...
+
+[365] id16_id2_0001.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or shad...
+
+[366] id26_id1_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin texture and natural eye blinking pattern. The lip movements seem synchronized with the speech, which is a common cha...
+
+[367] id30_id6_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[368] id44_id41_0005.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real recording of a person speaking. There are no visible signs of digital manipulation such as unnatural skin textures, inconsistent eye blinking p...
+
+[369] id16_id2_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[370] id1_id16_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural head movements and facial expressions. The eyes appear to blink at appropriate intervals, and there is no noticeable delay or m...
+
+[371] id16_id21_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin tone, with no visible signs of artificial enhancement or manipulation. The eyes do not exhibit any u...
+
+[372] id4_id0_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking, but there is a noticeable lack of natural eye movement and blink patterns that would typically accompany speech. The mouth...
+
+[373] id8_id0_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eye blinking seems synchronized with the mouth movements, sug...
+
+[374] id19_id23_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking with natural hand gestures and facial expressions that are consistent with human behavior. The lighting is even and there are n...
+
+[375] id37_id3_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking patterns, or poor lip synchronization t...
+
+[376] id9_id16_0007.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is good lip synchronizati...
+
+[377] id47_id43_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a DeepFake due to the unnatural smoothness of the skin and the lack of realistic eye blinking. The lips seem to move in a way that does not match the ...
+
+[378] id16_id3_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lighting is consistent with an outdoor nighttime setting, and there are no ...
+
+[379] id26_id28_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural eye blinking pattern. The lighting is even across the face, which suggests a controlled envi...
+
+[380] id8_id3_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and smooth skin texture without any visible signs of manipulation. The eyes do not blink naturally, which might be an ind...
+
+[381] id30_id28_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking and gesturing naturally. The background is consistent with a talk show set, which includes a cityscape backdrop and studio ligh...
+
+[382] id27_id23_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which suggests that the image has not been manipulated. The eyes do no...
+
+[383] id28_id20_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[384] id1_id2_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual appears to have a natural skin texture and there's no noticeable delay or mismatch in eye blinking or lip movement that would typically indicate a DeepFake. Th...
+
+[385] id46_id39_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting in a chair with a consistent background and lighting. The person's skin appears smooth and natural without any visible anomalies such as unna...
+
+[386] id37_id28_0008.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of a real person speaking. The individual's facial expressions and gestures seem natural, with consistent eye movement and lip sync that aligns with t...
+
+[387] id0_id3_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural eye blinking pattern. The lighting is even across the face, suggesting no significant change...
+
+[388] id4_id1_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, indicating a plausible sce...
+
+[389] id13_id7_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video features Angelina Jolie with text overlay identifying her role and affiliations. The background appears consistent throughout the frames, suggesting a controlled en...
+
+[390] id50_id53_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking and gesturing with their hands. There are no visible anomalies such as unnatural skin texture, inconsistent eye blinking, or poor lip synchr...
+
+[391] id50_id56_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a natural skin texture and there are no visible signs of motion blur or inconsistencies that would typically indicate a DeepFake. The ...
+
+[392] id4_id21_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking, but there is no visible eye blinking or significant movement of the eyes that would typically occur during speech. The lip...
+
+[393] id23_id3_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are subtitles in Danish. The individual's facial expressions and mouth movements appear to be in sync with the spoken words, sugg...
+
+[394] id56_id51_0000.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with a subject seated against a dark background. The lighting is even and focused on the subject, which is typical for such...
+
+[395] id30_id3_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting on a couch with a cityscape and trees in the background. The individual appears to be speaking, but there are no significant visual anomalies...
+
+[396] id28_id20_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes do not show any signs of rapid blinking or unnatural movement th...
+
+[397] id4_id20_0008.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking with natural facial expressions and gestures that align with typical human behavior. The background shows a set of equipmen...
+
+[398] id54_id58_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepFake,...
+
+[399] id53_id57_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is no noticeable lip-sync iss...
+
+[400] id31_id33_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have natural skin texture and realistic eye blinking. The lighting is consistent and there are no visible signs of artificial enhanceme...
+
+[401] id0_id21_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepF...
+
+[402] id6_id23_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin texture and natural movement of the mouth and eyes, which suggests that this could be a real recording. However, wit...
+
+[403] id48_id45_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with a background of blurred lights. The person's skin appears smooth and consistent without any visible anomalies such as unnatural lines o...
+
+[404] id46_id45_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person with long, wavy hair and a neutral expression. The lighting appears consistent throughout the frames, suggesting a controlled indoor environment. The...
+
+[405] id28_id21_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes do not exhibit any signs of rapid blinking or unnatural movement...
+
+[406] id12_id10_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person with long blonde hair wearing a black outfit. The background includes floral arrangements and what appears to be a studio setting. There are no visib...
+
+[407] id54_id56_0000.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is no noticeable lip-sync iss...
+
+[408] id39_id47_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview setting with a person seated and speaking. The background includes decorative elements like flowers and a sign that reads 'Love Happe...
+
+[409] id9_id3_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be from a talk show set, indicated by the studio background and the presence of a logo ('ellentube'). The individual's gestures and expressions seem natu...
+
+[410] id35_id16_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking at an event. There are no visible signs of motion blur, inconsistent lighting, or unnatural skin textures that would typically indicate a De...
+
+[411] id21_id2_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking into a microphone while gesturing with their hands. The skin texture and facial features seem consistent throughout the fra...
+
+[412] id12_id10_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting at a table with a glass of red wine. The individual appears to be speaking, and there is a noticeable lack of natural eye blinking, which can...
+
+[413] id10_id13_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking directly to the camera. There are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a Dee...
+
+[414] id20_id31_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with a background that includes typewriters and framed images. The person's facial expressions and mouth movements appear to be in sync with...
+
+[415] id0_id16_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, which suggests no obvious signs of DeepFake manipulation. The eyes blink...
+
+[416] id0_id16_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any noticeable artifacts or irregularities. The eyes blink naturally, and there is n...
+
+[417] id2_id16_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[418] id13_id7_0012.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking into a microphone while wearing headphones, which suggests a recording setup typical for an interview or radio broadcast. The l...
+
+[419] id37_id1_0002.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the voice-over, suggesting a high leve...
+
+[420] id30_id28_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking and gesturing naturally. The lighting is consistent with a studio setting, and there are no visible artifacts or inconsistencie...
+
+[421] id53_id52_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with a background of a cityscape at night. The person's facial expressions and mouth movements appear to be in sync with their speech, sugge...
+
+[422] id54_id56_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepFake,...
+
+[423] id3_id28_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of manipulation such as unnatural lighting or shad...
+
+[424] id37_id4_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking with natural facial expressions and movements that are consistent with human behavior. The background image of the car stuck in...
+
+[425] id28_id9_0000.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement that aligns with human behavior. The eyes blink naturally, and there is no noticeab...
+
+[426] id4_id2_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Chris Evans. The background elements such as the guitar and the brick wall are consistent and do not show any signs of manipulat...
+
+[427] id25_id21_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person seated in what appears to be a talk show setting. The individual's facial expressions and mouth movements seem to be in sync with the audio, suggesti...
+
+[428] id17_id3_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[429] id2_id1_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, which is a common characte...
+
+[430] id3_id9_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[431] id16_id6_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or shad...
+
+[432] id8_id6_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is no noticeable lip-sync iss...
+
+[433] id17_id16_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[434] id4_id26_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies such as unnatural lines or inconsistencies that are often seen...
+
+[435] id44_id45_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, but there are no significant visual anomalies such as unnatural skin texture, inconsistent eye blinking patterns, or poor lip synchronizati...
+
+[436] id0_id1_0005.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no noticeable visual anomalies such as unnatural skin texture, inconsistent eye blinking, or poor lip synchronization. The li...
+
+[437] id57_id51_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person wearing earphones and speaking. There are no visible signs of motion blur, inconsistent lighting, or unnatural skin textures that would typically ind...
+
+[438] id34_id32_0007.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real-life recording of an individual speaking outdoors. There are no visible signs of digital manipulation such as unnatural skin textures, inconsis...
+
+[439] id32_id31_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real recording from a news broadcast. The man is speaking directly to the camera, and there are no noticeable visual anomalies such as inconsistent ...
+
+[440] id48_id41_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin tone and texture across different frames, which is typical for real footage. The eyes do not show any signs of rapid...
+
+[441] id4_id0_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, but there are some visual anomalies that suggest it might be a DeepFake. The eyes appear to be moving slightly in an unnatural manner, and ...
+
+[442] id21_id19_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with John Travolta. The timestamp and name overlay suggest it's from a recorded television show. There are no visible signs of digita...
+
+[443] id45_id39_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person's skin appears smooth and even, which could be a sign of digital manipulation. The eyes do not blink naturally, suggesting that they might have been edited. The mo...
+
+[444] id31_id30_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural head movements and facial expressions. The lighting appears consistent throughout the frames, and there are no visible artifact...
+
+[445] id27_id19_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of digital manipulation such as unnatural lighting or ...
+
+[446] id23_id16_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with an individual wearing a leather jacket and speaking directly to the camera. There are no visible signs of motion blur, inconsist...
+
+[447] id58_id57_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview setup. The subject is seated comfortably in a chair with a relaxed posture. The background includes a Netflix sign for 'Hemlock Grove...
+
+[448] id17_id2_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lighting is consistent throughout the frames, and there are no obvious sign...
+
+[449] id28_id3_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to be speaking with natural hand gestures and facial expressions that align with typical human behavior. The background image is static an...
+
+[450] id23_id35_0009.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Jim Carrey. The background includes framed pictures and a statue, which are consistent with an interview setting. There are no v...
+
+[451] id4_id0_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is no noticeable lip-sync...
+
+[452] id17_id31_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the foreground appears to be speaking, but there is a noticeable delay between their mouth movements and the corresponding audio. This suggests that the aud...
+
+[453] id48_id47_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking directly to the camera. There are no visible signs of motion blur, inconsistent lighting, or unnatural skin textures that would typically in...
+
+[454] id50_id49_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have unnatural skin texture and lighting that does not match typical human skin. The eyes do not blink naturally, and there is a lack of re...
+
+[455] id20_id1_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur, inconsistent lighting, or unnatural skin textures that would typically indicate a DeepFake. ...
+
+[456] id16_id3_0010.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement that aligns with human behavior. The lighting is even and there are no noticeable a...
+
+[457] id23_id19_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking at an event. There are no visible signs of motion blur, inconsistent lighting, or unnatural skin textures that would typically indicate a De...
+
+[458] id1_id3_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be of a real person speaking. The individual's facial expressions and movements seem natural, with consistent eye blinking and lip movements that align w...
+
+[459] id43_id40_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with consistent lighting and focus. The subject's skin texture looks natural without any visible artifacts that would typically indica...
+
+[460] id4_id6_0002.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the voice-over, suggesting a high leve...
+
+[461] id10_id7_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with consistent lighting and no visible artifacts that would typically indicate a DeepFake. The subject's skin texture looks natural, ...
+
+[462] id13_id10_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview setting with a person speaking. The background and lighting are consistent throughout the frames, and there are no visible signs of m...
+
+[463] id12_id7_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a smooth and uniform skin texture without any visible pores or imperfections that are typically seen in real human skin. The eyes do n...
+
+[464] id6_id2_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which is typical for real footage. There are no noticeable artifacts o...
+
+[465] id2_id0_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, which is a common characte...
+
+[466] id2_id6_0002.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue. T...
+
+[467] id30_id28_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting on a couch with a cityscape and trees in the background. The individual appears to be speaking, but there are no significant visual anomalies...
+
+[468] id52_id50_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person sitting in a chair with a consistent background of sheer curtains and a view of greenery outside. The individual appears to be speaking, but there ar...
+
+[469] id49_id52_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent skin tone and texture throughout the frames. The eyes do not blink, which could be an indicator of a DeepFake due to the ...
+
+[470] id51_id50_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real recording of a person speaking. The individual's facial expressions and hand movements seem natural and consistent with typical human behavior....
+
+[471] id21_id3_0009.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with John Travolta. The timestamp and name overlay suggest it's from a recorded television show. There are no visible signs of digita...
+
+[472] id31_id16_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual appears to be speaking with natural facial expressions and movements that are consistent with human behavior. The lighting is even and there are no visible art...
+
+[473] id25_id28_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not show any signs of rapid or unnatural blinking...
+
+[474] id21_id20_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with a background that includes the text 'Be Cool'. The individual's facial expressions and mouth movements appear to be in sync with the au...
+
+[475] id10_id7_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink in a synchronized manner with the mouth mov...
+
+[476] id38_id30_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue th...
+
+[477] id35_id30_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepF...
+
+[478] id20_id9_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking directly to the camera. There are no visible signs of motion blur or inconsistencies in the background that would suggest a DeepFake. The li...
+
+[479] id25_id23_0010.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with a person speaking directly to the camera. There are no visible signs of motion blur, inconsistent lighting, or unnatur...
+
+[480] id17_id21_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview setting with a person speaking. There are no visible signs of motion blur or inconsistencies that would typically indicate a DeepFake...
+
+[481] id45_id47_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person with red balloons in the background. The individual appears to be speaking, but there's an inconsistency in the mouth movement and the position of th...
+
+[482] id1_id3_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, which is a common characte...
+
+[483] id27_id26_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, indicating a plausible sce...
+
+[484] id44_id42_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural hand gestures and facial expressions. The skin texture appears consistent throughout the frames, and there are no noticeable ar...
+
+[485] id57_id53_0006.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person standing in front of a building with a sign that reads 'Madison Municipal Building.' The individual appears to be speaking, and there is a consistent...
+
+[486] id43_id39_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Jessica Alba. The lighting is consistent and natural, there are no visible artifacts or unnatural movements that would suggest d...
+
+[487] id35_id16_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the face, which is typical for real footage. There are no visible signs of motion blur o...
+
+[488] id42_id40_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no visible signs of motion blur or inconsistencies in the skin texture that would typically indicate a DeepFake. The lighting...
+
+[489] id21_id2_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across the frames, with no visible signs of unnatural blending or distortion that would typical...
+
+[490] id37_id21_0000.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to be speaking with natural facial expressions and gestures that align with typical human behavior. The background image of the car stuck in a...
+
+[491] id29_id38_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with two individuals seated and speaking. The person on the left seems to be engaged in conversation, gesturing with their ...
+
+[492] id39_id44_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Jennifer Aniston. The lighting is consistent and natural, there are no visible artifacts or inconsistencies in her skin texture ...
+
+[493] id9_id6_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with natural facial expressions and movements. The lighting appears consistent throughout the frames, and there are no noticeable artifacts ...
+
+[494] id0_id1_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview with Aamir Khan, an actor and social activist, as indicated by the text overlay. The individual's gestures and expressions seem natur...
+
+[495] id31_id2_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows Sean Penn during an interview on CNN. There are no visible anomalies in the skin texture, eye blinking, or lip synchronization that would typically indicate a...
+
+[496] id38_id34_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a natural skin texture and realistic facial expressions. The eyes blink naturally, and there is no noticeable lip-syncing issue. The l...
+
+[497] id56_id57_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes blink naturally, and there is no noticeable lip-syncing ...
+
+[498] id52_id58_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepFake,...
+
+[499] id28_id4_0000.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural movement that aligns with human behavior. The eyes blink naturally, and there is no noticeab...
+
+[500] id22_id26_0005.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a standard interview setup with a person seated and speaking. There are no noticeable visual anomalies such as unnatural skin textures, inconsistent e...
+
+[501] id4_id30_0000.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames, with no visible signs of digital manipulation such as unnatural lighting...
+
+[502] id29_id32_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a natural skin texture and there are no visible signs of motion blur or inconsistencies that would typically indicate a DeepFake. The ...
+
+[503] id35_id20_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking at an event. There are no visible anomalies in the skin texture, eye blinking, or lip synchronization that would typically indicate a DeepFa...
+
+[504] id1_id2_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture across different frames, which is typical for real footage. There are no noticeable artifacts o...
+
+[505] id30_id3_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural eye blinking, which suggests that the video is likely real. The lighting is also consistent ...
+
+[506] id22_id25_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin texture and natural eye movement, which suggests that this could be a real recording. However, there's no visibl...
+
+[507] id39_id44_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a consistent and natural skin texture without any visible anomalies. The eyes do not blink, which could be an indicator of a DeepFake,...
+
+[508] id34_id29_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person holding and reading from a piece of paper while speaking. The background is a solid blue color with a light source that creates a gradient effect. Th...
+
+[509] id21_id28_0009.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with natural lighting and consistent skin texture across the frames. The subject's facial expressions and movements seem realistic, an...
+
+[510] id30_id4_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The person in the video appears to have a natural skin texture and realistic eye blinking. The lip movements seem synchronized with the speech, indicating a high level of det...
+
+[511] id25_id19_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be a real interview from Access Hollywood. The subject's facial expressions and movements seem natural and consistent with human behavior. There are no v...
+
+[512] id21_id4_0002.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking into a microphone with natural hand gestures and facial expressions. The lighting appears consistent across the frames, and there are no vis...
+
+[513] id17_id28_0001.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person seated at a table with a nameplate that reads 'CHRIS HEMSWORTH'. The individual appears to be speaking and there are bottles of what seems to be beer...
+
+[514] id6_id1_0007.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The individual in the video appears to have a consistent skin tone and texture throughout the frames. The eyes do not blink, which could be an indicator of a DeepFake. The mo...
+
+[515] id9_id2_0008.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking with subtitles that match their speech. The background appears consistent and there are no noticeable visual anomalies such as unnatural ski...
+
+[516] id8_id5_0008.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The speaker's facial expressions and hand gestures appear natural and consistent with typical human movement. The lighting is even and there are no visible artifacts or incon...
+
+[517] id37_id3_0004.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video shows a person speaking, and there are no obvious visual anomalies such as unnatural skin texture, inconsistent eye blinking patterns, or poor lip synchronization t...
+
+[518] id17_id2_0003.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: ```json
+{
+  "reasoning": "The video appears to be of high quality with natural lighting and a consistent background. The subject's skin texture looks realistic without any obvious signs of manipulatio...
+
