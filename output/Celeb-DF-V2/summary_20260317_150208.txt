@@ -1,0 +1,2609 @@
+Qwen3.5 Video Detection Results
+==================================================
+
+Dataset: Celeb-DF-V2
+Model: /data1/yangye/DF_Project/Qwen3-VL-8B-Instruct/weight
+Timestamp: 20260317_150208
+
+Metrics:
+  Total samples: 518
+  Correct: 328
+  Accuracy: 63.32%
+  Uncertain: 0
+
+  Real samples: 178 (accuracy: 4.49%)
+  Fake samples: 340 (accuracy: 94.12%)
+
+==================================================
+Detailed Results:
+
+[1] 00170.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a person seated against a plain white background, holding a printed Google search result. The subject's facial expressions, eye movements, and lip synchronization app...
+
+[2] 00208.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions and hand gestures appear natural and fluid. Skin texture and lighting are consistent with a filmed scene, showing no obvious artifacts or unnatural d...
+
+[3] 00063.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a young girl singing in front of a stone wall. The facial expressions and lip movements appear synchronized with the lyrics displayed on screen, suggesting lip-syncin...
+
+[4] 00024.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a real indoor environment. There are no ...
+
+[5] 00021.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking at a press conference with consistent lighting and natural facial movements including blinking and lip synchronization with speech. The background logo...
+
+[6] 00036.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject appears to be a man in formal attire speaking on a television set with stylized background lighting. His facial expressions, lip movements, and head orientation are consi...
+
+[7] 00202.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a news anchor in a studio setting with consistent lighting, natural skin texture, and realistic eye and lip movements. The background elements (cityscape, screen grap...
+
+[8] 00236.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking directly to the camera with natural facial movements, including blinking and lip synchronization consistent with speech. Skin texture appears realistic...
+
+[9] 00197.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a news anchor in a studio setting with a consistent background (San Francisco Bay Bridge) and professional lighting. The anchor's skin texture, eye blinking, and lip ...
+
+[10] 00133.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man seated on a talk show set, gesturing while speaking. His facial expressions, hand movements, and body language appear natural and consistent with live televisio...
+
+[11] 00213.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man seated at a press conference with consistent lighting, natural skin texture, and realistic facial movements including blinking and lip synchronization with spee...
+
+[12] 00011.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a backdrop that resembles the grand staircase of the Titanic. The lighting and shadows are consistent with a studio setup, and the woman'...
+
+[13] 00095.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a person being interviewed outdoors, wearing a purple beanie and shirt, with microphones in front of them. The background includes a chain-link fence, grass, and tree...
+
+[14] 00138.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject appears to be a man standing at a podium in what looks like a television studio set. The background has a consistent blue-tinted grid pattern with some graphic elements, ...
+
+[15] 00106.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movements, and lip synchronization appear natural and consistent with live human speech. Skin texture and lighting are uniform and realistic, wi...
+
+[16] 00194.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man in a suit speaking on what appears to be a television set with a cityscape background. His facial expressions, mouth movements, and hand gestures are natural an...
+
+[17] 00092.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man in formal attire speaking at a press event with microphones and branded backdrops. His facial expressions, blinking, and lip movements appear natural and synchr...
+
+[18] 00227.mp4
+    True: real | Pred: real | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated on a couch in a domestic setting. Her facial expressions and hand gestures appear natural and fluid, with consistent lip movement and blinking that ali...
+
+[19] 00244.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a news anchor in a studio setting with consistent lighting and professional background. The anchor’s facial expressions, eye blinking, and lip movements appear natura...
+
+[20] 00119.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man in a professional kitchen setting, wearing a chef's uniform. His facial expressions, eye movements, and lip synchronization appear natural and consistent with l...
+
+[21] 00082.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video features a woman speaking directly to the camera in a well-lit indoor setting. Her facial expressions, blinking, and lip movements appear natural and synchronized with spee...
+
+[22] 00188.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial movements, including blinking and lip synchronization that appear consistent with real human speech. Skin texture and lighting ar...
+
+[23] 00076.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman holding a microphone and speaking, with natural facial movements including lip synchronization with speech and subtle head and eye movements. Skin texture app...
+
+[24] 00047.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a person speaking and gesturing in a bedroom setting. The lighting is consistent and natural, with no obvious artificial or inconsistent illumination. Facial features...
+
+[25] 00168.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man in a purple shirt standing in an office environment. His facial expressions and mouth movements appear synchronized with speech, and his eyes blink naturally. S...
+
+[26] 00207.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a person in a forest setting, with natural lighting and consistent background. The subject’s facial features, including eye blinking and mouth movement, appear synchr...
+
+[27] 00193.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in a well-lit indoor setting with consistent background decor. Her facial expressions and lip movements appear natural and synchronized with speech. ...
+
+[28] 00061.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a whiteboard with handwritten text. His facial expressions, mouth movements, and hand gestures appear natural and synchronized with speech....
+
+[29] 00023.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a person speaking directly to the camera in an indoor setting. The lighting is consistent with natural light coming from a window, and shadows and reflections on the ...
+
+[30] 00048.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking directly to the camera in what appears to be a natural indoor setting. His facial expressions, blinking, and lip movements are consistent with real hum...
+
+[31] 00250.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a shirtless man speaking into a microphone in front of a branded backdrop. His facial expressions, blinking, and lip movements appear natural and synchronized with sp...
+
+[32] 00251.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a branded backdrop with the Apple TV+ logo and the word 'Dickinson'. Her facial expressions, lip movements, and hand gestures appear natu...
+
+[33] 00252.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a branded backdrop with consistent lighting and natural facial movements, including blinking and lip synchronization with speech. Skin text...
+
+[34] 00253.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking into a microphone in front of a branded backdrop. His facial expressions, blinking, and lip synchronization appear natural and consistent with real hum...
+
+[35] 00254.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking with natural hand gestures and facial expressions. His skin texture appears consistent with real human skin, and his eye blinking and lip movements are...
+
+[36] 00255.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking directly to the camera in a well-lit indoor setting. Her facial expressions, blinking, and lip synchronization appear natural and consistent with rea...
+
+[37] 00256.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman seated indoors with natural lighting from windows behind her. Her facial expressions, eye movements, and lip synchronization appear natural and consistent wit...
+
+[38] 00257.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject in the video appears to be a real person (actor Joaquin Phoenix) seated in front of a promotional poster for 'Joker'. His facial expressions, blinking, and mouth movement...
+
+[39] 00258.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking with natural hand gestures and consistent facial expressions. His skin texture and lighting appear realistic, with no obvious artifacts or unnatural di...
+
+[40] 00259.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent across the frame, with no visible ...
+
+[41] 00260.mp4
+    True: real | Pred: real | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking at a press conference with multiple microphones and branded backdrops (Los Angeles Lakers, UCLA Health, Spectrum SportsNet). His facial expressions, bl...
+
+[42] 00261.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man standing at a podium with consistent lighting and natural skin texture. His facial expressions and mouth movements appear synchronized with speech, and his eyes...
+
+[43] 00262.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman seated in front of a branded backdrop. Her facial expressions, eye movements, and mouth movements appear natural and synchronized with speech. Skin texture an...
+
+[44] 00263.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman in traditional attire seated indoors with consistent lighting and natural facial expressions. Her skin texture appears natural, and there are no visible artif...
+
+[45] 00264.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject’s facial expressions and mouth movements appear natural and synchronized with speech. Skin texture, lighting, and background elements (framed posters) are consistent and ...
+
+[46] 00265.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in front of vintage computer equipment. His facial expressions and mouth movements appear natural and synchronized with speech. Skin texture, lighting,...
+
+[47] 00266.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions, including blinking and lip movement that appear synchronized with speech. Skin texture and lighting are consistent wit...
+
+[48] 00267.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking directly to the camera, with consistent lighting and natural skin texture. Her facial expressions, lip synchronization, and eye movements appear flui...
+
+[49] 00268.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a bookshelf. His facial movements, including lip synchronization and blinking, appear natural and consistent with real human behavior. Skin...
+
+[50] 00269.mp4
+    True: real | Pred: real | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be an office setting. Her facial expressions, blinking, and lip movements are natural and synchronized with speech. Lighting is co...
+
+[51] 00270.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a real camera capture. There are no visi...
+
+[52] 00271.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man in a suit standing in front of a cityscape backdrop. His facial expressions and gestures appear natural, with consistent lighting and shadows across his face an...
+
+[53] 00272.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video features a man speaking against a plain white background. His facial expressions, lip synchronization, and eye movements appear natural and consistent with real human behav...
+
+[54] 00273.mp4
+    True: real | Pred: real | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in an office environment with consistent lighting and natural shadows. His facial expressions and mouth movements appear synchronized with speech, and ...
+
+[55] 00274.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking directly to the camera in a well-lit indoor setting. Her facial expressions, blinking, and lip movements appear natural and synchronized with speech....
+
+[56] 00275.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman walking through a well-lit, modern interior space. Her movements appear natural, with consistent lighting and shadows, and her facial expressions and lip move...
+
+[57] 00276.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking directly to the camera in a well-lit indoor setting. Her facial expressions, lip movements, and blinking appear natural and synchronized with speech....
+
+[58] 00277.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a real human subject filmed in a contr...
+
+[59] 00278.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a person with blue-streaked hair and a plaid shirt, speaking on what appears to be a TV talk show set. The lighting is consistent with studio lighting, and the backgr...
+
+[60] 00279.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man in a suit seated in front of a backdrop with the \"Aquaman\" movie logo. His facial expressions, hand gestures, and posture appear natural and consistent with a...
+
+[61] 00280.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and lip synchronization appear natural and consistent with live-action footage. Skin texture and lighting are uniform and realistic, w...
+
+[62] 00281.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject appears to be in a controlled studio setting with consistent lighting and background. Facial expressions, eye blinking, and lip movements appear natural and synchronized ...
+
+[63] 00282.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking on what appears to be a talk show set. Her facial expressions, lip movements, and hand gestures are natural and synchronized with speech. Skin textur...
+
+[64] 00283.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man seated on a talk show set with a cityscape backdrop. His facial expressions, blinking, and lip movements appear natural and synchronized with speech (though aud...
+
+[65] 00284.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman seated on a talk show set with a cityscape background. Her facial expressions, head movements, and hand gestures appear natural and fluid. Skin texture, light...
+
+[66] 00285.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject appears to be a woman seated in a studio setting with a cityscape background. Her facial expressions, blinking, and mouth movements are natural and synchronized with impl...
+
+[67] 00286.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject appears to be a real person standing in front of a blue curtain, likely on a talk show set. The lighting, shadows, and background are consistent with a studio environment...
+
+[68] 00287.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movements, and lip synchronization appear natural and consistent with live human behavior. Skin texture and lighting are coherent with studio li...
+
+[69] 00288.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial features and skin texture appear natural, with consistent lighting and subtle micro-expressions. Eye blinking and lip movement are synchronized with the audio (s...
+
+[70] 00289.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The woman's facial expressions and mouth movements appear synchronized with the audio (though audio is not provided, lip sync is consistent with speech), and her skin texture and lig...
+
+[71] id1_0007.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear consistent with a real video interview. Natural skin texture, subtle facial micro-expressions, and eye blinking patte...
+
+[72] id2_0008.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a close-up of actor Jake Gyllenhaal with natural skin texture, consistent lighting, and realistic facial micro-expressions. His eyes blink naturally, and there is no ...
+
+[73] id3_0001.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting with a patterned background. His facial expressions and mouth movements are natural and consistent with live spe...
+
+[74] id6_0005.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a talk show setting with a cityscape backdrop. His facial expressions, hand gestures, and lip movements are natural and synchroni...
+
+[75] id9_0000.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, lip movements, and eye blinking appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio setting, with no...
+
+[76] id11_0008.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman seated in front of a promotional backdrop for Disney's 'Beauty and the Beast.' Her facial expressions, hand gestures, and eye movements appear natural and flu...
+
+[77] id16_0011.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, lip synchronization, and eye movement appear natural and consistent with live television broadcast. Skin texture and lighting are uniform and realis...
+
+[78] id17_0000.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject appears to be a well-known actor (Chris Hemsworth) in a studio interview setting. His facial expressions, eye blinking, and lip movements are natural and synchronized wit...
+
+[79] id35_0008.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking at a podium with a microphone. The lighting is consistent with a stage setting, and the background has a red and black abstract design. The man's facia...
+
+[80] id39_0005.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Jennifer Aniston in what appears to be a live TV interview setting. The lighting, background, and camera angles are consistent with a professional studio environment....
+
+[81] id48_0000.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject appears to be a real person speaking in a controlled studio environment. Skin texture, lighting, and shadows are consistent with professional video production. Facial exp...
+
+[82] id32_0008.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview setting. His facial expressions, mouth movements, and blinking appear natural and synchronized with speech. Lighting...
+
+[83] id56_0009.mp4
+    True: real | Pred: real | ✓
+    Output: {
+  "reasoning": "The video appears to be a standard television interview clip from 'The Early Show' (CBS), featuring Keira Knightley promoting 'Pride & Prejudice'. The lighting, background, and camer...
+
+[84] id54_0007.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural-looking skin texture, consistent facial expressions, and subtle blinking and lip movements that appear synchronized with speech. Lighting is cons...
+
+[85] id37_0005.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video appears to show a man speaking in a controlled interview setting. The lighting is consistent with professional studio lighting, and the background is dark with a subtle gra...
+
+[86] id29_0008.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man seated in front of a backdrop with the text 'Fright Night'. His facial expressions, eye movement, and mouth movements appear natural and synchronized with speec...
+
+[87] id43_0006.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a studio interview setting. Her facial expressions, lip movements, and eye blinking appear natural and synchronized with speech...
+
+[88] id1_0006.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Brad Pitt in what appears to be an interview setting. The lighting is consistent with studio lighting, and his facial expressions and micro-movements (such as slight ...
+
+[89] id51_0001.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Gwyneth Paltrow in a studio setting with natural lighting and consistent background. Her facial expressions, eye blinking, and lip movements appear synchronized with ...
+
+[90] id31_0007.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Sean Penn in a CNN interview setting. His facial expressions, eye blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting a...
+
+[91] id2_0003.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject’s facial features appear natural with consistent skin texture and subtle micro-expressions. Eye blinking and head movements are fluid and synchronized with speech. Lighti...
+
+[92] id21_0009.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows John Travolta in what appears to be a studio interview setting. The lighting, background, and clothing are consistent with a real television interview from the 1990s....
+
+[93] id50_0003.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a natural indoor setting with consistent lighting and background. Her facial expressions, blinking, and lip movements are synch...
+
+[94] id21_0006.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a backdrop with the text 'BeCool'. The lighting is consistent with a studio setup, and the man's facial expressions, blinking, and lip move...
+
+[95] id44_0003.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be an interview setting. Her facial expressions and mouth movements are natural and synchronized with speech. Skin texture, lighti...
+
+[96] id36_0006.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man seated on a talk show set with a cityscape background. His facial expressions, hand gestures, and mouth movements appear natural and synchronized with speech. L...
+
+[97] id36_0008.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject appears to be a real person (actor Gary Oldman) in a natural interview setting. His facial expressions, blinking, and lip movements are consistent with natural human beha...
+
+[98] id1_0008.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject’s facial features, including skin texture, eye blinking, and lip movement, appear natural and consistent with real human expressions. The lighting is uniform and realisti...
+
+[99] id45_0003.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a studio or set with industrial-style background elements and a neon sign reading 'Atomic Blonde.' Her facial expressions, eye ...
+
+[100] id48_0003.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking against a plain black background. Her facial expressions, lip movements, and head gestures appear natural and synchronized with speech. Skin texture ...
+
+[101] id23_0001.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man in a suit and flat cap standing in front of a directory board. His facial expressions and lip movements appear natural and synchronized with speech (though no a...
+
+[102] id16_0010.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject’s facial expressions and eye movements appear natural, with consistent blinking and subtle micro-expressions. Skin texture and lighting are coherent with the outdoor back...
+
+[103] id31_0004.mp4
+    True: real | Pred: real | ✓
+    Output: {
+  "reasoning": "The video shows Sean Penn on a CNN news segment with natural lighting, consistent facial expressions, and realistic skin texture. His mouth moves in sync with speech, and his eyes bl...
+
+[104] id35_0000.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man seated in a studio setting, speaking and gesturing naturally. His facial expressions, eye movements, and mouth synchronization with speech appear consistent and...
+
+[105] id58_0002.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a studio setting with a cityscape background. Her facial expressions, lip movements, and eye blinks appear natural and synchron...
+
+[106] id30_0007.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with implied speech. Skin texture and lighting are consistent with a professional studio setup, s...
+
+[107] id12_0005.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a studio setting with consistent lighting and natural background elements (flowers, curtains). Her facial expressions, blinking...
+
+[108] id56_0002.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear natural and synchronized with speech. Skin texture, lighting, and shadows are consistent with a studio setting. There are no...
+
+[109] id33_0005.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, hand gestures, and eye movement appear natural and consistent with live-action footage. Skin texture and lighting are coherent with studio lighting,...
+
+[110] id29_0009.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Colin Farrell in a controlled studio setting with consistent lighting and natural skin texture. His facial expressions, blinking, and lip movements appear synchronize...
+
+[111] id13_0013.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Angelina Jolie at what appears to be an Oscar ceremony. Her facial expressions, lip movements, and hand gestures are natural and synchronized with speech. Skin textur...
+
+[112] id28_0009.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movements, and lip synchronization appear natural and consistent with real human behavior. Skin texture and lighting are coherent with indoor am...
+
+[113] id36_0000.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject appears to be a man speaking on a talk show set with a cityscape backdrop. His facial expressions, blinking, and mouth movements are natural and synchronized with speech....
+
+[114] id24_0009.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a professional studio set...
+
+[115] id39_0004.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Jennifer Aniston seated in a studio setting with consistent lighting and natural shadows. Her facial expressions, blinking, and lip movements appear synchronized with...
+
+[116] id27_0008.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview setting. His facial expressions, lip movements, and eye blinking appear natural and synchronized with speech. Skin t...
+
+[117] id11_0006.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject’s facial expressions and lip movements appear natural and synchronized with speech. Skin texture is consistent with real human skin, showing subtle variations and natural...
+
+[118] id19_0007.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Leonardo DiCaprio in what appears to be an interview setting. The lighting is consistent with studio or indoor interview setups, with soft, directional illumination a...
+
+[119] id37_0009.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Liam Neeson in an interview setting with consistent lighting, natural skin texture, and realistic eye and lip movements. His facial expressions and blinking appear sy...
+
+[120] id3_0008.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject appears to be Ryan Reynolds, and the video shows natural facial expressions, consistent lighting, and realistic skin texture. There is subtle movement of the eyes and mou...
+
+[121] id46_0000.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman seated on a couch with natural lighting and consistent shadows. Her facial expressions, head movements, and hand gestures appear fluid and synchronized with s...
+
+[122] id33_0008.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting with consistent lighting and natural background elements (brick wall, decorative jars). His facial expressions, ...
+
+[123] id8_0000.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be an interview or professional setting. Her facial expressions, lip movements, and eye blinks appear natural and synchronized wit...
+
+[124] id16_0007.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject’s facial expressions, eye movements, and mouth movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a professional studio ...
+
+[125] id1_0001.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man in formal attire speaking at a podium with a microphone. His facial expressions, mouth movements, and eye blinking appear natural and synchronized with speech. ...
+
+[126] id32_0002.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show or interview setting. His facial expressions, mouth movements, and hand gestures appear natural and synchronized with s...
+
+[127] id19_0005.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Leonardo DiCaprio in what appears to be an interview setting with a movie poster for 'The Aviator' in the background. His facial expressions, eye movements, and lip s...
+
+[128] id27_0009.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject’s facial features, skin texture, and lighting appear natural and consistent with a real interview or promotional video. Eye blinking and lip movements are synchronized wi...
+
+[129] id2_0001.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Jake Gyllenhaal in what appears to be a natural interview setting. His facial expressions, eye blinking, and lip movements are consistent with natural human behavior....
+
+[130] id13_0011.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in an outdoor setting with natural lighting and consistent background. Her facial expressions, blinking, and lip movements appear natural and synchro...
+
+[131] id49_0004.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a person seated in what appears to be a talk show set with a cityscape backdrop. The subject’s facial expressions, eye movements, and lip synchronization appear natur...
+
+[132] id57_0007.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in an indoor setting with natural lighting and consistent background elements. Her facial expressions, blinking, and lip movements appear synchronize...
+
+[133] id26_0008.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a promotional backdrop. His facial expressions, lip synchronization, and blinking appear natural and consistent with real human behavior. S...
+
+[134] id2_0004.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject’s facial features, skin texture, and lighting appear consistent with a real person in a controlled interview setting. Eye blinking and natural head movements are present,...
+
+[135] id36_0001.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movement, and lip synchronization appear natural and consistent with real human behavior. Skin texture and lighting are uniform and realistic, w...
+
+[136] id0_0001.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Aamir Khan in what appears to be an interview setting. His facial expressions, hand gestures, and lip movements are consistent with natural human behavior. The lighti...
+
+[137] id10_0007.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, blinking, and lip movement that appears synchronized with speech. Skin texture is smooth and consistent, with no vis...
+
+[138] id17_0002.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject’s facial expressions and hand gestures appear natural and fluid. Skin texture is consistent with real video footage, showing subtle lighting variations and natural shadow...
+
+[139] id4_0004.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man in formal attire speaking, with consistent lighting and natural facial movements. Skin texture appears normal, and there is no visible distortion or unnatural a...
+
+[140] id36_0002.mp4
+    True: real | Pred: real | ✓
+    Output: {
+  "reasoning": "The subject appears to be a man speaking on a talk show set, with consistent lighting, natural facial expressions, and realistic skin texture. His eyes blink naturally, his mouth mov...
+
+[141] id53_0003.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a studio setting with a cityscape background. Her facial expressions and mouth movements are natural and consistent with live s...
+
+[142] id25_0010.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio interview setting with a cityscape background. His facial expressions, blinking, and lip movements are natural and synch...
+
+[143] id51_0006.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman in a kitchen setting performing a simple action—pouring liquid into a glass. Her facial expressions, eye movements, and hand motions appear natural and synchr...
+
+[144] id22_0000.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Mark Wahlberg speaking and gesturing naturally. His facial expressions, blinking, and lip movements are synchronized with speech, appearing organic. Skin texture and ...
+
+[145] id10_0001.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a close-up of a woman with a Wonder Woman costume and tiara, set against a fiery background. The lighting and shadows are consistent with cinematic production, and th...
+
+[146] id6_0002.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man (Will Ferrell) seated on a talk show set with a white parrot perched on his shoulder. The parrot appears to be physically present and interacts naturally with t...
+
+[147] id12_0000.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a person seated in what appears to be an interview or documentary setting. The individual’s facial features, skin texture, and lighting are consistent with natural vi...
+
+[148] id35_0003.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting with a cityscape background. His facial expressions, mouth movements, and hand gestures appear natural and synch...
+
+[149] id3_0002.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject’s facial features, skin texture, and lighting appear natural and consistent with a real interview setting. Eye and mouth movements are synchronized with the spoken words,...
+
+[150] id31_0003.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Sean Penn speaking in what appears to be a studio interview setting. His facial expressions, blinking, and mouth movements are natural and synchronized with speech. S...
+
+[151] id52_0002.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking on what appears to be a talk show set. Her facial expressions, mouth movements, and hand gestures are natural and fluid. Eye blinking and head moveme...
+
+[152] id2_0002.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio interview setup,...
+
+[153] id44_0001.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking against a black background. Her facial expressions, lip movements, and hand gestures appear natural and synchronized with speech. Skin texture and li...
+
+[154] id8_0009.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a studio setting with blurred background audience. Her facial expressions, lip movements, and eye blinking appear natural and s...
+
+[155] id33_0002.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject’s facial expressions and mouth movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a real studio or indoor interview setu...
+
+[156] id50_0000.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman seated on a talk show set, speaking and gesturing naturally. Her facial expressions, lip movements, and hand gestures appear synchronized with speech, and the...
+
+[157] id40_0003.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in an indoor setting with consistent lighting and natural facial movements, including blinking and lip synchronization that appear authentic. Skin te...
+
+[158] id7_0006.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a studio setting. Her facial expressions, blinking, and lip movements are natural and synchronized with speech. Skin texture an...
+
+[159] id53_0007.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be an indoor workshop or garage setting. Her facial expressions, lip movements, and eye blinks appear natural and synchronized wit...
+
+[160] id43_0002.mp4
+    True: real | Pred: real | ✓
+    Output: {
+  "reasoning": "The subject’s facial features, skin texture, and lighting appear natural and consistent with a real studio interview setup. Eye blinking and head movements are fluid and synchronized...
+
+[161] id56_0000.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a static background with text overlay. Her facial expressions, lip movement, and eye blinking appear natural and synchronized with speech...
+
+[162] id13_0004.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Angelina Jolie in a CNN interview, with natural facial expressions, consistent lighting, and realistic skin texture. Her lip movements appear synchronized with speech...
+
+[163] id43_0001.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a person speaking in what appears to be an interview setting. The lighting and background are consistent with a studio environment, with no obvious visual artifacts s...
+
+[164] id20_0008.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows Tom Hanks speaking in what appears to be a staged or filmed setting with vintage typewriters and framed posters in the background. His facial expressions, lip synchro...
+
+[165] id28_0004.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking into a microphone in front of a promotional backdrop for 'Sherlock Holmes.' His facial expressions, mouth movements, and eye blinks appear natural and ...
+
+[166] id22_0009.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking and gesturing naturally. His facial expressions, blinking, and lip movements appear synchronized with speech. Skin texture and lighting are consistent ...
+
+[167] id53_0000.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be an interview setting. Her facial expressions, blinking, and lip movements are natural and synchronized with speech. Skin textur...
+
+[168] id50_0006.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video appears to be a standard interview segment with natural lighting, consistent background, and realistic facial expressions and movements. The woman’s skin texture, eye blink...
+
+[169] id32_0003.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking and gesturing naturally. His facial expressions, blinking, and lip movements are synchronized with speech, and the skin texture and lighting appear con...
+
+[170] id32_0006.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a news segment with a male presenter in a studio-like setting with display cases and artifacts in the background. The presenter's facial features, skin texture, and l...
+
+[171] id57_0003.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking indoors with natural lighting and consistent background elements (chandelier, wall decor, door). Her facial expressions, blinking, and lip movements ...
+
+[172] id37_0004.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movements, and mouth articulation appear natural and synchronized with implied speech. Skin texture and lighting are consistent with a professio...
+
+[173] id28_0007.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview setting. His facial expressions, mouth movements, and eye blinking are natural and consistent with live human speech...
+
+[174] id52_0001.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman seated in what appears to be a talk show set with a cityscape backdrop. Her facial expressions, blinking, and lip movements appear natural and synchronized wi...
+
+[175] id40_0009.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman seated in a director's chair in an opulent interior. Her facial expressions and gestures appear natural, with subtle head movements and a raised hand gesture ...
+
+[176] id51_0005.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman on stage speaking into a microphone, likely at an awards ceremony. Her facial expressions and mouth movements appear natural and synchronized with speech. Ski...
+
+[177] id34_0006.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show set with a cityscape background. His facial expressions and hand gestures are natural and fluid. Skin texture, lighting...
+
+[178] id42_0002.mp4
+    True: real | Pred: fake | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be an interview setting. Her facial expressions, blinking, and lip movements are natural and synchronized with speech. Skin textur...
+
+[179] id1_id0_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial features, including skin texture and lighting, appear consistent with a real person in a studio setting. The background collage of black-and-white photos is stat...
+
+[180] id1_id3_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features appear natural with consistent skin texture and subtle micro-expressions. Eye blinking and lip movement are synchronized with implied speech, though no ...
+
+[181] id1_id4_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a person speaking in what appears to be an interview setting. The subject’s facial expressions, blinking, and lip movements are natural and synchronized with speech. ...
+
+[182] id1_id9_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and eye movements appear natural, with consistent lighting and skin texture that shows no obvious artifacts or distortions. The background remains st...
+
+[183] id1_id16_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a person speaking in front of a background with multiple photos. The subject’s facial expressions, blinking, and lip movements appear natural and synchronized with sp...
+
+[184] id1_id17_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and consistent with real human behavior. Skin texture and lighting are uniform and realistic, with no visible arti...
+
+[185] id2_id0_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial expressions, eye movements, and lip synchronization appear natural and consistent with live human behavior. Skin texture and lighting are coherent with studio or...
+
+[186] id2_id3_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial features, skin texture, and lighting appear natural and consistent with a real interview setting. There is subtle natural movement of the eyes and mouth, includi...
+
+[187] id2_id9_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and micro-movements (such as slight head tilts and natural lip motion) appear consistent with real human behavior. Skin texture, lighting, and backgr...
+
+[188] id3_id1_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting with a patterned background. His facial expressions, lip movements, and head orientation appear natural and sync...
+
+[189] id3_id2_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting. His facial expressions and mouth movements are natural and synchronized with speech. Skin texture and lighting ...
+
+[190] id3_id4_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting with a patterned background. His facial expressions, eye movements, and mouth movements are natural and consiste...
+
+[191] id3_id6_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting with consistent lighting and background. His facial expressions, blinking, and lip movements are natural and syn...
+
+[192] id3_id9_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting with a patterned background. His facial expressions and mouth movements are consistent with natural speech, and ...
+
+[193] id3_id16_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial expressions and lip movements appear natural and synchronized with speech, with consistent lighting and realistic skin texture. There are no visible artifacts, u...
+
+[194] id4_id1_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with implied speech. Skin texture and lighting are consistent with a professional studio setup, s...
+
+[195] id6_id0_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show set with a cityscape backdrop. His facial expressions, hand gestures, and lip movements are natural and synchronized wi...
+
+[196] id6_id1_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show set with a city skyline backdrop. His facial expressions, hand gestures, and eye movements appear natural and consisten...
+
+[197] id6_id2_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and hand gestures appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio setting, with no...
+
+[198] id6_id3_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio setting, showing...
+
+[199] id6_id16_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show set with a cityscape backdrop. His facial expressions, hand gestures, and eye movements appear natural and consistent w...
+
+[200] id7_id10_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with implied speech. Skin texture and lighting are consistent with a filmed interview in a contro...
+
+[201] id7_id11_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear natural and synchronized with implied speech. Skin texture and lighting are consistent with a filmed interview in a theater ...
+
+[202] id7_id13_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear natural and synchronized with implied speech. Skin texture is consistent with real human skin, and there are no visible arti...
+
+[203] id9_id0_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and mouth movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio setting, with ...
+
+[204] id9_id1_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting with consistent lighting and natural background elements. His facial expressions, mouth movements, and eye blink...
+
+[205] id9_id2_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial expressions, eye movements, and lip synchronization appear natural and consistent with live human speech. Skin texture and lighting are uniform and realistic, wi...
+
+[206] id9_id3_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting. His facial expressions, lip movements, and eye blinks are natural and synchronized with speech. Skin texture an...
+
+[207] id9_id6_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting with consistent lighting and natural background elements. His facial expressions, lip movements, and eye blinkin...
+
+[208] id9_id16_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting. His facial expressions, lip movements, and eye blinking appear natural and synchronized with speech. Skin textu...
+
+[209] id10_id7_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and eye blinking appear natural and consistent with real human movement. Lip synchronization with speech is smooth and accurate. Lighting...
+
+[210] id10_id11_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear synchronized with speech, and skin texture and lighting are consistent with a studio setup. There are no visible artifacts, ...
+
+[211] id10_id12_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's skin texture appears smooth and natural, with consistent lighting and shadows across the face. Eye blinking and lip movement appear synchronized with speech, showing na...
+
+[212] id10_id13_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's skin texture appears natural with consistent lighting and subtle facial micro-expressions. Eye blinking and lip movement appear synchronized with speech, though the exa...
+
+[213] id10_id7_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a close-up of a woman with a Wonder Woman costume and headpiece, set against a fiery, apocalyptic background. Her facial features, including skin texture and lighting...
+
+[214] id10_id11_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a close-up of a woman with a Wonder Woman headband, set against a fiery background. Her facial features, including skin texture and eye movement, appear natural and c...
+
+[215] id10_id12_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a close-up of a woman with a Wonder Woman costume and headpiece, set against a fiery background. Her facial features, including skin texture and eye movement, appear ...
+
+[216] id10_id13_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial features, including skin texture and lighting, appear natural and consistent with cinematic lighting. Hair movement and background fire are dynamic and realistic...
+
+[217] id11_id7_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated in front of a promotional backdrop for Disney's 'Beauty and the Beast'. Her facial expressions, hand gestures, and lip movements appear natural and syn...
+
+[218] id16_id0_0011.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in a television studio setting. His facial expressions and mouth movements appear natural and synchronized with speech. Skin texture, lighting, and bac...
+
+[219] id16_id1_0011.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking on a TV news set with consistent studio lighting and natural facial movements, including blinking and lip synchronization with speech. Skin texture and...
+
+[220] id16_id2_0011.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video segment shows a man speaking in a studio setting with consistent lighting and natural skin texture. His facial movements, including blinking and lip synchronization with sp...
+
+[221] id16_id3_0011.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in a studio setting with consistent lighting and background. His facial expressions, blinking, and lip movements appear natural and synchronized with s...
+
+[222] id16_id6_0011.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking on a news set with consistent studio lighting and natural skin texture. His facial expressions, eye blinking, and lip synchronization appear fluid and ...
+
+[223] id17_id0_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial features, skin texture, and eye blinking appear natural and consistent with real human movement. Lip synchronization with speech is accurate, and lighting and sh...
+
+[224] id17_id1_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial features, skin texture, and lighting appear natural and consistent with a real studio interview setting. Eye and mouth movements are synchronized with speech, an...
+
+[225] id17_id2_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a live studio environment. Eye blinking and lip movements are synchronized with speech, a...
+
+[226] id17_id3_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a real studio interview setting. Eye blinking and lip movements are synchronized with spe...
+
+[227] id17_id6_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial features, skin texture, and lighting appear natural and consistent with a live studio interview. Eye and mouth movements are synchronized with speech, and there ...
+
+[228] id17_id9_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with speech, with consistent lighting and realistic skin texture. Background elements (street, ve...
+
+[229] id17_id16_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial features, skin texture, and lighting appear natural and consistent with a live studio interview. Eye blinking and lip movements are synchronized with speech, and...
+
+[230] id16_id20_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial expressions, eye movement, and lip synchronization appear natural and consistent with live human speech. Skin texture and lighting are coherent with studio light...
+
+[231] id17_id23_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a live studio interview. Eye blinking and lip movement are synchronized with speech, and ...
+
+[232] id3_id28_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features and skin texture appear natural, with consistent lighting and shadows across the face. Eye blinking and lip movements are synchronized with speech, show...
+
+[233] id35_id32_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Justin Timberlake on stage, speaking into a microphone with natural facial expressions and hand gestures. His skin texture, lighting, and shadows are consistent with ...
+
+[234] id30_id26_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated on a talk show set with natural lighting and consistent background. His facial expressions, hand gestures, and eye movements appear fluid and synchronize...
+
+[235] id16_id20_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show set with consistent studio lighting and natural background elements (plants, decor). His facial expressions, eye moveme...
+
+[236] id4_id20_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial expressions, eye blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a real studio or indoor i...
+
+[237] id26_id3_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and hand movements appear natural and consistent with live human behavior. Skin texture and lighting are uniform and realistic, with no visible artif...
+
+[238] id20_id31_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be an interview setting with consistent lighting and natural facial movements. His skin texture, eye blinking, and lip synchronization...
+
+[239] id6_id23_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show set with a cityscape backdrop. His facial expressions, hand gestures, and eye movements are natural and consistent with...
+
+[240] id9_id23_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking on what appears to be a talk show set. His facial expressions, mouth movements, and hand gestures are natural and synchronized with speech. Lighting is...
+
+[241] id32_id33_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show or interview setting. The lighting is consistent with studio production, with even illumination on the subject and a bl...
+
+[242] id16_id20_0012.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial expressions and eye movements appear natural, with consistent lighting and subtle micro-expressions. Skin texture and shadows are coherent with the environment, ...
+
+[243] id29_id30_0000.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show set, with consistent lighting and background. His facial expressions, blinking, and hand gestures appear natural and sy...
+
+[244] id3_id20_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated against a dark background, with consistent lighting and natural skin texture. His facial expressions, head movements, and blinking appear organic and syn...
+
+[245] id22_id27_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated at a table with visible equipment and cables. His facial expression and posture appear natural, with consistent lighting and shadows. Skin texture and ey...
+
+[246] id27_id21_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions, blinking, and lip synchronization consistent with live speech. Skin texture appears natural, lighting is consistent wi...
+
+[247] id29_id35_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated on a talk show set, speaking and gesturing naturally. His facial expressions, blinking, and lip movements appear synchronized with speech, and the lighti...
+
+[248] id21_id19_0005.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The subject appears to be a man speaking at a podium with consistent facial expressions and natural lip movements synchronized with speech. Skin texture and lighting are realistic, w...
+
+[249] id23_id26_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview setting. His facial expressions and mouth movements are natural and synchronized with speech. Skin texture and light...
+
+[250] id30_id35_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial features, skin texture, and lighting appear natural and consistent with a real studio interview setup. Eye blinking and lip movements are synchronized with speec...
+
+[251] id9_id26_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting. His facial expressions, blinking, and mouth movements are natural and synchronized with speech. Skin texture an...
+
+[252] id33_id32_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated on a talk show set with a cityscape backdrop. His facial expressions, eye movements, and mouth movements appear natural and synchronized with speech. Lig...
+
+[253] id30_id34_0003.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio interview setup, wit...
+
+[254] id29_id37_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in front of a backdrop with the text \"Fright Night\" and a stylized house and moon. The lighting is consistent with an interview or promotional setting,...
+
+[255] id35_id31_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a real studio interview setup. Eye blinking and lip synchronization with speech are smoot...
+
+[256] id37_id34_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Liam Neeson speaking in what appears to be an interview or promotional setting. His facial expressions, eye blinking, and mouth movements are natural and synchronized...
+
+[257] id26_id16_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and eye blinking appear natural and consistent with live human performance. Lip synchronization with speech is accurate, and lighting and...
+
+[258] id17_id23_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows actor Chris Hemsworth seated in front of a promotional backdrop for 'Thor: The Dark World.' His facial expressions, blinking, and lip movements appear natural and syn...
+
+[259] id6_id20_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show set with a cityscape backdrop. His facial expressions, hand gestures, and mouth movements are natural and synchronized ...
+
+[260] id1_id20_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject appears to be a well-known actor (Bradley Cooper) delivering a speech at an awards ceremony. His facial expressions, mouth movements, and eye blinks are natural and synch...
+
+[261] id1_id23_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Brad Pitt in what appears to be an interview setting from May 13, 2004, with consistent lighting and natural facial expressions. His skin texture, eye blinking, and l...
+
+[262] id37_id35_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio setting, and there a...
+
+[263] id4_id23_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movement, and lip synchronization appear natural and consistent with real human behavior. Skin texture and lighting are coherent with studio lig...
+
+[264] id17_id26_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a studio interview setting. Eye blinking and lip movements are synchronized with speech, ...
+
+[265] id20_id1_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Tom Hanks in a studio interview setting, with consistent lighting, natural skin texture, and realistic facial movements including blinking and lip synchronization wit...
+
+[266] id0_id26_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a studio setting with consistent lighting and natural shadows. His facial expressions and mouth movements are synchronized with the...
+
+[267] id38_id33_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in front of a stylized background with the text 'LA LA LAND' and a lamppost. The lighting, shadows, and background elements are consistent with a studio ...
+
+[268] id28_id35_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a movie poster background. His facial expressions and hand gestures appear natural and synchronized with speech. Skin texture, lighting, an...
+
+[269] id23_id35_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking on stage with subtitles in Italian. The lighting and background are consistent with a live event or awards show. The man’s facial expressions, lip move...
+
+[270] id6_id28_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man in a suit with a white parrot perched on his shoulder. The parrot appears to be stationary and positioned unnaturally, with no visible cage or perch mechanism. ...
+
+[271] id35_id28_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video features a man speaking in front of a colorful animated background. His facial expressions, lip movements, and eye blinks appear natural and synchronized with speech. Skin ...
+
+[272] id32_id31_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in a studio setting with consistent lighting and natural shadows. His facial expressions, blinking, and mouth movements appear synchronized with speech, ...
+
+[273] id38_id34_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated on a couch with a cityscape background, consistent with a talk show or interview setting. His facial expressions, head movements, and hand gestures appea...
+
+[274] id3_id28_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio setup, and there are...
+
+[275] id37_id28_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview setting. The background contains a stylized 'K19' graphic, which is likely promotional material. The lighting is con...
+
+[276] id1_id20_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a real video recording. Eye blinking and mouth movements are synchronized with speech, an...
+
+[277] id37_id31_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Liam Neeson speaking on stage, with consistent lighting and natural facial expressions. His skin texture, eye blinking, and lip movements appear synchronized with spe...
+
+[278] id30_id23_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a controlled indoor setting with consistent lighting and background. His facial expressions, blinking, and lip movements are natu...
+
+[279] id28_id26_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview or panel setting. His facial expressions and mouth movements are natural and synchronized with speech. Eye blinking ...
+
+[280] id2_id28_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and eye movements appear natural, with consistent blinking and slight head movements that align with typical human behavior. Skin texture and lightin...
+
+[281] id27_id24_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking and gesturing naturally. His facial expressions, eye blinking, and lip movements appear synchronized with speech. Skin texture and lighting are consist...
+
+[282] id30_id32_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Edward Norton seated on a talk show set with a cityscape background. His facial expressions, blinking, and lip movements appear natural and synchronized with speech. ...
+
+[283] id35_id31_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking on stage with consistent lighting, natural facial expressions, and synchronized lip movements. Skin texture appears realistic, and there are no visual ...
+
+[284] id4_id21_0004.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The video shows a close-up of a man speaking, with natural facial expressions and consistent lighting. His skin texture appears realistic, and his mouth moves in sync with speech. Ey...
+
+[285] id37_id21_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a dark background with the text 'COLD PURSUIT' on the left. The lighting is consistent with a studio or interview setup, and the man's faci...
+
+[286] id30_id21_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with speech. Skin texture, lighting consistency, and background elements (including the neon sign...
+
+[287] id16_id23_0011.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video segment shows a man speaking on a television news set with consistent studio lighting and natural facial movements, including blinking and lip synchronization with audio (i...
+
+[288] id9_id20_0002.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movements, and lip synchronization appear natural and consistent with real human behavior. Skin texture and lighting are uniform and realistic, ...
+
+[289] id6_id21_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and hand gestures appear natural and consistent with live-action video. Skin texture and lighting are consistent with studio lighting, and there are ...
+
+[290] id20_id19_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man in formal attire holding an award and speaking at a podium. His facial expressions, lip movements, and hand gestures appear natural and synchronized with speech...
+
+[291] id28_id4_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in front of a screen displaying movie stills and the word 'closer'. His facial expressions, eye movement, and hand gestures appear natural and consistent...
+
+[292] id35_id34_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject appears to be a man seated in a studio setting, likely on a talk show. His facial expressions and mouth movements are natural and synchronized with speech, and his eye bl...
+
+[293] id35_id26_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a real studio environment. Eye blinking and head movement are fluid and synchronized with...
+
+[294] id22_id28_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial expressions and hand gestures appear natural and fluid. Skin texture is consistent with real video capture, showing subtle motion and micro-expressions. Eye blin...
+
+[295] id30_id21_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in front of a golden bokeh background with text overlay. His facial expressions, blinking, and lip movements appear natural and synchronized with speech....
+
+[296] id24_id20_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject appears to be a real person (actor Jason Statham) in a studio setting. His facial expressions, blinking, and lip synchronization with speech are natural and consistent. S...
+
+[297] id4_id20_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a professional studio interview setup. T...
+
+[298] id2_id26_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Jake Gyllenhaal in what appears to be an interview setting. His facial expressions, blinking, and lip movements are natural and synchronized with speech. Skin texture...
+
+[299] id21_id6_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking at a podium with consistent facial expressions, natural lip movement synchronized with speech, and realistic eye blinking. The lighting and shadows on ...
+
+[300] id21_id9_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and consistent with speech, with subtle lip synchronization and natural blinking. Skin texture and lighting are co...
+
+[301] id22_id21_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows actor Mark Wahlberg in what appears to be an interview setting. His facial expressions, eye movements, and lip synchronization appear natural and consistent with live...
+
+[302] id22_id27_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows actor Mark Wahlberg in an interview setting, with consistent lighting, natural skin texture, and realistic facial movements including blinking and lip synchronization...
+
+[303] id23_id2_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with speech, with consistent lighting and realistic skin texture. There are no visible artifacts,...
+
+[304] id23_id3_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man (Jim Carrey) speaking in what appears to be an interview setting. His facial expressions, blinking, and lip movements are natural and synchronized with speech. ...
+
+[305] id24_id19_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movements, and lip synchronization appear natural and consistent with live-action television. Skin texture and lighting are consistent with stud...
+
+[306] id24_id21_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview setting. His facial expressions, blinking, and lip movements are natural and synchronized with speech. Skin texture ...
+
+[307] id24_id26_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, skin texture, and lighting appear natural and consistent with a real studio setup. The background equipment and lighting fixtures are detailed and p...
+
+[308] id25_id19_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with implied speech. Skin texture, lighting, and background are consistent with a studio setting....
+
+[309] id25_id24_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a person speaking in what appears to be a studio setting. The lighting is consistent with a professional setup, and the background is static and well-lit. Facial feat...
+
+[310] id27_id21_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview or talk setting. His facial expressions, mouth movements, and hand gestures are consistent with natural human behavi...
+
+[311] id27_id22_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking and gesturing, with natural facial movements including blinking and lip synchronization with speech. Skin texture appears consistent with real human sk...
+
+[312] id27_id25_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking and gesturing in a controlled indoor setting. His facial expressions, blinking, and lip movements appear natural and synchronized with speech. Skin tex...
+
+[313] id28_id3_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject appears to be a real person speaking into a microphone in front of a promotional backdrop. Facial expressions, mouth movements, and eye blinking appear natural and synchr...
+
+[314] id28_id6_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview setting. His facial expressions and mouth movements are natural and synchronized with speech. Skin texture, lighting...
+
+[315] id29_id32_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated on a talk show set, speaking and gesturing naturally. His facial expressions, eye blinking, and lip synchronization appear consistent with live speech. S...
+
+[316] id29_id37_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows actor Colin Farrell in a seated interview setting. His facial expressions, blinking, and head movements appear natural and consistent with human behavior. Skin textur...
+
+[317] id30_id20_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated on a talk show set, gesturing while speaking. His facial expressions, blinking, and hand movements appear natural and synchronized with speech. Skin text...
+
+[318] id30_id23_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio interview setup, sho...
+
+[319] id32_id33_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions, including blinking and lip movements that appear synchronized with speech. Skin texture and lighting are consistent wi...
+
+[320] id33_id38_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking and gesturing in what appears to be a studio talk show setting. His facial expressions, eye movements, and lip synchronization appear natural and consi...
+
+[321] id34_id33_0005.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The video shows Gerard Butler on a live TV interview (GMA), with natural lighting, consistent facial expressions, and realistic skin texture. His mouth moves in sync with speech, and...
+
+[322] id35_id31_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Justin Timberlake speaking at a formal event. His facial expressions, lip synchronization with speech, and natural hand gestures appear consistent with real human mov...
+
+[323] id49_id52_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated on a talk show set with a cityscape backdrop. Her facial expressions and hand movements appear natural, with consistent lighting and shadows. Skin text...
+
+[324] id9_id2_0006.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The subject’s facial expressions and mouth movements appear natural and synchronized with speech. Skin texture, lighting, and shadows are consistent with a studio setting. Eye blinki...
+
+[325] id7_id11_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated in a staged interview setting with consistent lighting, natural skin texture, and realistic eye and lip movements. Her gestures and facial expressions ...
+
+[326] id4_id37_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a studio or interview setting with natural lighting and consistent background. His facial expressions, eye movements, and lip synch...
+
+[327] id37_id38_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Liam Neeson in a studio interview setting with a cityscape backdrop. His facial expressions, eye movement, and lip synchronization appear natural and consistent with ...
+
+[328] id29_id30_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows actor Colin Farrell in a seated interview setting. His facial expressions, blinking, and lip movements appear natural and synchronized with speech. Skin texture and l...
+
+[329] id0_id6_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man with natural facial expressions and consistent lighting. His eyes blink normally, and his mouth moves in sync with speech, suggesting authentic movement. Skin t...
+
+[330] id0_id16_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a news-style backdrop with text overlays. The lighting and shadows are consistent with a studio setup. Facial features, skin texture, and e...
+
+[331] id31_id33_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking with natural head movements, blinking, and lip synchronization consistent with real speech. Skin texture and lighting appear consistent with a studio o...
+
+[332] id54_id49_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated in a studio setting, appearing to be part of a talk show. Her facial expressions, eye blinking, and mouth movements are natural and synchronized with s...
+
+[333] id0_id1_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear synchronized with speech, and skin texture and lighting are consistent with a studio environment. There are no visible art...
+
+[334] id21_id28_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show set with studio lighting and background elements consistent with a live broadcast. His facial expressions, eye movement...
+
+[335] id33_id29_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and head movements appear natural, with consistent lip synchronization and realistic eye blinking. Skin texture and lighting are coherent with the in...
+
+[336] id28_id0_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a real indoor environment...
+
+[337] id6_id9_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movements, and hand gestures appear natural and consistent with live-action television. Skin texture, lighting, and shadows are coherent with st...
+
+[338] id9_id0_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio environment, sho...
+
+[339] id26_id2_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions and blinking. The lighting and skin texture appear consistent with a real studio or interview setting. There are no obv...
+
+[340] id1_id3_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movement, and lip synchronization appear natural and consistent with live speech. Skin texture and lighting are uniform and realistic, without v...
+
+[341] id4_id6_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video appears to show a man speaking in what looks like a studio or warehouse setting with equipment in the background. His facial expressions, mouth movements, and eye blinking ...
+
+[342] id16_id28_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a real interview setting. Eye blinking and head movements are fluid and synchronized with...
+
+[343] id37_id35_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video appears to show a man speaking in front of a dark background with the text 'COLD PURSUIT' displayed. The lighting, facial expressions, and background are consistent with a ...
+
+[344] id19_id20_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man (Leonardo DiCaprio) in a controlled interview setting. His facial expressions, blinking, and lip movements appear natural and synchronized with speech. Skin tex...
+
+[345] id46_id41_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated in a chair, speaking and gesturing naturally. Her facial expressions, blinking, and lip movements appear synchronized with speech. Skin texture and lig...
+
+[346] id51_id57_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a live studio recording. Eye blinking and head movement are fluid and synchronized with t...
+
+[347] id29_id37_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking at a podium with natural facial expressions, consistent lip movements, and realistic eye blinking. The lighting and shadows are consistent with a live ...
+
+[348] id35_id23_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Justin Timberlake speaking at a podium with natural facial expressions, blinking, and lip synchronization consistent with live speech. Lighting and shadows are consis...
+
+[349] id34_id33_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking and gesturing in what appears to be a talk show setting. His facial expressions, blinking, and lip synchronization with speech appear natural and consi...
+
+[350] id1_id3_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video appears to show Brad Pitt in a studio interview setting. The lighting is consistent with professional studio lighting, with soft shadows and even illumination on his face. ...
+
+[351] id13_id10_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a close-up of Angelina Jolie during a CNN interview. Her facial expressions, lip movements, and eye blinking appear natural and synchronized with speech. Skin texture...
+
+[352] id56_id55_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Keira Knightley in what appears to be a studio interview setting, likely from a talk show ('The Early Show' logo visible). Her facial expressions, blinking, and lip m...
+
+[353] id25_id28_0010.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows actor Shia LaBeouf in a studio interview setting with a cityscape background. His facial expressions, blinking, and lip movements appear natural and synchronized with...
+
+[354] id20_id37_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Tom Hanks in a studio setting with consistent lighting and natural skin texture. His facial expressions and lip movements appear synchronized with the audio (though a...
+
+[355] id37_id29_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview setting. His facial expressions, blinking, and mouth movements are natural and synchronized with speech. Skin textur...
+
+[356] id56_id54_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking on a talk show set with consistent lighting and background. Her facial expressions, blinking, and hand gestures appear natural and synchronized with ...
+
+[357] id19_id20_0000.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, head movements, and lighting appear natural and consistent with a real interview or talk show setting. Skin texture and lighting transitions are smo...
+
+[358] id4_id28_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a real studio interview s...
+
+[359] id53_id58_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a person speaking in what appears to be an indoor setting with blurred background equipment. The subject’s facial expressions, lip movements, and eye blinking appear ...
+
+[360] id55_id57_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a movie poster. Her facial expressions and hand gestures appear natural and synchronized with speech. Skin texture, lighting, and backgro...
+
+[361] id24_id26_0004.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The subject appears to be a real person seated in a controlled interview setting. Facial expressions and head movements are natural and consistent with live human behavior. Lip synch...
+
+[362] id20_id0_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be an interview setting. His facial expressions, eye movements, and mouth movements are natural and consistent with human behavior. Li...
+
+[363] id37_id2_0009.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The video shows actor Liam Neeson seated in front of a promotional backdrop for the movie 'Run All Night.' His facial expressions, blinking, and mouth movements appear natural and sy...
+
+[364] id30_id26_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Edward Norton seated on a talk show set with a cityscape background. His facial expressions, blinking, and lip movements appear natural and synchronized with speech. ...
+
+[365] id16_id2_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movements, and lip synchronization appear natural and consistent with live human behavior. Skin texture is smooth and realistic, with no visible...
+
+[366] id26_id1_0002.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The subject's facial movements, including slight head tilts and hand gestures, appear natural. Skin texture and lighting are consistent with a studio environment. Eye blinking and li...
+
+[367] id30_id6_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a controlled interview setting. His facial expressions, blinking, and lip movements are natural and synchronized with speech. Ski...
+
+[368] id44_id41_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a studio setting. Her facial expressions, lip movements, and eye blinking appear natural and synchronized with speech. Skin tex...
+
+[369] id16_id2_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and hand gestures appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio setup, showing n...
+
+[370] id1_id16_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking against a dark background. His facial expressions and mouth movements appear natural and synchronized with speech. Skin texture and lighting are consis...
+
+[371] id16_id21_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject appears to be a man seated in a talk show setting with consistent lighting and background. His facial expressions, head movements, and hand gestures appear natural and sy...
+
+[372] id4_id0_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a backdrop with the 'Captain America: The First Avenger' logo. His facial expressions, blinking, and lip movements appear natural and synch...
+
+[373] id8_id0_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a person speaking with natural facial expressions and consistent lip movement that matches speech. The lighting is uniform and professional, typical of a studio setti...
+
+[374] id19_id23_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Leonardo DiCaprio seated on a talk show set, with natural lighting and consistent background elements (plants, studio decor). His facial expressions, blinking, and li...
+
+[375] id37_id3_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio or interview setting. His facial expressions and mouth movements are consistent with natural speech, and there are no ob...
+
+[376] id9_id16_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a background with repeated text. The man's facial expressions and mouth movements appear natural and synchronized with speech. Skin texture...
+
+[377] id47_id43_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated in a studio setting, with consistent lighting and natural skin texture. Her facial expressions and lip movements appear synchronized with the on-screen...
+
+[378] id16_id3_0009.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The subject's facial expressions, blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a nighttime outdoor scene, sh...
+
+[379] id26_id28_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and hand movements appear natural and consistent with real human behavior. Skin texture, lighting, and shadows are coherent across frames without obv...
+
+[380] id8_id3_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman in a studio setting, seated and engaged in conversation. Her facial expressions, mouth movements, and eye behavior appear natural and synchronized with speech...
+
+[381] id30_id28_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and hand gestures appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio setup, and there...
+
+[382] id27_id23_0008.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview or talk setting. His facial expressions and mouth movements are consistent with natural speech, and his eye blinking...
+
+[383] id28_id20_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a promotional backdrop for 'King Arthur: Legend of the Sword'. The lighting and shadows on his face are consistent with a studio setup, and...
+
+[384] id1_id2_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject appears to be speaking into a microphone with natural facial expressions and consistent lighting. Skin texture and facial features look authentic, with no visible artifac...
+
+[385] id46_id39_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated in a chair, speaking and gesturing naturally. Her facial expressions, blinking, and lip movements appear synchronized with speech, and skin texture and...
+
+[386] id37_id28_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Liam Neeson in what appears to be an interview or promotional setting. His facial expressions, eye blinking, and lip movements are natural and synchronized with speec...
+
+[387] id0_id3_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and head movements appear natural, with consistent lighting and realistic skin texture. There are no visible artifacts, unnatural eye blinking patter...
+
+[388] id4_id1_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a real video interview. Eye blinking and lip movement are synchronized with speech, showi...
+
+[389] id13_id7_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Angelina Jolie speaking with natural facial expressions, consistent lip synchronization with the subtitles, and realistic skin texture and lighting. There are no visi...
+
+[390] id50_id53_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking on what appears to be a talk show set. Her facial expressions, mouth movements, and hand gestures are natural and synchronized with speech. Skin text...
+
+[391] id50_id56_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated in a chair, speaking and gesturing naturally. Her facial expressions, eye blinking, and lip movements appear synchronized with speech, indicating reali...
+
+[392] id4_id21_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows actor Chris Evans speaking in front of a movie poster for 'Captain America: The First Avenger.' His facial expressions, blinking, and lip movements are natural and sy...
+
+[393] id23_id3_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions, including blinking and lip movement that appears synchronized with the audio. Skin texture and lighting are consistent...
+
+[394] id56_id51_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated against a plain background with consistent lighting and natural skin texture. Her facial expressions, blinking, and lip movements appear synchronized w...
+
+[395] id30_id3_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated on a talk show set with a cityscape background. His facial expressions, blinking, and head movements appear natural and consistent with live human behavi...
+
+[396] id28_id20_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in front of a screen displaying movie stills and the word \"closer.\" His facial expressions, eye movements, and hand gestures appear natural and consist...
+
+[397] id4_id20_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio or backstage setting with equipment in the background. His facial expressions, mouth movements, and eye behavior appear ...
+
+[398] id54_id58_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be an interview setting. Her facial expressions, blinking, and lip movements are natural and synchronized with speech. Skin textur...
+
+[399] id53_id57_0005.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and eye blinking appear natural and consistent with real human movement. Lip synchronization with speech is coherent, and lighting and sh...
+
+[400] id31_id33_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking against a dark background. His facial expressions, blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting a...
+
+[401] id0_id21_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial features appear natural, with consistent skin texture and subtle micro-expressions. Eye blinking and head movements are fluid and synchronized with speech. Light...
+
+[402] id6_id23_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movements, and hand gestures appear natural and synchronized with speech. Skin texture and lighting are consistent with studio lighting, and the...
+
+[403] id48_id45_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features and skin texture appear natural with consistent lighting and subtle micro-expressions. Eye blinking and lip movements are synchronized with speech, and ...
+
+[404] id46_id45_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a real video. Eye blinking and lip movements are synchronized with speech, showing no unn...
+
+[405] id28_id21_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in front of a screen displaying movie stills and the word \"closer.\" The man’s facial expressions, blinking, and hand gestures appear natural and consis...
+
+[406] id12_id10_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a studio setting with natural lighting and consistent background elements. Her facial expressions, lip movements, and eye blink...
+
+[407] id54_id56_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking on what appears to be a talk show set. Her facial expressions, lip movements, and hand gestures are natural and synchronized with speech. Skin textur...
+
+[408] id39_id47_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated in what appears to be a studio interview setting. Her facial expressions, lip movements, and eye blinking appear natural and synchronized with implied ...
+
+[409] id9_id3_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio setting with consistent lighting and background decor. His facial expressions, mouth movements, and hand gestures appear...
+
+[410] id35_id16_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Justin Timberlake speaking at a formal event, with consistent lighting, natural facial expressions, and realistic skin texture. His mouth movements are synchronized w...
+
+[411] id21_id2_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking into a microphone in what appears to be a staged or interview setting. His facial expressions, lip movements, and hand gestures appear natural and sync...
+
+[412] id12_id10_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated at a table with a wine glass, speaking directly to the camera. Her facial expressions and movements appear natural, with consistent lip synchronization...
+
+[413] id10_id13_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear natural and synchronized with speech, with consistent lighting and skin texture. There are no visible artifacts, unnatural b...
+
+[414] id20_id31_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial expressions and lip movements appear synchronized with speech, and skin texture and lighting are consistent with a real video recording. Background objects (type...
+
+[415] id0_id16_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture and consistent lighting, appearing to be in a live studio setting. His facial expressions and head movements are fluid and realistic, ...
+
+[416] id0_id16_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and head movements appear natural and consistent with real human behavior. Eye blinking and lip movement seem synchronized with implied speech, and s...
+
+[417] id2_id16_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a professional studio setup. Eye blink...
+
+[418] id13_id7_0012.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking into a microphone with headphones, in what appears to be an interview or promotional setting. Her facial expressions, lip movements, and eye blinking...
+
+[419] id37_id1_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a background that appears to be a movie or game scene. His facial expressions, lip movements, and eye blinks appear natural and synchronize...
+
+[420] id30_id28_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking on what appears to be a talk show set. His facial expressions, hand gestures, and head movements are natural and consistent with live human behavior. L...
+
+[421] id53_id52_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a studio setting with a blurred cityscape background. Her facial expressions and mouth movements are consistent with natural sp...
+
+[422] id54_id56_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be an interview setting. Her facial expressions, eye movements, and lip synchronization are natural and consistent with real human...
+
+[423] id3_id28_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview setting. His facial expressions, lip movements, and blinking appear natural and synchronized with speech. Skin textu...
+
+[424] id37_id4_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a real interview setting. Eye blinking and lip movement are synchronized with speech, and...
+
+[425] id28_id9_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be an interview setting with consistent lighting and natural shadows. His facial expressions, eye movements, and head orientation chan...
+
+[426] id4_id2_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a real studio interview s...
+
+[427] id25_id21_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man in a suit seated on a talk show set with typical studio lighting and background elements. His facial expressions, including smiling and speaking, appear natural...
+
+[428] id17_id3_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial expressions and movements appear natural, with consistent lip synchronization and eye blinking patterns. Skin texture and lighting are uniform and realistic, wit...
+
+[429] id2_id1_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial features, skin texture, and lighting appear natural and consistent with a real interview setting. Eye blinking and lip movements are synchronized with speech, an...
+
+[430] id3_id9_0003.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a real interview setting. Eye blinking and head movements are fluid and synchronized with...
+
+[431] id16_id6_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, blinking, and lip synchronization appear natural and consistent with live human behavior. Skin texture and lighting are uniform and realistic, with ...
+
+[432] id8_id6_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking against a plain black background. Her facial expressions, lip movements, and head gestures appear natural and synchronized with speech. Skin texture ...
+
+[433] id17_id16_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with speech. Skin texture, lighting, and shadows are consistent with a studio-lit environment. Ba...
+
+[434] id4_id26_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with implied speech. Skin texture, lighting, and background blur are consistent with a real filme...
+
+[435] id44_id45_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in what appears to be a studio setting. Her facial expressions and lip movements are natural and synchronized with speech. Skin texture and lighting ...
+
+[436] id0_id1_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking on a news broadcast with on-screen text in Hindi and English. The lighting, facial expressions, and lip synchronization appear natural and consistent w...
+
+[437] id57_id51_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking directly to the camera in what appears to be a natural indoor setting. Her facial expressions, blinking, and head movements are consistent with real ...
+
+[438] id34_id32_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video appears to be a real interview or news segment. The man’s facial expressions and mouth movements are natural and synchronized with the audio (though audio is not provided, ...
+
+[439] id32_id31_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a news segment with a reporter standing in an auction or museum-like setting. The reporter’s facial expressions, mouth movements, and hand gestures appear natural and...
+
+[440] id48_id41_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and hand gestures appear natural and consistent with live television interview settings. Skin texture and lighting are uniform and realistic, with no...
+
+[441] id4_id0_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man in formal attire, speaking or presenting. His facial expressions and head movements appear natural, with subtle blinking and lip movement that aligns with speec...
+
+[442] id21_id19_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows John Travolta in what appears to be a television interview or talk show setting. The lighting, background, and clothing are consistent with a real studio environment....
+
+[443] id45_id39_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a backdrop that appears to be a desert landscape with the title \"A MILLION WAYS TO DIE IN THE WEST\". The lighting and shadows on her fa...
+
+[444] id31_id30_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking against a dark background. His facial expressions and mouth movements appear natural and synchronized with speech. There are no visible skin texture an...
+
+[445] id27_id19_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a backdrop with the text 'THE TOWN'. The lighting is consistent with a studio interview setup, and the subject's facial expressions, blinki...
+
+[446] id23_id16_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be an interview setting. His facial expressions, blinking, and lip movements are natural and synchronized with speech. Skin texture ...
+
+[447] id58_id57_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated in an interview setting with natural lighting, consistent facial expressions, and realistic skin texture. Her eye blinking and head movements appear or...
+
+[448] id17_id2_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio setup, showing no obvious artif...
+
+[449] id28_id3_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a backdrop that appears to be a movie poster or set. The lighting, shadows, and skin texture appear natural and consistent with a real stud...
+
+[450] id23_id35_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows actor Jim Carrey in what appears to be an interview setting. His facial expressions, blinking, and mouth movements are natural and synchronized with speech. Skin text...
+
+[451] id4_id0_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features and skin texture appear natural, with consistent lighting and subtle micro-expressions. Eye blinking and lip movements are synchronized with speech, sho...
+
+[452] id17_id31_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in front of a movie poster for 'Thor: The Dark World.' The background is static and consistent with a promotional interview setup. The man’s facial expre...
+
+[453] id48_id47_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, blinking, and lip synchronization that matches speech. Skin texture appears consistent with real video capture, and ...
+
+[454] id50_id49_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a person seated in what appears to be a studio setting with consistent lighting and background elements. The subject’s facial expressions, hand movements, and lip syn...
+
+[455] id20_id1_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio interview setup,...
+
+[456] id16_id3_0010.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear natural and synchronized with speech (though no audio is provided for verification). Skin texture, lighting, and background ...
+
+[457] id23_id19_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Jim Carrey speaking at a podium during the G.A.T.E. Inaugural Event on June 4, 2009. His facial expressions, blinking, and lip movements appear natural and synchroniz...
+
+[458] id1_id3_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man in a static interview-style setting with consistent lighting and background. His facial expressions and head movements appear natural, with subtle blinking and ...
+
+[459] id43_id40_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video features a woman speaking directly to the camera in what appears to be a well-lit, staged indoor setting with tables and floral arrangements in the background. Her facial e...
+
+[460] id4_id6_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movements, and lip synchronization appear natural and consistent with real human behavior. Skin texture and lighting are coherent with the indoo...
+
+[461] id10_id7_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman standing at a podium with a microphone, likely at an awards ceremony, with a patterned backdrop. Her facial expressions, eye movement, and lip synchronization...
+
+[462] id13_id10_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and hand movements appear natural and fluid. Skin texture and lighting are consistent with a professional studio setup, showing no obvious artifacts ...
+
+[463] id12_id7_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and lighting appear natural and consistent with a live studio setup. The background cityscape is detailed and correctly lit for nighttime...
+
+[464] id6_id2_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with implied speech. Skin texture, lighting, and background consistency (studio set with city lig...
+
+[465] id2_id0_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking with natural head movements, blinking, and lip synchronization consistent with speech. Skin texture appears realistic, lighting is consistent with stud...
+
+[466] id2_id6_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, eye movements, and lip synchronization appear natural and consistent with live human speech. Skin texture and lighting are uniform and realistic, wi...
+
+[467] id30_id28_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Edward Norton seated on a talk show set with natural background lighting and consistent shadows. His facial expressions, blinking, and lip movements appear synchroniz...
+
+[468] id52_id50_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated in a chair with natural lighting from behind sheer curtains. Her facial expressions, blinking, and lip movements appear synchronized with speech, and s...
+
+[469] id49_id52_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a person speaking and gesturing naturally on what appears to be a talk show set. Facial expressions, mouth movements, and hand gestures are fluid and consistent with ...
+
+[470] id51_id50_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking on stage with natural facial expressions, blinking, and lip synchronization consistent with speech. Skin texture appears realistic, lighting is unifo...
+
+[471] id21_id3_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows John Travolta in what appears to be a studio interview setting. His facial expressions, eye movement, and mouth movements are natural and consistent with live human b...
+
+[472] id31_id16_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated on a talk show set with consistent lighting, natural skin texture, and realistic facial movements including blinking and lip synchronization with speech....
+
+[473] id25_id28_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a person speaking in what appears to be a studio setting with consistent lighting and background. The subject's facial expressions, lip movements, and head orientatio...
+
+[474] id21_id20_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial movements, including blinking and lip synchronization with speech, appear natural and consistent with real human behavior. Skin texture and lighting are uniform ...
+
+[475] id10_id7_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear natural and synchronized with speech, with consistent lighting and shadows across the face. Skin texture and hair look organ...
+
+[476] id38_id30_0006.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show setting with consistent lighting and background. His facial expressions, blinking, and lip movements are natural and sy...
+
+[477] id35_id30_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a colorful animated background. His facial features, skin texture, and lighting appear natural and consistent with a live-action recording....
+
+[478] id20_id9_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a bookshelf with vintage typewriters and framed posters. His facial expressions, blinking, and lip movements appear natural and synchronize...
+
+[479] id25_id23_0010.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio interview setting with a cityscape background. His facial expressions, blinking, and lip movements are natural and synch...
+
+[480] id17_id21_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject’s facial expressions, blinking, and lip movements appear natural and synchronized with speech. Skin texture and lighting are consistent with a studio setup, and there are...
+
+[481] id45_id47_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman surrounded by red balloons, speaking directly to the camera. Her facial expressions, lip movements, and eye blinking appear natural and synchronized with spee...
+
+[482] id1_id3_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio interview setting. His facial expressions, blinking, and mouth movements are natural and synchronized with speech. Skin ...
+
+[483] id27_id26_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man in what appears to be a studio interview setting. His facial expressions, head movement, and hand gesture (touching his hair) are natural and consistent with li...
+
+[484] id44_id42_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear synchronized with speech, and there are natural micro-expressions and blinking. Skin texture and lighting are consistent wit...
+
+[485] id57_id53_0006.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking outdoors in front of a building with visible signage. Her facial expressions, lip movements, and eye blinking appear natural and synchronized with sp...
+
+[486] id43_id39_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking into a microphone with natural facial expressions, consistent lip movement, and realistic skin texture. Lighting and shadows are consistent with a re...
+
+[487] id35_id16_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated on a talk show set, with natural lighting and consistent background elements (plants, set design, and the 'ellen' logo). His facial expressions, blinking...
+
+[488] id42_id40_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated in what appears to be an interview or panel setting. Her facial expressions, lip movements, and eye blinking appear natural and synchronized with speec...
+
+[489] id21_id2_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio interview setting. His facial expressions, eye blinking, and mouth movements are natural and synchronized with speech. S...
+
+[490] id37_id21_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, skin texture, and eye blinking appear natural and consistent with real human behavior. Lip synchronization with speech is accurate, and lighting matche...
+
+[491] id29_id38_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in front of a promotional backdrop for 'Fright Night.' The lighting, shadows, and background elements are consistent with a studio interview setup. The m...
+
+[492] id39_id44_0000.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The video shows Jennifer Aniston in a studio setting with consistent lighting and natural skin texture. Her facial expressions and hand gestures appear fluid and synchronized with sp...
+
+[493] id9_id6_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in a dimly lit, decorated indoor setting with foliage and string lights. His facial expressions, blinking, and lip movements appear natural and synchro...
+
+[494] id0_id1_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Aamir Khan in what appears to be a studio interview setting with consistent lighting and natural facial expressions. His skin texture, eye blinking, and lip movements...
+
+[495] id31_id2_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Sean Penn on a CNN broadcast, with consistent lighting, natural skin texture, and realistic eye and lip movements that match the spoken content. The background graphi...
+
+[496] id38_id34_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man seated in what appears to be a talk show set. His facial expressions, head movements, and hand gestures are natural and fluid. Lighting is consistent with studi...
+
+[497] id56_id57_0007.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking and gesturing on a talk show set with consistent lighting and background. Her facial expressions, eye movements, and hand gestures appear natural and...
+
+[498] id52_id58_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking in front of a screen with the word 'CAROL' displayed. Her facial expressions, mouth movements, and hand gestures appear natural and synchronized with...
+
+[499] id28_id4_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and mouth movements appear natural and synchronized with implied speech. Skin texture and lighting are consistent with a studio interview setup, with...
+
+[500] id22_id26_0005.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows actor Mark Wahlberg in an interview setting with consistent lighting and natural skin texture. His facial expressions and mouth movements appear synchronized with spe...
+
+[501] id4_id30_0000.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and lip movements appear natural and synchronized with speech. Skin texture, lighting, and shadows are consistent with a professional studio intervie...
+
+[502] id29_id32_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions and hand movements appear natural and consistent with live-action footage. Skin texture, lighting, and shadows align with studio lighting conditions....
+
+[503] id35_id20_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Justin Timberlake speaking at a podium with natural facial expressions, blinking, and lip synchronization consistent with live speech. Lighting and shadows are consis...
+
+[504] id1_id2_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features, including skin texture and eye blinking, appear natural and consistent with real human movement. Lip synchronization with any unseen audio (though not ...
+
+[505] id30_id3_0002.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The subject appears to be a real person in a studio interview setting. Lighting and shadows are consistent with professional studio lighting. Facial expressions, eye blinking, and he...
+
+[506] id22_id25_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial features appear consistent with natural human anatomy; skin texture and lighting are uniform and realistic. Eye blinking and head movement are natural and synchr...
+
+[507] id39_id44_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman seated in an interview-style setting with consistent lighting and natural depth of field. Her facial expressions, lip movements, and eye blinking appear synch...
+
+[508] id34_id29_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking directly to the camera against a plain blue background. His facial expressions and mouth movements are natural and synchronized with the audio. The lig...
+
+[509] id21_id28_0009.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows John Travolta in what appears to be an interview setting. His facial expressions and head movements are natural and consistent with live human behavior. The lighting,...
+
+[510] id30_id4_0001.mp4
+    True: fake | Pred: real | ✗
+    Output: {
+  "reasoning": "The video shows a man seated on a talk show set with a cityscape backdrop. His facial expressions, hand gestures, and mouth movements appear natural and synchronized with speech. Lig...
+
+[511] id25_id19_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in what appears to be a studio interview setting. His facial expressions and mouth movements are natural and synchronized with speech. Lighting is cons...
+
+[512] id21_id4_0002.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking into a microphone, with natural facial expressions, blinking, and lip synchronization consistent with speech. Lighting is consistent with a stage or ev...
+
+[513] id17_id28_0001.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows Chris Hemsworth at a press event with a nameplate and bottles on the table. His facial expressions, blinking, and hand movements appear natural and consistent with re...
+
+[514] id6_id1_0007.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking and gesturing in what appears to be a studio setting with a cityscape background. His facial expressions, blinking, and lip movements are natural and s...
+
+[515] id9_id2_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video features a man speaking directly to the camera with natural facial expressions, blinking, and lip synchronization consistent with speech. Skin texture appears realistic, li...
+
+[516] id8_id5_0008.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking at a podium with natural facial movements, including blinking and lip synchronization with the audio (as indicated by the Chinese subtitles). The lig...
+
+[517] id37_id3_0004.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a brick wall background. His facial expressions and mouth movements appear natural and synchronized with speech. Skin texture, lighting, an...
+
+[518] id17_id2_0003.mp4
+    True: fake | Pred: fake | ✓
+    Output: {
+  "reasoning": "The subject's facial expressions, skin texture, and lighting appear natural and consistent with a real interview setting. The background elements (flowers, lamp, curtains) are cohere...
+

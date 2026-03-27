@@ -1,0 +1,2925 @@
+Qwen3.5 Video Detection Results
+==================================================
+
+Dataset: FairTalking-Bench-test
+Model: /data1/yangye/DF_Project/Qwen3.5-9B/finetune/v9
+Timestamp: 20260320_164339
+
+Metrics:
+  Total samples: 581
+  Correct: 287
+  Accuracy: 49.40%
+  Uncertain: 0
+  AUC: 0.3851
+
+  Real samples: 291 (accuracy: 60.48%)
+  Fake samples: 290 (accuracy: 38.28%)
+
+==================================================
+Detailed Results:
+
+[1] 2724_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man adjusting his scarf and looking around. The lighting appears consistent, and there are no obvious artifacts or inconsistencies in skin texture, eye blinking, or...
+
+[2] 2878_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man with gray hair, glasses, and a mustache. His facial expressions and mouth movements appear natural, and there are no obvious artifacts or inconsistencies in ski...
+
+[3] 2751_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.9999 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with a natural smile, but upon closer inspection, there are subtle inconsistencies in her facial features. The skin texture appears overly smooth and lacks th...
+
+[4] 2860_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with highly symmetrical features, smooth skin texture, and consistent lighting. The eyes blink naturally, and the lip movements appear synchronized with the ...
+
+[5] 2837_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with a red headband and a school uniform, but there are no obvious visual anomalies such as skin texture issues, eye blinking irregularities, or lip synchron...
+
+[6] 1900_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking into a microphone. His facial expressions and mouth movements appear natural, with no obvious signs of lip-syncing issues or unnatural skin textures. T...
+
+[7] 2645_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a man in a chef's uniform with a white hat and red shirt. His facial expressions change from a neutral look to a wide smile, revealing his teeth. The skin texture app...
+
+[8] 2943_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man wearing a cap and a red shirt, smiling at the camera. The skin texture appears natural with visible pores and fine lines, and the lighting is consistent with an...
+
+[9] 2677_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a close-up of a person's face with natural skin texture, subtle lighting, and realistic eye movements. There are no obvious artifacts such as unnatural skin smoothing...
+
+[10] 2900_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[11] 2719_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with a severely injured face, including a large cut on the forehead and blood around the mouth. The lighting is dim, and there are no obvious visual anomalie...
+
+[12] 2705_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.9995 | ✗
+    Output: {
+  "reasoning": "The video shows a person's face in a dimly lit environment, with the text 'LOK DAGGER' visible at the bottom. The lighting is low, which can make it difficult to detect subtle anomal...
+
+[13] 2864_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with smooth, uniform skin texture and no visible pores or imperfections, which is unusual for real human skin. The lighting appears overly even and lacks natura...
+
+[14] 2568_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a close-up of a child's face with natural skin texture, consistent lighting, and realistic eye movement. There are no obvious artifacts such as unnatural skin smoothi...
+
+[15] 2884_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a consistent and natural facial expression, smooth skin texture, and realistic eye movements. There are no obvious artifacts such as unnatural blinking, mi...
+
+[16] 2817_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows a woman with long, dark hair. Her facial expressions and eye movements appear natural, with no obvious signs of digital manipulation. The lighting is consistent, an...
+
+[17] 2870_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+    "reasoning": "The video shows a person with makeup that appears to be applied in a realistic manner, including detailed eye makeup and lipstick. The skin texture looks natural, and there are no ...
+
+[18] 2703_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and consistent lip synchronization. The lighting appears even and there are no obvious artifacts or inconsi...
+
+[19] 2731_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with braided hair and a light blue shirt. The skin texture appears natural, and the lighting is consistent with an indoor setting. There are no obvious artif...
+
+[20] 2798_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[21] 2548_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+    "reasoning": "The video shows a baby with natural skin texture and realistic facial expressions. The lighting is consistent, and there are no obvious artifacts or inconsistencies in the eyes, mo...
+
+[22] 2827_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting and shadows appear consistent with real-world conditions, and ...
+
+[23] 2954_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural eye blinking, and proper lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facial movem...
+
+[24] 2776_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facial mo...
+
+[25] 1984_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts or inconsistencies in eye movement, lip synchro...
+
+[26] 2814_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a person wearing a bonnet and a pink outfit, with text overlays on their face. The skin texture appears smooth and lacks natural imperfections, which is common in dee...
+
+[27] 2007_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and realistic lip movements. There are no obvious artifacts or inconsistencies in lighting, shadows, o...
+
+[28] 2839_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with exaggerated facial expressions, particularly his eyes, which appear unnaturally wide and static. The skin texture is smooth and lacks natural imperfections...
+
+[29] 2425_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture, consistent eye movement, and realistic lip synchronization. There are no obvious artifacts or inconsistencies in lighting, sh...
+
+[30] 2728_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with a shaved head. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the lighting or shadows. The eyes blink nat...
+
+[31] 1961_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with a white cap and a yellow shirt. The skin texture appears natural, with no obvious signs of digital manipulation. The lighting is consistent, and ther...
+
+[32] 2758_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[33] 2016_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts such as unnatural skin smoothing, mismatch...
+
+[34] 2946_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a beard and mustache, wearing a green shirt. The lighting is dim, creating shadows on his face. His eyes are open and he appears to be looking directly at ...
+
+[35] 2914_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synch...
+
+[36] 2945_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with glasses smiling. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the facial features. The lighting is consistent...
+
+[37] 2010_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a child with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech or expression. There are no obvious artifacts such as unna...
+
+[38] 1864_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech. There are no obvious artifacts such as unnatural skin...
+
+[39] 2952_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech patterns. There are no obvious artifacts or inconsistencie...
+
+[40] 2782_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, realistic eye blinking, and consistent lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facial m...
+
+[41] 2598_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a turban and a beard. The skin texture appears natural, with no obvious signs of digital manipulation. The lighting is consistent, and there are no artifac...
+
+[42] 2009_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synch...
+
+[43] 2746_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a beard and short hair, smiling at the camera. The lighting is dim, creating shadows on his face. His skin texture appears natural, with visible pores and ...
+
+[44] 2783_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies...
+
+[45] 2676_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0017 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a serious expression, and there are no obvious visual anomalies such as skin texture inconsistencies, unnatural eye blinking, or lip synchronization issues...
+
+[46] 1819_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is even and realistic, with no obvious a...
+
+[47] 2797_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with glasses and a suit, speaking in front of a blurred background. The skin texture appears natural, with visible pores and fine lines. Eye blinking is smooth ...
+
+[48] 2949_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.9972 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with a black hat and pink lipstick. The skin texture appears smooth and even, which could be a sign of digital manipulation. The lighting is consistent, but t...
+
+[49] 1989_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synch...
+
+[50] 2769_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture and realistic lighting. Her facial features, including the eyes and mouth, appear consistent with real human anatomy. There are no o...
+
+[51] 2501_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with curly hair and glasses, wearing a green shirt. The lighting is consistent, and the skin texture appears natural. There are no obvious artifacts or incon...
+
+[52] 2795_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synch...
+
+[53] 1999_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies...
+
+[54] 2950_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is even and realistic, with no obvious ar...
+
+[55] 2788_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with glasses, and her facial expressions appear natural. There are no obvious anomalies in skin texture, eye blinking, or lip synchronization. The lighting is...
+
+[56] 2879_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0008 | ✓
+    Output: {
+  "reasoning": "The video shows a person with vibrant, unnatural makeup and hair, which could be part of a costume or artistic expression. However, there are no obvious signs of deepfake manipulatio...
+
+[57] 2814_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facia...
+
+[58] 2893_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with a green spiky wig and a blue shirt. The individual is making exaggerated facial expressions, including a wide smile and a scrunched-up face. The skin te...
+
+[59] 2026_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies that would suggest mani...
+
+[60] 2703_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with short brown hair and a red shirt. The skin texture appears natural, with visible pores and slight imperfections. The eyes blink naturally, and the mouth...
+
+[61] 1922_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent eye blinking, and realistic facial expressions. There are no obvious artifacts or inconsistencies in lighting, shadows, or...
+
+[62] 1956_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts such as unnatural skin smoothing, mismatc...
+
+[63] 2633_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting appears consistent, and there are no obvious artifacts or inc...
+
+[64] 2754_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young man with dark hair, wearing a maroon shirt. His hand is resting on his cheek, and he appears to be in a contemplative or thoughtful pose. The lighting is warm...
+
+[65] 2905_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman smiling, and upon close inspection, there are no obvious visual anomalies such as skin texture inconsistencies, unnatural eye blinking, or lip synchronization...
+
+[66] 2680_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[67] 2796_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows an elderly man wearing a top hat and a suit. The skin texture appears natural with visible wrinkles and age spots, which is consistent with an older individual. The l...
+
+[68] 2733_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a person wearing a face mask, and the focus is on their eyes. The eyes appear to blink naturally, and there are no obvious signs of digital manipulation such as unnat...
+
+[69] 2727_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking with a mask on, and the subtitles suggest he is discussing a topic related to 'sauce'. The visual quality appears consistent with real-world footage, a...
+
+[70] 2583_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0004 | ✓
+    Output: {
+  "reasoning": "The video shows a man with visible blood on his face and head, suggesting he has been injured. His facial expressions and the way he moves his mouth appear natural, and there are no ...
+
+[71] 2815_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent facial features, and realistic eye movements. There are no obvious artifacts or inconsistencies in lighting, shadows...
+
+[72] 2732_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[73] 2651_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a close-up of a person's face with exaggerated facial expressions, including wide eyes and an open mouth. The lighting is dim, which can obscure some details, but the...
+
+[74] 2409_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+    "reasoning": "The video shows a woman with natural skin texture and realistic facial features. Her eyes blink naturally, and her lips move in sync with her speech. The lighting is consistent, an...
+
+[75] 2920_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and lip movements that align with her speech. The lighting is even, and there are no obvious ar...
+
+[76] 1897_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts such as unnatural skin smoothing, mismatche...
+
+[77] 2903_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a bald head, glasses, and a gray beard. His facial expressions appear natural, with subtle movements of the mouth and eyes that align with typical human be...
+
+[78] 2839_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[79] 2942_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting is consistent, and there are no obvious artifacts or distorti...
+
+[80] 2920_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip movements that align with her speech. There are no obvious artifacts or inconsistencies in ...
+
+[81] 2869_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip movements that align with her speech. There are no obvious artifacts or inconsistencies in ...
+
+[82] 1876_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facial m...
+
+[83] 2849_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech. There are no obvious artifacts or inconsistencies in lig...
+
+[84] 2867_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a smooth, realistic skin texture and natural lighting. His facial features, including the eyes and mouth, appear consistent with real human movement. There...
+
+[85] 2691_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip movements that align with her speech. The lighting is even, and there are no obvious artifa...
+
+[86] 2865_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synchro...
+
+[87] 2652_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking into microphones, with visible logos on the microphones indicating media presence. The skin texture appears natural, and there are no obvious artifacts...
+
+[88] 1854_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts or inconsistencies in eye movement, lip synchro...
+
+[89] 2940_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with visible pores and fine lines. Eye blinking is smooth and consis...
+
+[90] 2897_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with any potential audio (though audio is not analyzed here). The...
+
+[91] 2755_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking into a microphone with natural facial expressions and movements. The skin texture appears realistic, and there are no obvious artifacts or inconsistenc...
+
+[92] 2786_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a beard and mustache, wearing a black shirt. The image is in black and white, which may affect the detection of certain anomalies. However, there are no ob...
+
+[93] 2718_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a black beanie and glasses, smiling at the camera. The skin texture appears natural, with visible pores and slight imperfections. The lighting is consisten...
+
+[94] 2852_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a cap, and upon close inspection, there are no obvious visual anomalies such as skin texture inconsistencies, unnatural eye blinking, or lip synchronizatio...
+
+[95] 2752_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is consistent across frames, and there a...
+
+[96] 2556_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture and realistic facial expressions. Her mouth movements are synchronized with her speech, and there are no obvious artifacts or incons...
+
+[97] 1986_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young man with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech. There are no obvious artifacts or inconsistencies in ...
+
+[98] 2928_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a static, unnatural smile that does not change or blink, which is a common sign of deepfake technology. The skin texture appears overly smooth and lacks na...
+
+[99] 2784_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsiste...
+
+[100] 1925_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a consistent and natural smile, no visible artifacts in skin texture, and smooth eye movements. Lighting appears even and realistic, with no signs of digit...
+
+[101] 2747_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a person wearing a straw hat in an outdoor setting. The skin texture appears natural, with visible pores and slight imperfections. The lighting is consistent with sun...
+
+[102] 1870_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with her speech. There are no obvious artifacts or inconsi...
+
+[103] 2926_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and proper lip synchronization. The lighting appears consistent, and there are no obvious artifacts or inco...
+
+[104] 2584_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young child wearing a white hat with goggles on top. The skin texture appears natural, and the lighting is consistent across the face. There are no obvious artifact...
+
+[105] 2770_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip ...
+
+[106] 2573_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a beard and mustache, wearing a suit. His facial expressions appear natural, with smooth transitions between frames. The lighting is consistent, and there ...
+
+[107] 2948_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a person wearing a headlamp, and the lighting appears consistent with the environment. The skin texture looks natural, and there are no obvious artifacts or inconsist...
+
+[108] 2812_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture and realistic facial expressions. Her eyes blink naturally, and her mouth movements are synchronized with her speech. The light...
+
+[109] 2864_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man holding a whiteboard with the word 'Collapse' written on it. The man's facial expressions and movements appear natural, with no obvious signs of digital manipul...
+
+[110] 2047_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with the audio (if any). There are no obvious artifacts s...
+
+[111] 2799_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts or inconsistencies in eye movement, lip synchroniz...
+
+[112] 2891_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person speaking with natural facial expressions, consistent eye blinking, and proper lip synchronization. The lighting and skin texture appear realistic, and there ...
+
+[113] 2748_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye blinking, and smooth lip movements that align with her speech. There are no obvious artifacts or inconsistencie...
+
+[114] 2883_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking outdoors with natural lighting and realistic skin texture. His facial expressions, including subtle movements of the mouth and eyes, appear consistent ...
+
+[115] 2802_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with smooth skin texture, natural eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in l...
+
+[116] 2924_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[117] 2793_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a consistent and natural appearance. His skin texture appears realistic, with no obvious signs of digital manipulation or artifacts. The lighting is even, ...
+
+[118] 2918_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man in a military uniform with no obvious visual anomalies such as skin texture issues, unnatural eye blinking, or lip synchronization problems. The lighting appear...
+
+[119] 2778_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies...
+
+[120] 2894_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman wearing a red hat with a flower on top. Her facial features, including skin texture and eye movement, appear natural. There are no obvious signs of digital ma...
+
+[121] 2855_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synch...
+
+[122] 2805_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a beard and short hair, wearing a blue jacket over a white shirt. The lighting is consistent, and there are no obvious artifacts or inconsistencies in skin...
+
+[123] 2021_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a baby with natural skin texture, consistent eye movements, and realistic facial expressions. There are no obvious artifacts or inconsistencies in lighting, shadows, ...
+
+[124] 2707_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person in a police uniform with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in ey...
+
+[125] 2843_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a noticeable cut on his forehead, which appears realistic in terms of blood and skin texture. However, upon closer inspection, there are subtle inconsisten...
+
+[126] 2757_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[127] 2854_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a static image of a man's face with no motion, blinking, or lip movement. There are no visual anomalies such as skin texture inconsistencies, unnatural lighting, or a...
+
+[128] 2731_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech. Lighting appears even and realistic, with no obvious artifa...
+
+[129] 2813_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy eating a sandwich. The skin texture appears natural, with no obvious signs of digital manipulation. The lighting is consistent, and the boy's facial expre...
+
+[130] 2961_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features, lip synchr...
+
+[131] 2939_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person wearing large black headphones and smiling. The skin texture appears natural, with visible pores and slight imperfections. The eyes blink naturally, and the ...
+
+[132] 2692_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye movement, and realistic lighting. There are no obvious artifacts or inconsistencies in facial features, blinkin...
+
+[133] 2742_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a green beanie and glasses, wearing a brown jacket. The skin texture appears natural, with visible pores and wrinkles. The lighting is consistent, and ther...
+
+[134] 2566_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a realistic facial expression and natural skin texture. The lighting appears consistent, and there are no obvious artifacts or inconsistencies in the eyes,...
+
+[135] 2832_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting appears consistent, and there are no obvious artifacts or incons...
+
+[136] 1996_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies...
+
+[137] 2889_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a person with elaborate face paint and floral decorations in their hair. The skin texture appears natural, with visible pores and freckles. The eyes blink naturally, ...
+
+[138] 2500_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synch...
+
+[139] 2601_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, realistic eye movements, and consistent lighting. There are no obvious artifacts or inconsistencies in facial features, lip syn...
+
+[140] 2554_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a person speaking into a microphone, with natural skin texture and realistic facial expressions. The lighting appears consistent, and there are no obvious artifacts o...
+
+[141] 2780_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.9999 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a static, unnatural smile that does not change or blink, which is a common sign of deepfake technology. The skin texture appears overly smooth and lacks na...
+
+[142] 2559_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural lighting, and consistent facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synchro...
+
+[143] 2691_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0032 | ✗
+    Output: {
+  "reasoning": "The video shows a man with glasses and a suit, but there are no obvious visual anomalies such as skin texture issues, eye blinking irregularities, or lip synchronization problems. Th...
+
+[144] 2668_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person speaking with natural facial expressions and movements. The skin texture appears realistic, and there are no obvious artifacts or inconsistencies in the ligh...
+
+[145] 2957_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with smooth, uniform skin texture and no visible pores or imperfections, which is unusual for real human skin. Her eyes do not blink naturally, and the lighti...
+
+[146] 2571_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a person wearing a top hat, but the lighting and shadows appear inconsistent with natural light sources. The skin texture looks overly smooth and lacks natural imperf...
+
+[147] 2689_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+    "reasoning": "The video shows a person with natural skin texture and realistic facial expressions. The lighting is consistent, and there are no obvious artifacts or inconsistencies in the eyes, ...
+
+[148] 2824_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with smooth skin texture, natural eye blinking, and lip movements that appear synchronized with speech. Lighting is consistent, and there are no obvious arti...
+
+[149] 2923_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows an elderly man with white hair and a serious expression. The skin texture appears natural, with visible wrinkles and age spots consistent with real human aging. Eye m...
+
+[150] 2955_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with a vibrant pink headscarf and a warm smile. Upon close inspection, the skin texture appears natural with visible pores and subtle imperfections. The light...
+
+[151] 2783_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[152] 2935_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions, consistent blinking, and proper lip synchronization. The lighting and background appear consistent with a real-world s...
+
+[153] 2637_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a child wearing a helmet, and the facial features, skin texture, and lighting appear natural. There are no obvious artifacts or inconsistencies in the eyes, mouth, or...
+
+[154] 2862_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man in a suit with a serious expression. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the facial features. The lightin...
+
+[155] 2025_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with a lightning bolt drawn on their forehead, which is an unusual and deliberate modification. The skin texture appears natural, and there are no obvious ar...
+
+[156] 2763_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with glasses and a beard, sitting in what appears to be a dimly lit room. The lighting is consistent, and there are no obvious artifacts or inconsistencies in t...
+
+[157] 2771_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with smooth skin texture, natural eye blinking, and consistent lip synchronization. The lighting appears even, and there are no obvious artifacts or inconsisten...
+
+[158] 2850_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a smooth, bald head and a neatly trimmed beard. His facial features appear natural, with no obvious distortions or inconsistencies in skin texture. The lig...
+
+[159] 2771_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, realistic eye movements, and consistent lighting. There are no obvious artifacts or inconsistencies in facial features or expressions...
+
+[160] 2776_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with a realistic facial expression and natural skin texture. There are no obvious artifacts or inconsistencies in the lighting, eye movement, or lip synchroni...
+
+[161] 2904_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts or inconsistencies in her movements, such as unn...
+
+[162] 2886_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synch...
+
+[163] 2916_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a person with smooth, uniform skin texture and natural lighting. Eye movements and blinking appear consistent with real human behavior. Lip synchronization seems accu...
+
+[164] 2797_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies...
+
+[165] 2845_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man in a suit with a serious expression. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the lighting or shadows. The man...
+
+[166] 2749_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies...
+
+[167] 2015_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye blinking, and smooth lip movements that align with her speech. There are no obvious artifacts or inconsistencie...
+
+[168] 2631_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with a red bandana and blue eyes, wearing a black tank top. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the fa...
+
+[169] 2432_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young child with face paint and braided hair. The skin texture appears natural, and the lighting is consistent with an indoor setting. There are no obvious artifact...
+
+[170] 2841_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a child wearing a knitted hat with ear flaps. The skin texture appears natural, with no obvious signs of digital manipulation. The lighting is consistent, and there a...
+
+[171] 2849_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man wearing a face mask, and there are no obvious visual anomalies such as skin texture issues, eye blinking problems, or lip synchronization errors. The lighting a...
+
+[172] 1928_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with vibrant red hair and blue eyeshadow, holding a purple object. The skin texture appears natural, and the lighting is consistent across the frame. There a...
+
+[173] 2926_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions and lip movements that align with her speech. The skin texture appears realistic, with no obvious artifacts or incons...
+
+[174] 2620_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[175] 2832_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with smooth skin texture, natural eye blinking, and consistent lip synchronization. The lighting appears even, and there are no obvious artifacts or inconsist...
+
+[176] 2575_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a close-up of a person's face with natural skin texture, realistic lighting, and consistent eye movement. There are no obvious artifacts or inconsistencies in facial ...
+
+[177] 2686_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies...
+
+[178] 1946_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in the eyes, lips, or ...
+
+[179] 2857_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a natural smile, consistent facial features, and realistic skin texture. There are no obvious artifacts or inconsistencies in eye movement, lip synchroniza...
+
+[180] 2448_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a person wearing a New York Yankees cap in what appears to be a public indoor space, likely a mall. The lighting is consistent with an indoor environment, and the bac...
+
+[181] 2809_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a person with an unnatural green eye color, which is not typical for human eyes. The skin texture appears smooth and lacks natural imperfections, suggesting digital m...
+
+[182] 2855_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsisten...
+
+[183] 2689_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a close-up of a person's face with natural skin texture, subtle lighting variations, and realistic eye movements. There are no obvious artifacts such as unnatural ski...
+
+[184] 2028_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a child with curly hair and a red shirt. The skin texture appears smooth and natural, with no visible artifacts or inconsistencies. The eyes blink naturally, and the ...
+
+[185] 2673_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with a headband, and her facial expressions and movements appear natural. There are no obvious visual anomalies such as skin texture issues, eye blinking irre...
+
+[186] 1991_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with highly stylized makeup, including bold blue eyeshadow and lipstick, and an ornate gold headpiece with a large blue gem. The skin texture appears smooth ...
+
+[187] 1779_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young man with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech. There are no obvious artifacts or inconsistencies in ...
+
+[188] 2664_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with long, wavy hair and a tattoo on her shoulder. Her skin texture appears smooth and natural, with no obvious signs of digital manipulation. The lighting is...
+
+[189] 2624_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[190] 2669_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with a hood and a striped scarf, smiling broadly. The skin texture appears natural, with visible pores and fine lines. The eyes blink naturally, and the teeth...
+
+[191] 2937_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[192] 2948_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with white hair, wearing glasses, a suit, and a red tie. The skin texture appears natural, with visible pores and fine lines consistent with an older individual...
+
+[193] 2946_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious signs of digital manipulation. Eye blinking and lip ...
+
+[194] 2803_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, realistic eye blinking, and proper lip synchronization. The lighting and background elements appear consistent with real-world condit...
+
+[195] 2747_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facial m...
+
+[196] 2808_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man wearing a cap and a hoodie, smiling at the camera. The skin texture appears natural with visible pores and slight imperfections. The lighting is consistent acro...
+
+[197] 2861_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip movements that align with her speech. There are no obvious artifacts or inconsistencies in ...
+
+[198] 2372_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a baby with natural skin texture, consistent eye movement, and realistic lighting. There are no obvious artifacts or inconsistencies in facial features or expressions...
+
+[199] 2959_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip synchronization. The lighting appears even and realistic, with no obvious artifacts or inco...
+
+[200] 2678_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man wearing a white hat with a red band. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the facial features. The lightin...
+
+[201] 2829_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and proper lip synchronization. The lighting appears even and realistic, with no obvious artifacts or inc...
+
+[202] 2792_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture and realistic facial expressions. The lighting appears consistent, and there are no obvious artifacts or inconsistencies in the eye...
+
+[203] 2858_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a beard and short hair, wearing a lanyard. The skin texture appears natural, with visible pores and slight imperfections. The lighting is consistent, and t...
+
+[204] 1905_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent facial expressions, and realistic eye movements. There are no obvious artifacts or inconsistencies in lighting, shad...
+
+[205] 2858_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.9466 | ✗
+    Output: {
+  "reasoning": "The video shows a person with a highly detailed and realistic cat-like appearance, including fur texture, pointed ears, and whiskers. The lighting and shadows are consistent, and the...
+
+[206] 2709_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in the movement or appear...
+
+[207] 2871_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a beard and long hair, wearing a blue shirt. The background includes a grassy area and a building. There are no obvious visual anomalies such as skin textu...
+
+[208] 2818_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features or expressi...
+
+[209] 2919_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman wearing a blue swim cap and a pink hoodie. Her facial expressions, including her smile and eye movements, appear natural and consistent with real human behavi...
+
+[210] 2800_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man wearing a hat and a fur-lined coat. The skin texture appears natural, with no obvious signs of digital manipulation. Eye blinking and facial expressions seem co...
+
+[211] 1964_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is even and realistic, with no obvious a...
+
+[212] 2775_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic facial expressions and natural skin texture. The lighting is consistent, and there are no obvious artifacts or inconsistencies in the movement of...
+
+[213] 2941_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and lip movements that align with speech. Skin texture appears realistic without digital artifa...
+
+[214] 2552_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a realistic facial expression and natural lighting. The skin texture appears smooth and consistent, and there are no obvious artifacts or inconsistencies i...
+
+[215] 2912_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies...
+
+[216] 2937_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a white cap in front of a large crowd, likely at a significant event. The skin texture appears natural, and there are no obvious artifacts or inconsistenci...
+
+[217] 2758_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a beard and mustache, wearing a white coat over a yellow shirt. The background appears to be a blue, possibly metallic or reflective surface. There are no ...
+
+[218] 1937_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+    "reasoning": "The video shows a person with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting appears consistent, and there are no obvious artifacts or i...
+
+[219] 2856_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a close-up of a man's face with no obvious visual anomalies such as skin texture inconsistencies, unnatural eye blinking, or lip synchronization issues. The lighting ...
+
+[220] 2866_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a beard and glasses, wearing a cap, in an outdoor setting. The skin texture appears natural, with visible pores and slight imperfections. The lighting is c...
+
+[221] 2807_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistenc...
+
+[222] 2910_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture, consistent eye movement, and realistic facial expressions. There are no obvious artifacts such as unnatural skin smoothing, m...
+
+[223] 2936_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a man in a suit and tie, speaking in what appears to be a formal setting with ornate architecture in the background. The skin texture looks natural, and there are no ...
+
+[224] 2702_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting and shadows appear consistent with real-world conditions, and th...
+
+[225] 2780_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man in a cowboy hat with a serious expression. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the lighting or shadows. T...
+
+[226] 2846_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with glasses and a green shirt. The skin texture appears natural, with no obvious signs of digital manipulation. The lighting is consistent, and there are no ar...
+
+[227] 2812_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip synchronization. The lighting is even, and there are no obvious artifacts or inconsistencie...
+
+[228] 2938_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows an elderly man with natural skin texture, realistic eye blinking, and consistent lip synchronization. The lighting appears even and natural, with no obvious artifacts...
+
+[229] 2850_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural lighting, and consistent facial expressions. There are no obvious artifacts or inconsistencies in the eye blinking, lip syn...
+
+[230] 2598_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a baby with natural skin texture, consistent eye blinking, and realistic lip movements. The lighting and shadows appear natural, and there are no obvious artifacts or...
+
+[231] 2859_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with braided hair and large hoop earrings. The skin texture appears natural, and the lighting is consistent across the frames. There are no obvious artifacts...
+
+[232] 2957_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions, consistent blinking, and lip movements that align with the audio (if available). Skin texture appears realistic withou...
+
+[233] 2519_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a baby with natural skin texture, consistent eye movement, and realistic facial expressions. There are no obvious artifacts or inconsistencies in lighting, shadows, o...
+
+[234] 2828_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with long black hair, wearing a maroon top. Her facial expressions and movements appear natural, with no obvious signs of deepfake manipulation such as unnatu...
+
+[235] 2917_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with red eyes, which is an unusual and unnatural feature for a human. The skin texture appears smooth and lacks the natural imperfections typically seen in real...
+
+[236] 1857_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts such as unnatural skin smoothing, mismat...
+
+[237] 2717_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synchro...
+
+[238] 2690_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a mustache and a serious expression. The skin texture appears natural, and the lighting is consistent with an outdoor setting. There are no obvious visual ...
+
+[239] 2538_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic eye movements. The background appears to be a real-world setting with no obvious digital artifa...
+
+[240] 2685_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with visible tears on his face, and the lighting and skin texture appear natural. There are no obvious artifacts or inconsistencies in the facial features, such...
+
+[241] 2632_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a close-up of a person's face with no obvious visual anomalies such as skin texture inconsistencies, unnatural eye blinking, or lip synchronization issues. The lighti...
+
+[242] 2765_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural lighting, and consistent facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synchro...
+
+[243] 1880_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[244] 2753_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[245] 2777_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features or expressi...
+
+[246] 2962_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a wide, unnatural smile that appears exaggerated and lacks the subtle muscle movements typical of a genuine smile. The skin texture is overly smooth, lacki...
+
+[247] 2785_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking on the phone with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye...
+
+[248] 2326_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts such as unnatural skin smoothing, misma...
+
+[249] 2914_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0005 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting and background appear consistent with real-world conditions. The...
+
+[250] 2825_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facial m...
+
+[251] 2803_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0009 | ✓
+    Output: {
+  "reasoning": "The video shows a man wearing red glasses, and the lighting is dim, which makes it difficult to discern fine details. However, there are no obvious visual anomalies such as unnatural...
+
+[252] 2909_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip movements. There are no obvious artifacts or inconsistencies in lighting or facial feature...
+
+[253] 2860_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.9999 | ✗
+    Output: {
+  "reasoning": "The video shows a person with a red hue on their face, which could be due to lighting or a filter. The skin texture appears smooth and lacks natural imperfections, which might indica...
+
+[254] 2827_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synchro...
+
+[255] 2746_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting and shadows appear consistent with real-world conditions. There ...
+
+[256] 2695_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a beard and short hair, looking upwards. The lighting is dim, creating shadows on his face. There are no obvious visual anomalies such as skin texture issu...
+
+[257] 2963_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting is consistent, and there are no obvious artifacts or distorti...
+
+[258] 2928_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is even and realistic, with no obvious ar...
+
+[259] 2757_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture and realistic facial expressions. Her eyes blink naturally, and her mouth movements are synchronized with her speech. The lighting a...
+
+[260] 2671_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0012 | ✗
+    Output: {
+  "reasoning": "The video shows a person with an unusual appearance, including large, elongated ears and a crown of leaves. The skin texture appears smooth and consistent, without any visible artifa...
+
+[261] 2838_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man in a dimly lit environment. The lighting is consistent, and there are no obvious artifacts such as unnatural skin textures, mismatched eye movements, or lip syn...
+
+[262] 2892_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent eye blinking, and lip synchronization that matches the audio (if available). Skin texture appears realist...
+
+[263] 2881_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[264] 2773_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with glasses, and his facial expressions and hand movements appear natural. There are no obvious artifacts or inconsistencies in skin texture, lighting, or eye ...
+
+[265] 2896_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious artifacts or inconsistencies. Eye blinking and lip...
+
+[266] 2931_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip movements that align with her speech. There are no obvious artifacts or inconsistencies in ...
+
+[267] 2899_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech patterns. Lighting appears even and realistic, with no obvio...
+
+[268] 1936_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with a shaved head wearing a blue jacket. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the facial features. ...
+
+[269] 2908_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with glasses, and upon close inspection, there are no obvious visual anomalies such as skin texture inconsistencies, unnatural eye blinking, or lip synchronizat...
+
+[270] 2794_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture and realistic facial expressions. The lighting appears consistent, and there are no obvious artifacts or inconsistencies in the eye...
+
+[271] 2737_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman smiling naturally with no obvious signs of digital manipulation. Skin texture appears consistent, eyes blink naturally, and lighting is uniform across the fac...
+
+[272] 2750_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting and shadows are coherent, and there are no ...
+
+[273] 2672_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech or expression. There are no obvious artifacts such a...
+
+[274] 2895_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with a white headscarf and gold earrings. The skin texture appears natural, with visible pores and subtle imperfections. Eye blinking is smooth and consistent...
+
+[275] 2629_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is even and realistic, with no obvious arti...
+
+[276] 2806_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young man with a serious expression, and the lighting is dim, creating a moody atmosphere. The skin texture appears natural, and there are no obvious artifacts or i...
+
+[277] 2551_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a close-up of a person's face under blue lighting. The skin texture appears smooth and lacks natural imperfections, which could indicate digital manipulation. The eye...
+
+[278] 2944_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that align with speech. Lighting appears even and realistic, with no obvious artifacts ...
+
+[279] 2930_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions and lip movements that align with her speech. The skin texture appears realistic, with no obvious artifacts or incons...
+
+[280] 2674_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young man with realistic skin texture, natural lighting, and consistent facial features. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[281] 2911_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent lighting, and realistic facial movements. There are no obvious artifacts or inconsistencies in eye blinking, lip synchroni...
+
+[282] 2665_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a bald head and a beard, wearing a purple shirt. The background includes a menu board with text. There are no obvious visual anomalies such as skin texture...
+
+[283] 2917_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man in a suit with a serious expression. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the facial features. The lightin...
+
+[284] 2837_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.9997 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a static, unnatural smile that does not change or blink, which is inconsistent with real human behavior. The skin texture appears overly smooth and lacks n...
+
+[285] 2036_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a child with natural skin texture, realistic eye movements, and consistent lighting. There are no obvious artifacts or inconsistencies in facial features, lip synchro...
+
+[286] 2947_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man wearing a red cap and an orange shirt. The skin texture appears natural, with visible pores and fine lines. The lighting is consistent, and there are no obvious...
+
+[287] 2896_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synch...
+
+[288] 2890_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a smooth, bald head and a neatly trimmed beard. His facial features appear natural, with consistent skin texture and lighting. The eyes blink naturally, an...
+
+[289] 1802_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with a highly polished and smooth skin texture, which is common in deepfake videos. The lighting appears consistent and even, without any natural shadows or h...
+
+[290] 2873_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synch...
+
+[291] 2666_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0006 | ✗
+    Output: {
+  "reasoning": "The video shows a man's face submerged in ice, with visible cuts and bruises on his skin. The lighting is dim, and the overall scene appears to be from a movie or a staged scenario. ...
+
+[292] 2929_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person wearing a turban and a jacket, with natural skin texture and lighting. The eyes blink naturally, and the lip movements appear synchronized with any potential...
+
+[293] 2892_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking, but there are no obvious visual anomalies such as skin texture issues, unnatural eye blinking, or lip synchronization problems. The lighting appears c...
+
+[294] 2701_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions and movements. Her skin texture appears realistic, and her eyes blink naturally. The lip synchronization with the sub...
+
+[295] 2791_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with smooth skin texture, natural eye blinking, and consistent lip synchronization. The lighting appears even and realistic, with no obvious artifacts or inco...
+
+[296] 2376_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a bald head and a serious expression. The skin texture appears natural, with visible pores and slight imperfections. The lighting is consistent, highlighti...
+
+[297] 2862_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with glasses and a striped shirt, smiling at the camera. The skin texture appears natural, with visible pores and fine lines. The eyes blink naturally, and the ...
+
+[298] 2650_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture and realistic facial expressions. Her eye movements and blinking appear consistent with real human behavior. The lighting is even, a...
+
+[299] 2949_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking, but there are several visual anomalies that suggest it might be a DeepFake. The skin texture appears overly smooth and lacks natural imperfections, ...
+
+[300] 2906_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions and lip movements that align with her speech. The skin texture appears realistic, with no obvious artifacts or incons...
+
+[301] 1948_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a child with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech or expression. There are no obvious artifacts such as unna...
+
+[302] 2826_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a red lei around his neck, smiling broadly. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the facial features....
+
+[303] 2580_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with smooth skin texture, natural eye blinking, and lip movements that appear synchronized with speech. Lighting is consistent, and there are no obvious arti...
+
+[304] 2801_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies...
+
+[305] 2867_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech. There are no obvious artifacts or inconsistencies in ...
+
+[306] 1977_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistenc...
+
+[307] 2902_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facial m...
+
+[308] 2523_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with smooth skin texture and natural lighting. The facial expressions and eye movements appear consistent with real human behavior. There are no obvious arti...
+
+[309] 2891_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and proper lip synchronization. The lighting appears consistent, and there are no obvious artifacts or inco...
+
+[310] 2627_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a green shirt, and his facial expressions and movements appear natural. There are no obvious visual anomalies such as skin texture issues, unnatural eye bl...
+
+[311] 2933_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious signs of digital manipulation. Eye blinking and li...
+
+[312] 2958_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[313] 2861_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a close-up of a man's face with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts or inconsistencies in the eye...
+
+[314] 2895_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting and shadows appear consistent with real-world conditions. There ...
+
+[315] 2681_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with smooth skin texture and natural lighting. The eyes blink naturally, and the lip movements appear synchronized with the speech. There are no obvious arti...
+
+[316] 2877_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies in...
+
+[317] 1912_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with her facial expressions. There are no obvious artifact...
+
+[318] 2876_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a mustache and gray hair, wearing a suit and tie. The skin texture appears natural, with visible pores and fine lines. The lighting is consistent, and ther...
+
+[319] 2729_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young man with smooth skin texture and natural lighting. His facial features, including eyes and mouth, appear consistent with real human expressions. There are no ...
+
+[320] 1975_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech. There are no obvious artifacts or inconsistencies in ...
+
+[321] 2543_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person wearing a beanie and glasses, with no obvious visual anomalies such as skin texture issues, unnatural eye blinking, or lip synchronization problems. The ligh...
+
+[322] 2960_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and lip movements that align with her speech. Skin texture appears realistic without digital ar...
+
+[323] 2848_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting appears consistent, and there are no obvious artifacts or inc...
+
+[324] 2682_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a smooth, almost plastic-like skin texture that lacks natural pores and fine lines. The lighting appears overly uniform and lacks the subtle shadows and hi...
+
+[325] 2741_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with short black hair and glasses. Her facial expressions and mouth movements appear natural, and there are no obvious artifacts or inconsistencies in skin te...
+
+[326] 2929_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting and shadows appear consistent with real-world conditions. There ...
+
+[327] 2720_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features or expressi...
+
+[328] 2002_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features, lip synchr...
+
+[329] 2840_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a mustache and a plaid shirt. The skin texture appears natural, with visible pores and slight imperfections. The eyes blink naturally, and the lighting is ...
+
+[330] 2794_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and consistent lip synchronization. Lighting appears even and natural, with no obvious artifacts or inconsi...
+
+[331] 2763_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural eye blinking, and consistent lighting. There are no obvious artifacts or inconsistencies in facial movements or lip synchro...
+
+[332] 2955_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and lip movements that align with her speech. Skin texture appears realistic without obvious di...
+
+[333] 2882_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies in lighting, facial move...
+
+[334] 2655_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person wearing a face mask, and the visual quality appears consistent with real-world footage. There are no obvious artifacts or inconsistencies in skin texture, li...
+
+[335] 2585_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip s...
+
+[336] 2830_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is consistent across frames, and there a...
+
+[337] 2844_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with curly hair, wearing a white top, and appears to be speaking or reacting emotionally. The skin texture looks natural, and there are no obvious artifacts o...
+
+[338] 1929_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts such as unnatural skin smoothing, mismatche...
+
+[339] 2932_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.9999 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a smooth, almost plastic-like skin texture that lacks natural pores and fine lines. The lighting appears inconsistent, with harsh shadows and highlights th...
+
+[340] 2960_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows a person wearing a red and blue striped beanie with the text 'The North Face' on it. The individual is smiling, revealing their teeth. The skin texture appears natu...
+
+[341] 2006_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies...
+
+[342] 2816_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[343] 2934_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with curly hair and a beard, wearing a blue shirt. The skin texture appears natural, with visible pores and slight imperfections. The eyes blink naturally, and ...
+
+[344] 2488_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with short hair and green earrings, standing in front of a backdrop that says 'GLOBE AWARDS'. The skin texture appears natural, and there are no obvious sign...
+
+[345] 2888_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture, realistic eye movement, and consistent lighting. There are no obvious artifacts or inconsistencies in facial features, blinki...
+
+[346] 2602_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture and realistic facial features. The lighting is consistent, and there are no obvious artifacts or inconsistencies in the child'...
+
+[347] 1726_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip ...
+
+[348] 2930_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[349] 2659_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy talking on a phone. The skin texture appears natural, and the lighting is consistent with a bathroom setting. There are no obvious artifacts or inconsiste...
+
+[350] 2604_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting and shadows are coherent, and there are n...
+
+[351] 2950_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a smooth, almost plastic-like skin texture that lacks natural pores and fine lines. The lighting appears overly uniform and artificial, which is not typica...
+
+[352] 2739_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a realistic facial structure, natural skin texture, and consistent lighting. There are no obvious artifacts or inconsistencies in eye movement, lip synchro...
+
+[353] 2699_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture and natural lighting. His facial expressions and movements appear smooth and consistent with real human behavior. There are no obvio...
+
+[354] 1923_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in the eyes, mouth mov...
+
+[355] 2853_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[356] 1951_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a close-up of a young child's face with no obvious visual anomalies such as skin texture inconsistencies, unnatural eye movements, or lip synchronization issues. The ...
+
+[357] 1930_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistenc...
+
+[358] 1732_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip s...
+
+[359] 2712_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with smooth skin and natural-looking features. Her eyes blink naturally, and her facial expressions appear consistent with real human behavior. There are no o...
+
+[360] 2800_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features, lip synchr...
+
+[361] 2648_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with highly detailed facial features, including natural skin texture, realistic eye movements, and consistent lighting. There are no obvious artifacts or inc...
+
+[362] 2358_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with short, dark hair and a neutral expression. The skin texture appears natural, with no obvious signs of digital manipulation or artifacts. The lighting is...
+
+[363] 2479_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features, lip sy...
+
+[364] 2951_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[365] 2945_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man in a suit and tie, speaking with natural facial expressions. The skin texture appears realistic, with visible pores and wrinkles. Eye blinking is natural, and l...
+
+[366] 2708_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl being interviewed, with natural skin texture and realistic facial expressions. The lighting is consistent, and there are no obvious artifacts or inconsis...
+
+[367] 2847_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a person making exaggerated facial expressions, including wide eyes and an open mouth. The skin texture appears smooth and consistent, with no obvious artifacts or in...
+
+[368] 2922_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0008 | ✗
+    Output: {
+  "reasoning": "The image shows a highly detailed, realistic-looking face with smooth skin texture and natural lighting. The eyes appear to be blinking naturally, and the facial features are consist...
+
+[369] 2818_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with realistic skin texture, natural lighting, and consistent facial expressions. There are no obvious artifacts such as unnatural skin smoothing, mismatc...
+
+[370] 2762_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with realistic skin texture and natural lighting. His facial expressions, including eye movement and mouth shape, appear consistent and synchronized. Ther...
+
+[371] 2702_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a baby with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech or expression. Lighting appears even and realistic for an i...
+
+[372] 2616_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a person's face in a dimly lit environment. The skin texture appears natural, with no obvious signs of digital manipulation or artifacts. The lighting is consistent, ...
+
+[373] 2852_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man sitting on a couch, and upon close inspection, there are no obvious visual anomalies such as skin texture inconsistencies, unnatural eye blinking, or lip synchr...
+
+[374] 2596_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural lighting, and consistent facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synchro...
+
+[375] 2841_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person wearing a face mask and glasses, with no obvious visual anomalies such as skin texture issues, unnatural blinking, or lip synchronization problems. The light...
+
+[376] 2898_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with a shaved head and blue earbuds, smiling at the camera. The skin texture appears natural, with visible pores and slight imperfections. The lighting is co...
+
+[377] 2833_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech patterns. Lighting appears even and realistic, with no ob...
+
+[378] 2708_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features, lip sy...
+
+[379] 2878_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts or inconsistencies in the eyes, mouth, or skin tha...
+
+[380] 2854_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with a hood covering her head. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the lighting or shadows. The eyes bl...
+
+[381] 2658_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in the eyes, lips, or ...
+
+[382] 2634_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip movements that align with her speech. There are no obvious artifacts or inconsistencies in ...
+
+[383] 2799_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with glasses, and there are no obvious visual anomalies such as skin texture issues, unnatural eye blinking, or lip synchronization problems. The lighting...
+
+[384] 2589_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a serious expression, and the lighting is dim, creating shadows on his face. The skin texture appears natural, and there are no obvious artifacts or incons...
+
+[385] 2951_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man with glasses and a suit, smiling at the camera. The skin texture appears natural, with visible pores and fine lines. The eyes blink naturally, and the lip synch...
+
+[386] 2844_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.9999 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a smooth, almost plastic-like skin texture that lacks natural pores and fine lines. The lighting appears overly uniform and artificial, which is not typica...
+
+[387] 2956_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synch...
+
+[388] 2847_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a person with a highly stylized appearance, including elaborate makeup and a purple headscarf. The skin texture appears smooth and consistent, with no obvious artifac...
+
+[389] 2721_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person wearing a face mask, which is common in public settings during health crises. The individual's eyes blink naturally, and the lighting appears consistent with...
+
+[390] 2901_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic eye movements. Her facial expressions and lip synchronization appear genuine, with no obvious ar...
+
+[391] 2907_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features, lip synchr...
+
+[392] 2940_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies in lighting, facial move...
+
+[393] 2842_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with realistic skin texture, natural lighting, and consistent facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synch...
+
+[394] 2744_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistenc...
+
+[395] 2913_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facial m...
+
+[396] 2865_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man talking on the phone. The skin texture appears natural, with visible pores and slight imperfections. The eye blinking is smooth and consistent with natural beha...
+
+[397] 1958_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts or inconsistencies in her movements, such a...
+
+[398] 1942_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye blinking, and smooth lip movements that align with her speech. There are no obvious artifacts or inconsistencie...
+
+[399] 2614_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a person wearing a beanie and speaking. The skin texture appears natural, with no obvious signs of digital manipulation. Eye blinking and lip synchronization seem con...
+
+[400] 2941_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a person with traditional attire, including a colorful headpiece and neck rings. The skin texture appears natural, with visible wrinkles and pores. The eyes blink nat...
+
+[401] 2943_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[402] 2885_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facial m...
+
+[403] 2836_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent lighting, and realistic facial movements. There are no obvious artifacts or inconsistencies in the eyes, lips, or skin tha...
+
+[404] 2608_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking outdoors, with natural lighting and background elements like trees, buildings, and people. Her facial expressions, eye movements, and lip synchroniza...
+
+[405] 2725_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a mustache and long hair, wearing a pink suit jacket over a white shirt. The background includes greenery and a decorative stand with red berries. The man'...
+
+[406] 1976_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and proper lip synchronization. There are no obvious artifacts or inconsistencies that suggest digital mani...
+
+[407] 2805_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a beard and glasses speaking. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the facial features. The lighting ...
+
+[408] 1847_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features, hair, ...
+
+[409] 2751_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural lighting, and consistent facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synchro...
+
+[410] 2781_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture and natural lighting. His facial expressions and movements appear smooth and consistent with real human behavior. There are no obvio...
+
+[411] 2890_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts such as unnatural skin smoothing, mismatched ...
+
+[412] 2621_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and proper lip synchronization. The lighting and shadows appear consistent with real-world conditions, and ...
+
+[413] 1769_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young man with red hair and blue eyes. The skin texture appears natural, with visible pores and slight imperfections. The lighting is consistent across the face, an...
+
+[414] 2793_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies...
+
+[415] 1933_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies...
+
+[416] 2831_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting and background elements appear consistent with real-world condit...
+
+[417] 2913_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking in front of a building that resembles the Lincoln Memorial. The skin texture appears natural, with no obvious artifacts or inconsistencies. Eye blinkin...
+
+[418] 2875_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with curly hair smiling and laughing. The skin texture appears natural, with visible pores and slight imperfections. The eyes blink naturally, and the mouth m...
+
+[419] 2714_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a mustache and dark hair, wearing a white shirt. The background consists of yellow and red curtains. There are no obvious visual anomalies such as skin tex...
+
+[420] 2810_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with short, curly hair and a serious expression. The lighting is dim, which can make it harder to detect subtle anomalies. However, the skin texture appears ...
+
+[421] 2420_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with any potential audio. The lighting is warm and consiste...
+
+[422] 2675_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person wearing a red and white striped beanie, standing in an urban environment. The skin texture appears natural, with no obvious signs of digital manipulation. Ey...
+
+[423] 1963_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye blinking, and smooth lip movements that align with her speech. There are no obvious artifacts or inconsistencie...
+
+[424] 2956_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a bald head and a beard, wearing a suit and tie. The skin texture appears natural, with visible pores and fine lines. The eyes blink naturally, and the lip...
+
+[425] 2777_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and proper lip synchronization. The lighting appears consistent, and there are no obvious artifacts or inco...
+
+[426] 2641_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl speaking naturally with consistent facial expressions and lip movements that match the audio. There are no obvious artifacts such as unnatural skin textu...
+
+[427] 2011_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye blinking, and smooth lip movements that align with her facial expressions. There are no obvious artifacts or in...
+
+[428] 2600_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a young man with natural skin texture and realistic facial expressions. The lighting appears consistent, and there are no obvious artifacts or inconsistencies in the ...
+
+[429] 2834_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy on the phone, with natural skin texture and realistic facial expressions. There are no obvious artifacts or inconsistencies in lighting, eye movement, or ...
+
+[430] 2927_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is even and realistic, with no obvious ar...
+
+[431] 2768_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young woman with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features, lip s...
+
+[432] 2635_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.9770 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a pot covering his mouth, which is an unusual and potentially suspicious setup. The lighting and shadows appear consistent, but the man's facial expression...
+
+[433] 2766_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with realistic skin texture, natural lighting, and consistent facial features. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[434] 2753_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with realistic skin texture, natural lighting, and consistent facial features. There are no obvious artifacts or inconsistencies in the movement or appearanc...
+
+[435] 2958_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with wet hair and a star-shaped hair clip. Her skin texture appears natural, and her eyes blink naturally. The lighting is consistent, and there are no o...
+
+[436] 2764_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and proper lip synchronization. The lighting appears consistent, and there are no obvious artifacts or inco...
+
+[437] 2749_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a baby with natural skin texture, consistent eye movement, and realistic facial expressions. There are no obvious artifacts or inconsistencies in lighting, shadows, o...
+
+[438] 2748_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[439] 2828_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a beard and short hair, wearing a blue sweater. The skin texture appears natural, with visible pores and slight imperfections. The eyes blink naturally, an...
+
+[440] 1993_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a child wearing a fur hat, and the facial features appear natural. The skin texture is consistent with that of a real child, and there are no obvious artifacts or inc...
+
+[441] 2618_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a man in an orange safety vest with no obvious visual anomalies such as skin texture issues, unnatural blinking, or lip synchronization problems. The lighting and bac...
+
+[442] 1882_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a child with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts such as unnatural skin smoothing, mismatched eye...
+
+[443] 2696_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and proper lip synchronization. The lighting appears consistent, and there are no obvious artifacts or inco...
+
+[444] 2694_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with glasses, and upon close inspection, there are no obvious visual anomalies such as skin texture inconsistencies, unnatural eye blinking, or lip synchronizat...
+
+[445] 1971_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with the audio (if any). There are no obvious artifacts s...
+
+[446] 2851_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that align with her speech. The lighting and shadows appear realistic, and there are no ...
+
+[447] 2922_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man in a suit and tie, speaking directly to the camera. The skin texture appears natural, with no obvious signs of digital manipulation or artifacts. Eye blinking a...
+
+[448] 2759_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural lighting, and consistent facial features. There are no obvious artifacts or inconsistencies in eye movement, lip synchroniz...
+
+[449] 2505_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with any potential audio (though audio is not analyzed he...
+
+[450] 2822_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a realistic skin texture and natural lighting. His facial features, including the eyes and mouth, appear consistent with real human anatomy. There are no o...
+
+[451] 2810_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, realistic facial expressions, and consistent lighting. There are no obvious artifacts or inconsistencies in eye movement, lip synchro...
+
+[452] 2716_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young man with short, styled hair and a chain necklace. His facial features appear natural, with smooth skin texture and realistic lighting. The eyes blink naturall...
+
+[453] 2609_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with short hair and sunglasses on their head. The lighting appears consistent, and there are no obvious artifacts or inconsistencies in skin texture, eye bli...
+
+[454] 2952_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking, but there are several visual anomalies that suggest it might be a DeepFake. The skin texture appears overly smooth and lacks natural imperfections, ...
+
+[455] 2921_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a red checkered turban and a blue jacket. The skin texture appears natural, with visible pores and fine lines. The eyes blink naturally, and the lighting i...
+
+[456] 2833_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with a smooth, realistic skin texture and natural lighting. Her eyes blink naturally, and her facial expressions appear consistent with human behavior. There ...
+
+[457] 2752_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a person with an orange wig and glasses, smiling broadly. The skin texture appears smooth and consistent, with no obvious artifacts or inconsistencies. The eyes blink...
+
+[458] 2883_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent lighting, and realistic facial movements. There are no obvious artifacts or inconsistencies in eye blinking, lip synchroni...
+
+[459] 1863_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye blinking, and smooth lip movements that align with her speech. The lighting is even, and there are no obvious a...
+
+[460] 1983_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with a flower crown, and the skin texture appears natural with visible pores and freckles. The lighting is consistent, and there are no obvious artifacts or ...
+
+[461] 2401_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a person wearing a hard hat with a headlamp. The lighting and shadows appear consistent, and there are no obvious artifacts or inconsistencies in the skin texture, ey...
+
+[462] 2933_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[463] 1681_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with her speech. There are no obvious artifacts or inconsi...
+
+[464] 2626_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a person wearing a face mask and glasses, with a colorful graffiti background. The skin texture appears natural, and there are no obvious artifacts or inconsistencies...
+
+[465] 2736_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting appears consistent, and there are no obvious artifacts or incons...
+
+[466] 2653_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a close-up of a person with realistic skin texture, natural lighting, and consistent facial features. There are no obvious artifacts or inconsistencies in the eyes, l...
+
+[467] 1926_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a young girl with highly stylized makeup, including exaggerated eyelashes and glossy lips. The skin texture appears unnaturally smooth, lacking pores or fine lines ty...
+
+[468] 2381_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person wearing a hat and smiling. The skin texture appears natural, with visible pores and slight imperfections. The eyes blink naturally, and the lighting is consi...
+
+[469] 1860_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a child with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech or expression. There are no obvious artifacts such ...
+
+[470] 2723_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a smooth, realistic skin texture and natural facial expressions. His eyes blink naturally, and his mouth movements appear synchronized with any potential a...
+
+[471] 2697_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person speaking into a microphone, with natural skin texture and lighting. The background appears consistent, and there are no obvious artifacts or inconsistencies ...
+
+[472] 2836_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young man with natural skin texture and realistic lighting. His facial expressions, including eye movements and lip synchronization, appear consistent with real hum...
+
+[473] 2848_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial movements. There are no obvious artifacts or inconsistencies in the eyes, lips, or skin ...
+
+[474] 2873_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with no obvious signs of digital manipulation. Eye blinking and lip ...
+
+[475] 2963_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[476] 1973_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with elaborate makeup and a colorful feathered headdress. The skin texture appears smooth and consistent, with no obvious artifacts or inconsistencies that w...
+
+[477] 2667_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person lying down in a dimly lit environment. The lighting is consistent, with no obvious artifacts or inconsistencies in skin texture or facial features. The eyes ...
+
+[478] 2613_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man wearing a traditional headpiece with intricate details. The skin texture appears natural, and the lighting is consistent across the face. There are no obvious a...
+
+[479] 2254_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young child with smooth skin texture and natural facial features. The lighting appears consistent, and there are no obvious artifacts or inconsistencies in the eyes...
+
+[480] 2789_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech patterns. There are no obvious artifacts or inconsistenci...
+
+[481] 2713_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with a towel wrapped around their head, wearing a colorful hoodie. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in...
+
+[482] 2030_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions and lip movements that appear synchronized with her speech. The skin texture, lighting, and overall appearance are co...
+
+[483] 2813_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.9994 | ✓
+    Output: {
+  "reasoning": "The video shows a static image of a man's face with no motion, blinking, or lip movement. There are no visual anomalies such as skin texture inconsistencies, unnatural lighting, or a...
+
+[484] 2630_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, realistic eye movements, and consistent lighting. There are no obvious artifacts or inconsistencies in facial features, lip syn...
+
+[485] 2820_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and proper lip synchronization. The lighting appears consistent, and there are no obvious artifacts or inco...
+
+[486] 2916_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. There are no obvious artifacts or inconsistencies ...
+
+[487] 2880_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[488] 2947_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions and consistent lighting. Her skin texture appears realistic, and her eyes blink naturally. Lip synchronization seems ...
+
+[489] 2826_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with realistic skin texture, natural lighting, and consistent facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[490] 2954_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with short, light-colored hair and glasses. Her facial expressions appear natural, and her mouth movements seem synchronized with any potential speech (though...
+
+[491] 2671_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture, consistent eye movement, and realistic facial expressions. There are no obvious artifacts such as unnatural skin smoothing, m...
+
+[492] 2817_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0003 | ✓
+    Output: {
+  "reasoning": "The video shows a person with a crown and makeup, but there are no obvious visual anomalies such as skin texture issues, eye blinking problems, or lip synchronization errors. The lig...
+
+[493] 2942_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a maroon cap and a colorful shirt, smiling at the camera. The skin texture appears natural, with visible pores and fine lines. The eyes blink naturally, an...
+
+[494] 2791_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+    "reasoning": "The video shows a person with natural skin texture and realistic facial features. The lighting is consistent, and there are no obvious artifacts or inconsistencies in the movement ...
+
+[495] 1907_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is even and realistic, with no obvious a...
+
+[496] 2816_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with short dark hair, her hands clasped together near her mouth. The lighting is dim and warm, creating a moody atmosphere. There are no obvious visual anomal...
+
+[497] 2875_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man in a suit and tie, with glasses, speaking. The skin texture appears natural, and there are no obvious artifacts or inconsistencies in the facial features. The l...
+
+[498] 2588_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0110 | ✗
+    Output: {
+  "reasoning": "The video shows a man's face submerged in ice with visible cuts and bruises, suggesting a staged or edited scene. The lighting and texture of the skin appear consistent with real-lif...
+
+[499] 2634_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man in a suit with a pink shirt and tie, sitting in an office chair. The lighting is consistent, and the skin texture appears natural. There are no obvious artifact...
+
+[500] 1832_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and smooth lip movements that align with his facial expressions. There are no obvious artifacts or inc...
+
+[501] 2761_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young girl with long hair and a headband. The skin texture appears natural, with visible pores and slight imperfections. Eye blinking is smooth and natural, and lip...
+
+[502] 2953_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a headband, smiling and looking down. The skin texture appears natural, with visible pores and fine lines. The lighting is consistent, and there are no obv...
+
+[503] 2605_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with visible pores and natural lighting. Eye blinking and lip synchr...
+
+[504] 2823_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip synch...
+
+[505] 2821_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with a highly detailed and realistic appearance. Her skin texture, eye blinking, and lip synchronization all appear natural and consistent with real human beh...
+
+[506] 2688_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural lighting, and consistent facial features. There are no obvious artifacts or inconsistencies in eye movement, lip synchroniz...
+
+[507] 2690_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with smooth, consistent skin texture and natural lighting. Her facial features, including eyes and mouth, appear to move in a realistic manner without any obv...
+
+[508] 2434_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 1.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a baby with highly unnatural skin texture and an exaggerated, almost plastic-like appearance. The eyes are disproportionately large and lack natural blinking or movem...
+
+[509] 2438_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with a headscarf in a dimly lit environment. The lighting appears consistent, and there are no obvious artifacts or inconsistencies in skin texture, eye blink...
+
+[510] 2772_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a smooth, realistic skin texture and natural facial features. His eye movements and blinking appear consistent with real human behavior. The lighting is ev...
+
+[511] 2661_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with her speech. There are no obvious artifacts or inconsi...
+
+[512] 2768_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with a highly detailed and realistic appearance. Her skin texture, eye blinking, and lip synchronization appear natural. The lighting and shadows on her face ...
+
+[513] 2853_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[514] 2927_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with glasses and a mustache, smiling at the camera. The background includes a beach scene with water and sand. There are no obvious visual anomalies such as ski...
+
+[515] 2959_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with short gray hair, wearing earrings and a patterned top. Her facial expressions appear natural, with smooth skin texture and consistent lighting. There are...
+
+[516] 2475_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a person eating with chopsticks, and the movements appear natural. The skin texture, eye blinking, and lip synchronization seem consistent with real human behavior. T...
+
+[517] 2729_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with curly hair and a neutral expression. There are no obvious visual anomalies such as skin texture inconsistencies, unnatural eye blinking, or lip synchron...
+
+[518] 2915_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features, lip synchro...
+
+[519] 2872_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with her speech. There are no obvious artifacts or inconsistenc...
+
+[520] 2682_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a person wearing headphones with eyes closed, and the text overlay suggests a spoken phrase. There are no obvious visual anomalies such as skin texture inconsistencie...
+
+[521] 2885_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows an elderly woman with natural skin texture, realistic facial expressions, and consistent lighting. There are no obvious artifacts in the eyes, lips, or skin that woul...
+
+[522] 2936_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, realistic eye blinking, and consistent lighting. There are no obvious artifacts or inconsistencies in facial movements or lip synchro...
+
+[523] 1736_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a person with a flower in their hair, smiling and laughing. The skin texture appears natural, with visible pores and slight imperfections. The eyes blink naturally, a...
+
+[524] 1943_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech. There are no obvious artifacts or inconsistencies in ...
+
+[525] 2603_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man with natural skin texture, consistent eye blinking, and lip synchronization that appears authentic. There are no obvious artifacts or inconsistencies in lightin...
+
+[526] 2627_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a red beard and a white cap. The skin texture appears natural, with visible pores and wrinkles. The lighting is consistent, and there are no obvious artifa...
+
+[527] 2013_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.1067 | ✓
+    Output: {
+  "reasoning": "The video shows a person with highly stylized makeup, including purple eyeshadow and dark lipstick. The skin texture appears smooth and even, which could be due to heavy makeup or di...
+
+[528] 2829_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions and movements. The lighting appears consistent, and there are no obvious artifacts or inconsistencies in skin texture...
+
+[529] 2887_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows an elderly woman with natural skin texture, realistic eye blinking, and consistent lip synchronization. There are no obvious artifacts or inconsistencies in lighting,...
+
+[530] 2808_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. The lighting and background also seem realistic, ...
+
+[531] 2625_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy wearing a face mask with a colorful pattern. The lighting and shadows appear consistent with natural outdoor conditions. The boy's eyes blink naturally, a...
+
+[532] 2961_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facial mo...
+
+[533] 2745_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person wearing a face mask, and the eyes are closed in both frames. There are no obvious visual anomalies such as skin texture issues, unnatural blinking patterns, ...
+
+[534] 2012_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with smooth, consistent skin texture and natural lighting. Her facial features, including eyes and lips, appear to move naturally without any obvious artifact...
+
+[535] 2962_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is even and realistic, with no obvious ar...
+
+[536] 2859_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with her speech. There are no obvious artifacts or inconsistenc...
+
+[537] 2795_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural eye blinking, and consistent lighting. There are no obvious artifacts or inconsistencies in facial features or movements th...
+
+[538] 2868_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a white beard and mustache, wearing a suit and tie. The skin texture appears natural, with visible pores and fine lines. The eyes blink naturally, and the ...
+
+[539] 2953_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions, consistent blinking, and lip movements that align with her speech. The skin texture appears realistic, and there are...
+
+[540] 2925_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial features. There are no obvious artifacts or inconsistencies in eye movement, lip synchro...
+
+[541] 2823_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a close-up of a person holding a bow and arrow, with detailed attention to the facial features and hand positioning. The skin texture appears natural, and the lightin...
+
+[542] 2737_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man in a tuxedo with a mustache, and his facial expressions appear natural. The lighting is consistent, and there are no obvious artifacts or inconsistencies in ski...
+
+[543] 2705_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial features, lip synchr...
+
+[544] 2874_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a green shirt and a gold chain. The skin texture appears natural, with visible pores and slight imperfections. The lighting is consistent, and there are no...
+
+[545] 2863_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 1.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with exaggerated facial expressions and movements that appear unnatural. The skin texture is smooth and lacks fine details, which is common in deepfakes. The li...
+
+[546] 1895_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young girl with natural skin texture, consistent eye movement, and realistic facial expressions. There are no obvious artifacts such as unnatural skin smoothing, mi...
+
+[547] 2773_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a bald head and a slight smile. The skin texture appears natural, with visible pores and fine lines. The lighting is consistent across the face, and there ...
+
+[548] 2787_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with glasses and long hair, smiling and talking. The skin texture appears natural, and the lighting is consistent with an outdoor setting. There are no obviou...
+
+[549] 2819_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture and realistic facial expressions. There are no obvious artifacts or inconsistencies in the lighting, eye movement, or lip synchr...
+
+[550] 2934_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions and movements. The skin texture appears realistic, with visible pores and fine lines. Eye blinking is natural, and li...
+
+[551] 2944_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with a natural smile, and her facial features appear consistent with real human expressions. The skin texture, lighting, and eye movements are smooth and real...
+
+[552] 2939_Real_HDTF.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions and lip movements that align with her speech. The skin texture appears realistic, and there are no obvious artifacts ...
+
+[553] 2787_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0002 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural facial expressions, and consistent lighting. There are no obvious artifacts or inconsistencies in the movement of his face,...
+
+[554] 1982_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a person with a head wrap, and the skin texture appears smooth and consistent. The lighting is even, and there are no obvious artifacts or inconsistencies in the faci...
+
+[555] 1972_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man speaking with natural facial expressions and movements. The skin texture appears realistic, with visible pores and subtle imperfections. Eye blinking and lip sy...
+
+[556] 2619_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a man with realistic skin texture, natural eye blinking, and proper lip synchronization. The lighting appears consistent, and there are no obvious artifacts or incons...
+
+[557] 1886_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip s...
+
+[558] 2835_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man in a suit and hat, with a focus on his face. The lighting is dim, creating shadows that obscure some details. The skin texture appears natural, with visible por...
+
+[559] 2723_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, realistic eye blinking, and consistent lighting. There are no obvious artifacts or inconsistencies in facial movements or lip synch...
+
+[560] 2782_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with natural skin texture, consistent lighting, and realistic facial expressions. There are no obvious artifacts or inconsistencies in eye movement, lip sync...
+
+[561] 2903_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and smooth lip synchronization. There are no obvious artifacts or inconsistencies in lighting or facial mo...
+
+[562] 2561_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0003 | ✗
+    Output: {
+  "reasoning": "The video shows a man in a military uniform with a flat cap, and the image appears to be from an older film or photograph due to its black-and-white format. There are no obvious sign...
+
+[563] 1913_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and smooth lip movements that align with speech or expression. There are no obvious artifacts such as ...
+
+[564] 2733_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with blonde hair and a brown shirt. The skin texture appears natural, with visible pores and slight imperfections. The eyes blink naturally, and the lighting is...
+
+[565] 2754_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a beard and mustache, wearing a plaid shirt. His facial expressions change subtly between the two frames, indicating natural movement. The skin texture app...
+
+[566] 2711_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a person with realistic skin texture and natural lighting. The facial expressions and movements appear smooth and consistent with real human behavior. There are no ob...
+
+[567] 2935_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0000 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a beard and short hair. The skin texture appears natural, with visible pores and fine lines. The eyes blink naturally, and the lip movements seem synchroni...
+
+[568] 2874_Real_HDTF.mp4
+    True: real | Pred: real | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a woman speaking with natural facial expressions and movements. Her skin texture appears realistic, with visible pores and fine lines. The lighting is consistent, and...
+
+[569] 2040_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with speech. Lighting is even and realistic, with no obviou...
+
+[570] 2863_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with her speech. There are no obvious artifacts or inconsistenc...
+
+[571] 2617_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a close-up of a person's face with natural skin texture, subtle lighting, and realistic eye movements. There are no obvious artifacts such as unnatural skin smoothing...
+
+[572] 2412_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a young girl speaking, and her facial expressions, lip movements, and eye blinking appear natural and consistent with real human behavior. There are no obvious artifa...
+
+[573] 2790_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a close-up of a person's face with natural skin texture, consistent lighting, and realistic eye movements. There are no obvious artifacts or inconsistencies in facial...
+
+[574] 1998_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young boy with natural skin texture, consistent eye blinking, and lip synchronization that appears genuine. There are no obvious artifacts or inconsistencies in lig...
+
+[575] 2804_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a man with a black headband, and his facial expressions appear natural. The skin texture is consistent, and there are no obvious artifacts or inconsistencies in the l...
+
+[576] 2591_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a young man with natural skin texture and realistic lighting. There are no obvious anomalies in eye blinking, lip synchronization, or facial movements. The lighting a...
+
+[577] 2774_Real_CelebV-HQ.mp4
+    True: real | Pred: real | Conf(fake): 0.0001 | ✓
+    Output: {
+  "reasoning": "The video shows a woman with short hair, wearing a light-colored shirt, holding a glass. The lighting is dim, creating shadows on her face. There are no obvious visual anomalies such...
+
+[578] 2229_Fake_AniPortrait.mp4
+    True: fake | Pred: fake | Conf(fake): 0.0000 | ✓
+    Output: {
+  "reasoning": "The video shows a young child with natural skin texture, consistent eye blinking, and lip movements that appear synchronized with the audio (if any). The lighting is even and realist...
+
+[579] 2630_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0001 | ✗
+    Output: {
+  "reasoning": "The video shows a man with a serious expression, speaking into a microphone. The skin texture appears natural, with visible pores and fine lines. The eyes blink naturally, and the li...
+
+[580] 2683_Real_CelebV-HQ.mp4
+    True: real | Pred: fake | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with blonde hair and bangs. Upon close inspection, there are no obvious visual anomalies such as skin texture inconsistencies, unnatural eye blinking, or lip ...
+
+[581] 2831_Fake_AniPortrait.mp4
+    True: fake | Pred: real | Conf(fake): 0.0002 | ✗
+    Output: {
+  "reasoning": "The video shows a woman with smooth skin, natural eye blinking, and lip movements that appear synchronized with her speech. There are no obvious artifacts or inconsistencies in light...
+
